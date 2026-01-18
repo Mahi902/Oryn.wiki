@@ -3,6 +3,10 @@
 DocuWrite Pro is a completely client side based online document editor. No need to go to different sites for document editing, get everything done in one place using DocuWrite Pro.
 
 
+⤷ [[ [Tool] Editor ]]
+
+⤷ [[Editor|[Tool] Editor]]
+
 ***
 
 

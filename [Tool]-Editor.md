@@ -1,5 +1,3 @@
-![Editor](https://i.ibb.co/yFnbSdRR/1000039569-modified.png)
-
 In DocuWrite Pro, the first tool that will come to mind is our premium and clutter-free document editor. The editor is enhanced with all the tools you'll need to craft a perfect document, which include **full rich text editing, watermark customization & more!** Below we've shown our editor and all the tools within it.
 
 ---

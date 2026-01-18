@@ -8,8 +8,8 @@ DocuWrite Pro is a completely client side based online document editor. No need 
 ## Table of contents
 
 
-⤷ [[Editor|[Tool] Editor]]
-⤷ [[Editor|[Tool] Editor]]
+* ⤷ [[Editor|[Tool] Editor]]
+
 
 
 ***

@@ -1,4 +1,4 @@
 <p align="center">
-  © All rights reserved, 2026
-  DocuWrite Pro • A mahi902 Product
+  <sub>All Rights Reserved, 2026.</sub><br>
+  <sub><b>DocuWrite Pro</b>, a mahi902 product.</sub>
 </p>

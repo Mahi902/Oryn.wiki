@@ -1,5 +1,4 @@
----
-
 <p align="center">
-  © 2026 mahi902. All rights reserved.
+  © All rights reserved, 2026
+  DocuWrite Pro • A mahi902 Product
 </p>

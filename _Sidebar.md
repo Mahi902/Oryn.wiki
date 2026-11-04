@@ -73,6 +73,7 @@ Client-side online document editor.
     * [[Source 47: Format Painter, SW Registration|Sugarcane-Editor-Source-47-Format-Painter]]
     * [[Source 48: Map Engine (SCMap)|Sugarcane-Editor-Source-48-Map-Engine-SCMap]]
     * [[Source 49: Add Page Hold Menu, Universal History|Sugarcane-Editor-Source-49-Add-Page-Hold-Menu-Universal-History]]
+    * [[Source 50: Photo Editor Engine|Sugarcane-Editor-Source-50-Photo-Editor-Engine]]
 
 ***
 

@@ -42,6 +42,8 @@ Client-side online document editor.
     * [[Source 16: Translation, E-Sign, Google Auth, Drive API|Sugarcane-Editor-Source-16-Translate-ESign-Google-Auth-Drive-API]]
     * [[Source 17: Auth Flow, DOC Save Engine, Drive Live Docs|Sugarcane-Editor-Source-17-Auth-Flow-DOC-Save-Engine-Drive-Live-Docs]]
     * [[Source 18: Open Drive Doc, Backup Sheet, Recents Picker, Document Menu|Sugarcane-Editor-Source-18-Open-Live-Backup-Sheet-Recents-Doc-Menu]]
+    * [[Source 19: Import Sources, Promo Toasts, Offline Mode|Sugarcane-Editor-Source-19-Import-Sources-Promo-Toasts-Offline-Mode]]
+    * [[Source 20: Quality Report Engine|Sugarcane-Editor-Source-20-Quality-Report-Engine]]
 
 ***
 

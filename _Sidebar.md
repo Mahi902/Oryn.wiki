@@ -75,6 +75,7 @@ Client-side online document editor.
     * [[Source 49: Add Page Hold Menu, Universal History|Sugarcane-Editor-Source-49-Add-Page-Hold-Menu-Universal-History]]
     * [[Source 50: Photo Editor Engine|Sugarcane-Editor-Source-50-Photo-Editor-Engine]]
     * [[Source 51: Page Source, Echo/Rhythm, Find-Replace, Sort, Shift+F3|Sugarcane-Editor-Source-51-Page-Source-Echo-Rhythm-FindReplace-Sort-Case]]
+    * [[Source 52: Transcription, Image Captions, Warp to Last Edit|Sugarcane-Editor-Source-52-Transcription-Image-Captions-Warp-To-Edit]]
 
 ***
 

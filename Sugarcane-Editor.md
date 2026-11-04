@@ -58,6 +58,9 @@ Function-level definitions of `sceditor.html`, in file order.
 | [[Source 29: Collab Cursors, Dropdown, Chat UI, Host Config Panel, API|Sugarcane-Editor-Source-29-Collab-Cursors-Dropdown-Chat-UI-Config-Panel-API]] | 36315-36923 |
 | [[Source 30: SCCtl Admin Ability, Permission Catalog, Host UI|Sugarcane-Editor-Source-30-SCCtl-Admin-Ability-Host-Permissions-UI]] | 36924-37249 |
 | [[Source 31: SCCtl Guest Enforcement, Commands, Chat/Identity Hooks|Sugarcane-Editor-Source-31-SCCtl-Guest-Enforcement-Commands]] | 37250-37656 |
+| [[Source 32: Margin Barrier, Manage/Import Screen Markup|Sugarcane-Editor-Source-32-Margin-Barrier-Manage-Import-Screens]] | 37657-37959 |
+| [[Source 33: Document IDs, #manage Hash, #import, JSON API|Sugarcane-Editor-Source-33-DocIDs-Manage-Hash-Import-JSON-API]] | 37960-38501 |
+| [[Source 34: Companion Message API, Format Icons|Sugarcane-Editor-Source-34-Companion-API-Format-Icons]] | 38502-38675 |
 
 ## Layout
 

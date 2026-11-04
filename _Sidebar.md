@@ -55,6 +55,9 @@ Client-side online document editor.
     * [[Source 29: Collab Cursors, Dropdown, Chat UI, Host Config Panel, API|Sugarcane-Editor-Source-29-Collab-Cursors-Dropdown-Chat-UI-Config-Panel-API]]
     * [[Source 30: SCCtl Admin Ability, Permission Catalog, Host UI|Sugarcane-Editor-Source-30-SCCtl-Admin-Ability-Host-Permissions-UI]]
     * [[Source 31: SCCtl Guest Enforcement, Commands, Chat/Identity Hooks|Sugarcane-Editor-Source-31-SCCtl-Guest-Enforcement-Commands]]
+    * [[Source 32: Margin Barrier, Manage/Import Screen Markup|Sugarcane-Editor-Source-32-Margin-Barrier-Manage-Import-Screens]]
+    * [[Source 33: Document IDs, #manage Hash, #import, JSON API|Sugarcane-Editor-Source-33-DocIDs-Manage-Hash-Import-JSON-API]]
+    * [[Source 34: Companion Message API, Format Icons|Sugarcane-Editor-Source-34-Companion-API-Format-Icons]]
 
 ***
 

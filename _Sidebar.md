@@ -49,6 +49,7 @@ Client-side online document editor.
     * [[Source 23: Insert Shape Modal, Link Redirect Interceptor|Sugarcane-Editor-Source-23-Insert-Shape-Modal]]
     * [[Source 24: Converter App Runtime|Sugarcane-Editor-Source-24-Converter-App]]
     * [[Source 25: SCD Translate Tool|Sugarcane-Editor-Source-25-SCD-Translate-Tool]]
+    * [[Source 26: Collab Identity, Yjs Setup, DOM-CRDT Sync|Sugarcane-Editor-Source-26-Collab-Identity-Yjs-CRDT-Sync]]
 
 ***
 

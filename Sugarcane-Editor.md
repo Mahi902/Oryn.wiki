@@ -54,6 +54,7 @@ Function-level definitions of `sceditor.html`, in file order.
 | [[Source 25: SCD Translate Tool|Sugarcane-Editor-Source-25-SCD-Translate-Tool]] | 34562-34982 |
 | [[Source 26: Collab Identity, Yjs Setup, DOM-CRDT Sync|Sugarcane-Editor-Source-26-Collab-Identity-Yjs-CRDT-Sync]] | 34984-35287 |
 | [[Source 27: Collab Document State, Roles, Page Permissions|Sugarcane-Editor-Source-27-Collab-Document-State-Moderation-Enforcement]] | 35288-35692 |
+| [[Source 28: Collab Gates, Chat, PeerJS Handshake, Moderation, Banner|Sugarcane-Editor-Source-28-Collab-Gates-Chat-PeerJS-Handshake-Moderation]] | 35693-36314 |
 
 ## Layout
 

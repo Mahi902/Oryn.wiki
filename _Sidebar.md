@@ -51,6 +51,7 @@ Client-side online document editor.
     * [[Source 25: SCD Translate Tool|Sugarcane-Editor-Source-25-SCD-Translate-Tool]]
     * [[Source 26: Collab Identity, Yjs Setup, DOM-CRDT Sync|Sugarcane-Editor-Source-26-Collab-Identity-Yjs-CRDT-Sync]]
     * [[Source 27: Collab Document State, Roles, Page Permissions|Sugarcane-Editor-Source-27-Collab-Document-State-Moderation-Enforcement]]
+    * [[Source 28: Collab Gates, Chat, PeerJS Handshake, Moderation, Banner|Sugarcane-Editor-Source-28-Collab-Gates-Chat-PeerJS-Handshake-Moderation]]
 
 ***
 

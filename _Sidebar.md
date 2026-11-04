@@ -8,7 +8,6 @@ DocuWrite Pro is a completely client side based online document editor. No need 
 ## Table of contents
 
 
-* ⤷ [[Editor|[Tool] Editor]]
 * ⤷ [[Sugarcane Editor|Sugarcane-Editor]]
   * [[Toolbar and Insert Menu|Sugarcane-Editor-Toolbar-and-Insert-Menu]]
   * [[Sidebar Page and Layout Tools|Sugarcane-Editor-Sidebar-Page-and-Layout-Tools]]

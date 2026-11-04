@@ -75,6 +75,7 @@ Function-level definitions of `sceditor.html`, in file order.
 | [[Source 44: Modular Sidebar, HR Popup Helpers, Hold-Navigators (text/banner/form/formula)|Sugarcane-Editor-Source-44-Modular-Sidebar-HR-Helpers-Hold-Nav-Extra]] | 42418-42763 |
 | [[Source 45: Voice Dictation Engine (SCDictate), Magic Typing CSS|Sugarcane-Editor-Source-45-Voice-Dictation-Engine]] | 42764-43245 |
 | [[Source 46: Magic Typing Engine (SCMagic)|Sugarcane-Editor-Source-46-Magic-Typing-Engine]] | 43247-43842 |
+| [[Source 47: Format Painter (SCFormatPainter), SW Registration|Sugarcane-Editor-Source-47-Format-Painter]] | 43844-44085 |
 
 ## Layout
 

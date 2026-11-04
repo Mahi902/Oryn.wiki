@@ -70,6 +70,7 @@ Client-side online document editor.
     * [[Source 44: Modular Sidebar, HR Helpers, Hold-Navigators|Sugarcane-Editor-Source-44-Modular-Sidebar-HR-Helpers-Hold-Nav-Extra]]
     * [[Source 45: Voice Dictation Engine, Magic Typing CSS|Sugarcane-Editor-Source-45-Voice-Dictation-Engine]]
     * [[Source 46: Magic Typing Engine|Sugarcane-Editor-Source-46-Magic-Typing-Engine]]
+    * [[Source 47: Format Painter, SW Registration|Sugarcane-Editor-Source-47-Format-Painter]]
 
 ***
 

@@ -37,6 +37,7 @@ Client-side online document editor.
     * [[Source 11: DOCX Walker, TXT/JPG/Print Export, Import Flow|Sugarcane-Editor-Source-11-DOCX-Walker-Print-Import]]
     * [[Source 12: Save Data, Load, Templates, Theme, Tips, Date/Time, Icons|Sugarcane-Editor-Source-12-Save-Data-Templates-Theme-Tips-DateTime-Icons]]
     * [[Source 13: Context Paste, Grammar Check, LaTeX, Harper|Sugarcane-Editor-Source-13-Paste-Grammar-LaTeX-Harper]]
+    * [[Source 14: Header/Footer Formatting, Sentence Prediction, Auto Assist, AED, Context Expansion|Sugarcane-Editor-Source-14-Header-Footer-Format-Sentence-Prediction-Assist-AED]]
 
 ***
 

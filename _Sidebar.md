@@ -43,12 +43,11 @@ Client-side online document editor.
     * [[Source 17: Auth Flow, DOC Save Engine, Drive Live Docs|Sugarcane-Editor-Source-17-Auth-Flow-DOC-Save-Engine-Drive-Live-Docs]]
     * [[Source 18: Open Drive Doc, Backup Sheet, Recents Picker, Document Menu|Sugarcane-Editor-Source-18-Open-Live-Backup-Sheet-Recents-Doc-Menu]]
     * [[Source 19: Import Sources, Promo Toasts, Offline Mode|Sugarcane-Editor-Source-19-Import-Sources-Promo-Toasts-Offline-Mode]]
-    * [[Source 20: Quality Report Engine|Sugarcane-Editor-Source-20-Quality-Report-Engine]]
+    * [[Source 20: Quality Report Engine and Check Catalog|Sugarcane-Editor-Source-20-Quality-Report-Engine]]
     * [[Source 21: View Mocks and Slides Mode|Sugarcane-Editor-Source-21-View-Mocks-Slides-Mode]]
     * [[Source 22: inkTrace Engine|Sugarcane-Editor-Source-22-inkTrace-Engine]]
     * [[Source 23: Insert Shape Modal, Link Redirect Interceptor|Sugarcane-Editor-Source-23-Insert-Shape-Modal]]
     * [[Source 24: Converter App Runtime|Sugarcane-Editor-Source-24-Converter-App]]
-    * [[Quality Check Catalog (all 150 checks)|Sugarcane-Editor-Quality-Check-Catalog]]
 
 ***
 

@@ -129,4 +129,41 @@ Inline-style based (`inlineStats`): it reads `style` attributes, `<font face>`, 
 
 **Contrast check:** background = first live page's computed background (forced to white if alpha < 0.9). Compares the page's default text color, plus every inline color covering 12+ characters, and reports the worst ratio and which color caused it. Thresholds use WCAG relative luminance.
 
+## 6. Writing Quality (26 checks / 32 pts)
+
+Text category: the whole group is `na` for a thin document (< 20 words). Many checks use `c.text` (block text joined with `\n`); spacing checks use each block's `raw` text (before whitespace collapse).
+
+| Check | Pts | Passes when | Extra na |
+| --- | --- | --- | --- |
+| No repeated words in a row | 2 | no `word word` (2+ letters, same word twice) per block; `had had` and `that that` allowed. Detail gives first example | under 20 words |
+| No double spaces between words | 1 | no block raw text matching non-space + 2 or more spaces + non-space | under 20 words |
+| No space before punctuation | 1 | no letter/digit, space, then `, . ; : ! ?` followed by space or end | under 20 words |
+| A space follows commas and full stops | 1 | on `clean` text (URLs/e-mails removed): no two lowercase letters + `, ; :` + letter, and no two lowercase + `.` + Capital+lowercase | under 20 words |
+| No stray repeated punctuation | 1 | no `!! ?? ,, ;; ::` runs (full stop runs allowed) | none |
+| Exclamation marks are used sparingly | 1 | `!` count per 100 words <= 1 | under 50 words |
+| Ellipses are used sparingly | 1 | `...` or `…` count <= 3 | none |
+| Quotation marks are consistent | 1 | not both straight `"` and curly `“ ”` | no quotation marks |
+| Brackets and quotation marks are balanced | 1 | counts equal for `( )`, `[ ]`, `{ }`, `“ ”`; straight `"` count even. Lists which pairs are unbalanced | none |
+| No duplicated paragraphs | 2 | no repeated prose block of 8+ words (case-insensitive) | fewer than 2 paragraphs |
+| No duplicated sentences | 1 | no repeated sentence of 6+ words | fewer than 4 sentences |
+| Paragraphs hold a sensible number of sentences | 1 | sentences / paragraphs between 1.5 and 10 | fewer than 3 paragraphs |
+| No "Lorem ipsum" filler text | 2 | none of `lorem ipsum`, `dolor sit amet`, `consectetur adipiscing` | none |
+| No unfilled [placeholders] or {{template}} markers | 2 | none of `[Word...]` (letter start, up to 30 chars), `{{...}}`, `<<...>>`, `%UPPER_CASE%` (3+ chars). Detail shows one example | none |
+| No TODO / TBD / FIXME left in the text | 1 | none of `TODO TBD FIXME XXX WIP` (whole words, case-sensitive) | none |
+| No stray "undefined" or "NaN" text | 1 | none of `undefined`, `NaN`, `[object Object]` | none |
+| No visible HTML entities | 1 | none of `&amp; &nbsp; &lt; &gt; &quot; &#NN;` | none |
+| No common spelling slip-ups | 2 | none of the **78-word** misspelling list (below) | Latin < 50% or under 20 words |
+| No "could of / should of / would of" | 1 | none of `could/should/would/must of` | none |
+| No misplaced apostrophes | 1 | none of `its'`, `your's`, `their's`, `her's`, `our's`, `hers'` | none |
+| Sentences start with a capital letter | 2 | >= 90% of Latin-initial sentences start uppercase (leading quotes/brackets skipped) | Latin < 75% or under 5 sentences |
+| Paragraphs start with a capital letter | 1 | <= 10% of Latin-initial paragraphs start lowercase | Latin < 75% or under 3 paragraphs |
+| Paragraphs end with punctuation | 1 | >= 80% of 8+ word paragraphs end with `. ! ? : ; … ।` or a closing quote/bracket | under 3 full paragraphs |
+| The word "I" is capitalised | 1 | no standalone lowercase `i` | not Latin script |
+| Spacing after full stops is consistent | 1 | does not mix one-space and two-space (`a. B` vs `a.  B`) | fewer than 2 sentence breaks |
+| Date formats are consistent | 1 | only one style among numeric `d/m/y`, ISO `yyyy-mm-dd`, US `Mon d, yyyy`, EU `d Mon yyyy` | fewer than 2 dates |
+
+### Misspelling list (`TYPO_SET`, 78 words)
+
+teh, recieve, recieved, definately, seperate, occured, occurence, untill, wich, alot, thier, adress, accomodate, begining, beleive, calender, enviroment, goverment, independant, neccessary, necesary, occassion, publically, refered, succesful, sucessful, tommorow, truely, wierd, freind, foriegn, grammer, harrass, immediatly, knowlege, liason, millenium, noticable, persistant, posession, priviledge, reccomend, recomend, relevent, tendancy, tounge, vaccum, writting, existance, arguement, accross, agressive, apparant, basicly, collegue, comming, concious, dissapoint, embarass, excercise, familar, gaurd, happend, hieght, intresting, lenght, maintainance, mispell, neice, occuring, oppurtunity, paralel, peice, rythm, speach, strenght, suprise, usefull.
+
 Back: [[Sugarcane Editor|Sugarcane-Editor]] | [[Source 20|Sugarcane-Editor-Source-20-Quality-Report-Engine]]

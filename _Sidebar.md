@@ -58,6 +58,7 @@ Client-side online document editor.
     * [[Source 32: Margin Barrier, Manage/Import Screen Markup|Sugarcane-Editor-Source-32-Margin-Barrier-Manage-Import-Screens]]
     * [[Source 33: Document IDs, #manage Hash, #import, JSON API|Sugarcane-Editor-Source-33-DocIDs-Manage-Hash-Import-JSON-API]]
     * [[Source 34: Companion Message API, Format Icons|Sugarcane-Editor-Source-34-Companion-API-Format-Icons]]
+    * [[Source 35: Small-Screen Sheet Docking (v90)|Sugarcane-Editor-Source-35-Sheet-Dock-Top-Bottom-Handles]]
 
 ***
 

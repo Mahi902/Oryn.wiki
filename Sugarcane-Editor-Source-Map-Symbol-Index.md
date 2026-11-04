@@ -1,0 +1,5587 @@
+# Sugarcane Editor: Symbol Index
+
+Alphabetical index of every code snippet (function, id, class, storage key, CSS variable, event, API) that the source pages mention, with the source numbers where it appears. `S12` = source 12; the page name for each number is in the [[Source Map|Sugarcane-Editor-Source-Map]] master table (page `Sugarcane-Editor-Source-<NN>-...`; lines from the same table). Entries are sorted ignoring leading punctuation (`#`, `.`, `--`, `window.`). Extracted automatically from inline code in the pages.
+
+Entries: 5500. Sources: 52.
+
+
+## 0-9
+
+- `000E-001F` : S20
+- `(1 - age)^1.5` : S21
+- `1..maxZ()` : S48
+- `1..pageCount` : S8, S24
+- `1..total` : S7, S36
+- `16 / (fit*zoom)` : S50
+- `"#1976d2"` : S44
+- `'#1e66f5'` : S46
+- `'#1e88e5'` : S48
+- `"#1f2937"` : S44
+- `2^(z - tz)` : S48
+- `'#2e9d4f'` : S46
+- `3000/max(w,h))` : S11
+- `"#43a047"` : S44
+- `'#43a047'` : S48
+- `"#8e24aa"]` : S44
+- `'#8e24aa'` : S48
+- `'#8e44ad']` : S46
+
+## A
+
+- `a-b` : S15
+- `a-z0-9'-` : S14
+- `a-z0-9_-.` : S18
+- `/^[a-z]{3,}$/` : S20
+- `a.m` : S46
+- `A1:C3` : S10
+- `a[href]` : S23
+- `abcd[(x+y)%4]` : S48
+- `ABCDEFGHJKLMNPQRSTUVWXYZ23456789` : S28
+- `abcdefghjkmnpqrstuvwxyz23456789` : S33
+- `AbortController` : S15
+- `abs()` : S42
+- `abs.type` : S29
+- `absorb(id, before, collage)` : S38
+- `_acBuildUrl(opts)` : S2
+- `accent()` : S2
+- `accent(k)` : S39
+- `accent-color` : S40
+- `accept=".scd"` : S32
+- `accessToken` : S17
+- `_acClose()` : S2
+- `#acOverlay` : S2
+- `#acPopup` : S2
+- `action(a)` : S30
+- `action-btn` : S40
+- `actionButton` : S3
+- `actionconfirmation1.html` : S2
+- `actionPage` : S3
+- `actionValue` : S3
+- `activate(card)` : S36
+- `.active` : S23, S24, S27, S40, S41, S44, S45, S46, S47, S52
+- `active()` : S37
+- `activeIconTab` : S12
+- `activeMargins` : S12
+- `adAllowReport` : S30, S31
+- `adBeacon` : S30, S31
+- `adBlockGeo` : S30, S31
+- `adBlockNotif` : S30, S31
+- `adBlockSw` : S30, S31
+- `add(parent, startEdit)` : S2
+- `.add-page-btn` : S7, S27, S36, S49
+- `add[]` : S49
+- `addBlocks` : S31
+- `addBlocks(list)` : S30
+- `addColLeft` : S7
+- `addColRight` : S7
+- `addFcFontOption` : S12
+- `addFcFontOption(name)` : S2, S4
+- `addFontOption(name)` : S2
+- `addFormFieldLinksToPDF(...)` : S8
+- `addNewPage` : S7, S28, S31, S37
+- `addNewPage()` : S7, S49
+- `addonsActive` : S29
+- `addPageAfter` : S7, S28, S31
+- `addPageAfter()` : S7
+- `addPageBefore` : S7, S28, S31
+- `addPageBefore()` : S7
+- `addPt(x,y)` : S2
+- `addRel(type, target, ...)` : S10
+- `addRowAbove` : S7
+- `addRowBelow` : S7
+- `addSelectedCmarg()` : S10
+- `addSnippetFromSelection()` : S4
+- `addTranslateUsage(chars)` : S15
+- `adHideCmd` : S30, S31
+- `adjustZoom` : S30
+- `adjustZoom(+-10)` : S37
+- `adjustZoom(d)` : S8
+- `adLog` : S30, S31
+- `adm-collab` : S28
+- `adm-collab-state` : S28
+- `adm-deny` : S28
+- `adm-relay` : S28, S29
+- `_admCollab('state')` : S39
+- `_admCollab(c, p)` : S29
+- `_admCollab(cmd, p)` : S29
+- `admCollabCache` : S28, S29
+- `_admCollabState()` : S29
+- `admExec` : S29
+- `admExec('pwOn')` : S29
+- `admExec(c, p)` : S28
+- `admExec(cmd, p)` : S28
+- `admin: SCAdmin.badgePublic()}` : S28
+- `#adminAbilitySbSection` : S39
+- `#adminCollabSbSection` : S39
+- `admitJoiner` : S28
+- `admitJoiner(info)` : S28
+- `admState()` : S28
+- `adNoInspect` : S30, S31
+- `adSelfHeal` : S30, S31
+- `adShareUA` : S30, S31
+- `.aed-error` : S42
+- `.aed-spin` : S42
+- `.aed-step-dot` : S42
+- `.aed-step-line` : S42
+- `AED.data` : S14
+- `AED.error` : S14
+- `AED.load()` : S14
+- `AED.loading` : S14
+- `AED.parse(raw)` : S14
+- `aed.txt` : S14
+- `aedApplyToContainer(container, assignments)` : S14
+- `aedBuildChoiceUI(keys, aedData, onInsert)` : S14
+- `aedCheckTextPopup()` : S4, S14
+- `_aedFoundKeys` : S14
+- `aedInsertFromPopup()` : S14
+- `aedManageInsert()` : S15
+- `_aedManageStep` : S14
+- `aedManageStep2()` : S15
+- `aedOnSelectChange(k)` : S14
+- `aedRenderManageStep1()` : S15
+- `aedResolveAssignments(knownKeys, aedData)` : S14
+- `_aedSavedRange` : S14
+- `aedScanText(text)` : S14
+- `aedSelectAllPages(all)` : S15
+- `_aedSelectedPages` : S14
+- `aedStepIndicator(active)` : S15
+- `aedTogglePage(n)` : S15
+- `afterApply` : S49
+- `afterInsert` : S46
+- `AI_CACHE` : S14
+- `ai_features_enabled` : S15
+- `ai_usecase_sugarcane` : S15
+- `aimodel.js` : S14
+- `.al-l` : S37
+- `.al-r` : S37
+- `allCmargItems()` : S10
+- `allCtabItems()` : S10
+- `allNames` : S12
+- `allowAddons` : S28, S29
+- `allowAddons}` : S28
+- `allowLower` : S3
+- `#allowMarginOverride` : S32
+- `allowMarginOverride` : S12, S32, S33
+- `allowMarginOverride:true` : S34
+- `allowNumbers` : S3
+- `allowOf(el)` : S42
+- `allowOverride` : S32
+- `{allowOverride:true` : S32
+- `allowSpecial` : S3
+- `allowTaint` : S22, S24
+- `allowUpper` : S3
+- `_allPeerIds()` : S29
+- `alwaysEdit` : S41
+- `#anchors` : S11
+- `angleToGradCoords(deg)` : S12
+- `animateCard(docId, type)` : S17
+- `animId` : S22
+- `answerSize` : S3
+- `apb-back` : S49
+- `apb-cancel` : S49
+- `.apb-choose` : S49
+- `.apb-fill` : S49
+- `apb-hold` : S49
+- `.api-screen` : S33
+- `apiBase(rec, inBin)` : S33
+- `#apiCopy` : S33
+- `apiDetails` : S33
+- `#apiOut` : S33
+- `#apiScreen` : S33
+- `app.html` : S17
+- `{app:'sugarcane-editor'` : S34
+- `APP_BUILD` : S1, S9
+- `appearanceFor` : S8
+- `application/x-sugarcane-document` : S1, S9, S16, S24, S25
+- `application/x-sugarcane-uscd` : S9
+- `apply()` : S35, S39, S40, S43
+- `apply(img)` : S48
+- `applyAll` : S31
+- `applyAll()` : S31
+- `applyAll(heal)` : S31
+- `applyAll(true)` : S31
+- `applyAllCellStyle()` : S6
+- `applyCellStyle()` : S6
+- `applyCollabViewLock(false)` : S28
+- `applyCollabViewLock(locked)` : S27
+- `applyCollabViewLock(true)` : S26
+- `applyCollabViewLock(view)` : S27
+- `applyCtabDesignToTbl()` : S10
+- `applyCustomOlToLis(ol)` : S5
+- `applyDom()` : S31
+- `applyDriveShareState` : S18
+- `applyEditable` : S31
+- `applyEditable()` : S31
+- `applyEditImgAttrs` : S52
+- `applyEditImgAttrs()` : S6
+- `applyEditLinkAttrs()` : S7
+- `applyEditTableAttrs()` : S7
+- `applyFabricCrop()` : S6
+- `applyFcStyle(style)` : S3
+- `applyFontSize(size)` : S5
+- `applyFontSizeInstant` : S37
+- `applyFontSizeInstant(size)` : S5
+- `applyFormatBlock(tag, label)` : S3
+- `applyFormatCmd` : S4, S47
+- `applyFormatCmd(cmd, value)` : S4
+- `applyGlobalStyleLocally` : S28
+- `applyGlobalStyleLocally()` : S27
+- `applyHF(type)` : S7
+- `applyHFAll(type)` : S7
+- `applyIconColor(rawSvg)` : S12
+- `applyImgOnClick(img)` : S6
+- `applyIndentStyle(style)` : S3
+- `applyingRemote` : S26
+- `applyLibData` : S12
+- `applyOlCustom()` : S5
+- `applyOps(parse(t))` : S45
+- `applyPageLocks` : S31
+- `applyPageLocks()` : S31
+- `applyPageMarginDesigns()` : S10, S27
+- `applyPagePermissionEnforcement` : S28
+- `applyPagePermissionEnforcement()` : S26, S27
+- `applyPlaceholders(container)` : S15
+- `applyRemoteFont(name, dataUrl)` : S27
+- `applyRemotePageNumbering()` : S27
+- `applyRoleEnforcement` : S28
+- `applyRoleEnforcement()` : S26, S27
+- `applyRoster` : S28
+- `applyRoster(list)` : S28
+- `_applyStyleToRange` : S4
+- `_applyStyleToRange(range, cssProp, cssVal)` : S5
+- `_applyStyleToRange(range,'fontFamily',family)` : S47
+- `applyToolbar()` : S45
+- `applyUlCustom()` : S5
+- `applyYjsToDom` : S26
+- `applyYjsToDom(el, yFrag, nodeMap)` : S26
+- `applyZoom` : S22
+- `applyZoom()` : S8, S22
+- `approveJoinRequest` : S29
+- `approveJoinRequest(id)` : S28
+- `ar-SA` : S45
+- `...args}` : S34
+- `aria-hidden` : S35, S36
+- `aria-label` : S20, S38
+- `aria-live=polite` : S45
+- `aria-pressed` : S45, S47, S52
+- `arm()` : S47
+- `.armed` : S41
+- `arr-d` : S23
+- `arr-l` : S23
+- `arr-lr` : S23
+- `arr-r` : S23
+- `arr-u` : S23
+- `ASK_BUDGET` : S15
+- `ASK_STOP` : S15
+- `_askAbort` : S15
+- `askBuildContext(question, scope)` : S15
+- `askBuildPageChips` : S15
+- `_askBusy` : S15
+- `askClear` : S15
+- `askClose` : S15
+- `askCopy(i, btn)` : S15
+- `askGoPage(n)` : S15
+- `askKey(e)` : S15
+- `askMdl` : S15
+- `_askMsgs` : S15
+- `_askPages` : S15
+- `askPassages(pageNums)` : S15
+- `askRank(ps, q)` : S15
+- `askRender` : S15
+- `#askScope` : S15
+- `askScopeChanged` : S15
+- `askScopeValue` : S15
+- `askSelectAllPages` : S15
+- `askSend()` : S15
+- `askStem(w)` : S15
+- `askStop` : S15
+- `askSyncUI` : S15
+- `askTogglePage` : S15
+- `askTokens(t)` : S15
+- `assets/regular/` : S12
+- `atLeast` : S11
+- `attachDrag(o)` : S38
+- `attr-t` : S49
+- `audio-capture` : S45
+- `.authenticating` : S16
+- `authInitFromCookie()` : S17, S18
+- `#authModalOverlay` : S17
+- `#authOneTapArea` : S17
+- `authReadCookie/WriteCookie/ClearCookie` : S16
+- `#authReloginBtn` : S17
+- `Auto-detect` : S25
+- `auto_delete` : S39
+- `autoFormat` : S3
+- `_autoSaveTimer` : S1
+- `autoVerify` : S39
+- `autoVerify()` : S39
+- `--aw-assist-bg/-color` : S40
+- `.aw-dropdown.open` : S40
+- `.aw-header` : S44
+- `.aw-header-label` : S31, S40, S44
+- `.aw-row` : S40
+- `aw-row` : S40
+- `AW.autoAssist` : S13, S14
+- `AW.dictionary` : S1, S20, S46
+- `AW.grammarCheck` : S1, S13
+- `AW.offensiveEnabled` : S15, S20
+- `AW.placeholderEnabled` : S14
+- `AW.placeholders` : S15
+- `AW.spellCheck` : S1, S20
+- `AW.wordPred` : S1
+- `awAddPlaceholder()` : S14
+- `await DOC.flush()` : S18
+- `await ensureYjs()` : S28
+- `await scEnlargePrep()` : S8
+- `await waitForSugarcaneAddons()` : S33
+- `awaitingApproval` : S26, S28, S29
+- `awAutoAssist` : S12
+- `#awAutoCorrectBtn` : S1
+- `#awChevron` : S1
+- `awDeletePlaceholder(key)` : S14
+- `#awDictation` : S45
+- `#awDictationPanel` : S45
+- `#awDropdown` : S1
+- `#awGrammarCheck` : S20
+- `awGrammarCheck` : S12
+- `#awMagic` : S46
+- `#awMagicPanel` : S46
+- `#awOffensive` : S20
+- `awOffensive` : S12
+- `awOn()` : S20
+- `#awPhInput` : S14
+- `#awPhOutput` : S14
+- `awPlaceholder` : S12
+- `#awPlaceholderPanel` : S14
+- `#awPromoToasts` : S19
+- `awSentPred` : S12
+- `awSentPred=true` : S14
+- `awSpellCheck` : S12
+- `#awStatus` : S1, S14
+- `#awSubToggles` : S14
+- `#awSubToggles2` : S14
+- `#awTranscription` : S52
+- `#awTranscriptionPanel` : S52
+- `awWordPred` : S12
+
+## B
+
+- `B · +N pair(s)` : S25
+- `\b(?:...)\b` : S51
+- `B(key,label,default)` : S30
+- `B.newNum({fmt,start,ordered})` : S11
+- `b.nodeMap.get(textNode)` : S29
+- `b64ToBytes` : S9
+- `b64ToU8` : S26
+- `backColor` : S30
+- `.bad` : S32
+- `bad-password` : S28
+- `bad_args` : S34
+- `badge()` : S37
+- `badgePublic()` : S39
+- `bannedDeviceIds` : S28
+- `_bannerActionText(el)` : S5
+- `_bannerActionUrl(url, redir)` : S5
+- `_bannerApplyAction(el,cfg,fallbackText)` : S5
+- `_bannerApplyToPreview(data)` : S5
+- `_bannerCaretToPageStart(banner)` : S6
+- `_bannerCopyUrl(text)` : S5
+- `bannerDismissed` : S26, S28
+- `_bannerLimitInput(el)` : S5
+- `_bannerLimitText(v)` : S5
+- `bannerMdl` : S41
+- `#bannerNavMenu` : S44
+- `_bannerPlain(el)` : S5
+- `#bannerPopup` : S6
+- `bannerPopupDelete()` : S6, S41
+- `_bannerReadAction(...)` : S5
+- `_bannerReadPreviewAction(kind)` : S5
+- `_bannerResetControls()` : S5
+- `_bannerSetAction(group, value)` : S5
+- `_bannerSetLayout` : S5
+- `_bannerSetLayout(layout)` : S5
+- `_bannerSetTheme` : S5
+- `banUser` : S28, S29
+- `banUser(id)` : S28
+- `barcode()` : S2
+- `base64}` : S34
+- `baseFont()` : S46
+- `bdrXml(cs)` : S11
+- `begin()` : S45
+- `begin(el, e)` : S43
+- `behindDoc="1"` : S11
+- `[bestText` : S46
+- `bg-a` : S40
+- `bg-ang` : S40
+- `bg1` : S40
+- `bg2` : S40
+- `bgAng:'°'` : S40
+- `bgColor` : S12, S30, S31
+- `bgColor2` : S12
+- `bgType` : S12
+- `bigCursor` : S30, S31
+- `bigText` : S30, S31
+- `BIN_STORE` : S33
+- `BIN_STORE='recycleBin'` : S1
+- `binaryInlined` : S13
+- `bindConverterEvents` : S24
+- `bindConverterEvents()` : S24
+- `bindEditable` : S27
+- `bindEditable(el, yFrag)` : S26
+- `bindFcSwipeReveal(wrapId, frontId, revealSel, handleSel)` : S4
+- `bindings.get(editable)` : S29
+- `bindInsertHoldNav` : S44
+- `bindInsertHoldNav(btnId, openFn)` : S4
+- `bindInsertHoldNav(o.btn, open)` : S44
+- `bindListHold(btnId, holdFn)` : S5
+- `bindMove` : S40
+- `bindMove(mv)` : S40
+- `bindPageOuter(outer)` : S27
+- `bindPages()` : S2
+- `BL_COMP` : S39
+- `BL_OUTER` : S39
+- `_blank` : S23
+- `BLIT_EVERY` : S22
+- `block._indentMarker` : S3
+- `BLOCK_TAGS` : S14
+- `blockedCmds` : S30, S31
+- `blockedFns` : S30, S31
+- `blockedNow(key)` : S31
+- `blockNativeColorInput` : S2
+- `blocks()` : S11
+- `blocks(part, root, ctx)` : S11
+- `blocksInline` : S11
+- `blocksOf(root, pi)` : S20
+- `bloom()` : S39
+- `blur(3px)` : S39
+- `blur(max(2, size/6)px)` : S50
+- `blurEditor` : S31
+- `bn-BD` : S45
+- `.bn-box` : S41
+- `.bn-counts` : S41
+- `.bn-drop` : S41
+- `.bn-hero` : S41
+- `bn-IN` : S45
+- `.bn-line` : S41
+- `.bn-paper` : S41
+- `.bn-size` : S41
+- `.bn-switch-row` : S41
+- `.bn-tb` : S41
+- `.bn-tools` : S41
+- `.bn-tsep` : S41
+- `.bn-zone` : S41
+- `.bn-zone-h` : S41
+- `.bnr-charcount` : S41
+- `.bnr-charcount.warn` : S42
+- `.bnr-layout-chip` : S41
+- `.bnr-layout-icon` : S41
+- `.bnr-layout-row` : S41
+- `.bnr-mtsize` : S42
+- `bnrAfterCraft()` : S5
+- `bnrApplyFontSize` : S5
+- `bnrApplyTextColor` : S5
+- `bnrCharCount(inputId, countId)` : S5
+- `bnrChoose(mode)` : S5
+- `#bnrChoosePreview` : S41
+- `#bnrCraftUrl` : S5
+- `bnrDescInput()` : S5
+- `bnrEdBack()` : S5
+- `_bnrFrom` : S5
+- `_bnrGo(stage)` : S5
+- `bnrLayoutSel(btn)` : S5
+- `#bnrPreview` : S6
+- `bnrPreviewImg(input)` : S5
+- `bnrRenderPreview()` : S5
+- `bnrSaveSelRange` : S5
+- `bnrSetChoosePreview()` : S5
+- `bnrStart(mode)` : S5
+- `_bnrSyncBack()` : S5
+- `bnrTitleInput()` : S5
+- `bnrZoneActionChange(zone)` : S5
+- `BO()` : S2
+- `body.dark` : S2, S18, S30, S40
+- `body.lazy-pages` : S10
+- `body.manage-mode` : S32
+- `body.sb-editing` : S44
+- `body.sb-editing .sb-section>*:not(.sb-edit-bar)` : S44
+- `body.sb-right` : S44
+- `body.sc-fp-armed` : S47
+- `body.sc-magic-on` : S45, S46
+- `body.sc-offline` : S19
+- `body.sc-snippet-bar-on` : S45, S46, S52
+- `body.sc-view-only` : S45, S47
+- `body.viewing-mode` : S8, S45, S47
+- `body:not(.dark)` : S40
+- `body:not(.sb-editing) .sb-hidden` : S44
+- `body[data-sc-accent]` : S39
+- `body{pointer-events:none}` : S31
+- `border-collapse` : S46
+- `border-color` : S42
+- `border-image` : S4
+- `border-top` : S20
+- `border-top-style` : S20
+- `borderColor` : S3, S4, S44
+- `borderTopColor` : S4, S11, S44
+- `borderTopStyle` : S44
+- `borderTopWidth` : S44
+- `.bottom` : S41
+- `bottom-sheet` : S4, S35
+- `bottom:-40px` : S40
+- `_bound` : S2
+- `.box` : S42
+- `boxBg` : S3
+- `boxEnter` : S40
+- `[bracket]` : S14
+- `brightness()` : S50
+- `broadcast()` : S30
+- `_broadcastAll(msg)` : S29
+- `broadcastLocalCursor()` : S29
+- `broadcastPresence()` : S28
+- `broadcastRoster()` : S28, S29
+- `broadcastUpdate(update)` : S28
+- `.btn-preset-item` : S7, S41
+- `.btn-preset-search` : S41
+- `btns()` : S2
+- `btoa(unescape(encodeURIComponent(JSON)))` : S12
+- `build()` : S2, S20, S34, S39
+- `build(body)` : S37
+- `build(opts)` : S11
+- `buildAction(def, body)` : S37
+- `buildCollage` : S38
+- `buildCollage(o)` : S38
+- `buildCollapsedRow(popupId)` : S2
+- `_buildDefwUrl(word)` : S7
+- `buildDigitGrid()` : S5
+- `Builder(quality)` : S10
+- `buildFieldMarkup(cfg)` : S3
+- `buildImage()` : S48
+- `_buildLatexPalette` : S13
+- `buildMenu()` : S38
+- `buildMissingPagesFromDoc` : S28
+- `buildMissingPagesFromDoc()` : S27
+- `buildOverlay` : S40
+- `_buildPageOuter(<timestamp>_<random>)` : S49
+- `_buildPageOuter(uid)` : S7, S27, S36
+- `buildPanel` : S40
+- `buildRealPdfFormFields` : S8
+- `buildRealPdfFormFields(rawArrayBuffer, queue)` : S8
+- `_buildRulersFor(page)` : S10
+- `buildSet(def, body)` : S37
+- `_buildShapeCatTabs()` : S23
+- `_buildShapeGrid(cat)` : S23
+- `bulk_export.zip` : S1
+- `_bulkSelected` : S1
+- `.busy` : S41
+- `_busy` : S43
+- `button.on` : S37
+- `bytesToB64` : S9
+
+## C
+
+- `C()` : S30
+- `.c-page-thumb` : S24
+- `.c-toast` : S24
+- `c.en` : S20
+- `c.text` : S20
+- `'c39'` : S2
+- `cache:'no-cache'` : S14
+- `cache:'no-store'` : S39
+- `call(name, ...args)` : S37
+- `canAdd` : S27, S36
+- `canAdd:true` : S27
+- `cancelAnimationFrame` : S22
+- `cancelBox()` : S40
+- `cancelFabricCrop()` : S6
+- `cancelHrConfirm()` : S4
+- `cancelImgConfirm()` : S5
+- `cancelJoin` : S29
+- `cancelLinkConfirm()` : S5
+- `cancelPress` : S10
+- `cancelTableConfirm()` : S5
+- `cancelTranslation` : S16
+- `canDelete` : S36
+- `canDelete:true}` : S27
+- `canRedo` : S49
+- `cantSplit` : S11
+- `canUndo` : S49
+- `[{canvas` : S22
+- `CanvasRenderingContext2D.filter` : S50
+- `capOf(img)` : S52
+- `capture()` : S47
+- `cards()` : S36
+- `caretKey()` : S45
+- `caretPositionFromPoint` : S46
+- `caretRangeFromPoint` : S40, S46
+- `.cc-swatch-btn` : S42
+- `.cc-swatch-fill` : S2
+- `_ccApply(hex)` : S2
+- `_ccBuildUrl(current)` : S2
+- `_ccClose()` : S2
+- `#ccFrame` : S2
+- `#ccOverlay` : S2, S32
+- `#ccPopup` : S2
+- `cd (cooldown in seconds)}}` : S28
+- `ce_*` : S14
+- `CE_DEFAULTS` : S14
+- `ceBuildModel(corpusText)` : S14
+- `ceCheckTextPopup` : S4
+- `ceCheckTextPopup()` : S14
+- `ceChooseFromCounts(counts, accuracy, creativity, avoidWord)` : S14
+- `ceExpandWords(words, model, options)` : S14
+- `#ceFullSelection` : S14
+- `ceFullSelectionOn()` : S14
+- `ceGatherCorpus()` : S14
+- `ceGatingOk()` : S14, S15
+- `ceGetOptions()` : S14
+- `ceInit()` : S14
+- `.cell-edit-box` : S41
+- `.cell-sel-info` : S41
+- `cellStyles:{}` : S6
+- `ceNormWord(w)` : S14
+- `cert-invalid` : S10
+- `CERT.list` : S7, S10, S49
+- `#certAuthId` : S10
+- `certEnforce(opts)` : S7
+- `certGenId()` : S7
+- `#certMdl` : S10
+- `certMintForPage` : S36, S49
+- `certMintForPage(page)` : S27
+- `certMintForPage(pageEl)` : S7
+- `certResyncAll()` : S2, S7
+- `certRevokeForPage` : S27, S36
+- `certRevokeForPage(pageEl)` : S7
+- `certStartWatching()` : S2, S7
+- `ceRunRoundsSync(words, model, options)` : S14
+- `ceStripHtml(html)` : S14
+- `ceTokenize(text)` : S14
+- `cfg.action` : S3
+- `(cfg.closeAfter || close)()` : S41
+- `cfg.defaultValue` : S3
+- `cfg.del(target)` : S41
+- `cfg.fileData` : S3
+- `cfg.gate()` : S41
+- `cfg.gateEl` : S41
+- `cfg.label(edit)` : S41
+- `cfg.primary` : S41
+- `cfg.signatureData` : S3
+- `cfg.toggleLock(target)` : S41
+- `cfg.usedOnce` : S3
+- `cfgColors(cfg)` : S37
+- `cfgPartIndex` : S29
+- `cfgPartQuery` : S29
+- `changeCmargColor(idx, color)` : S10
+- `characterData` : S32
+- `charBefore()` : S46
+- `charsSp` : S37
+- `_chartInsert(dataUrl)` : S2
+- `chartmaker1.html` : S2
+- `Chat cooldown (sec)` : S29
+- `chatCooldownMs()` : S28
+- `chatDisabled` : S26, S29
+- `chatExtra` : S31
+- `chatExtra()` : S31
+- `chatNotifBlocked` : S31
+- `chatNotifBlocked()` : S31
+- `chatOut` : S31
+- `chatOut(text)` : S31
+- `chatReadBlocked` : S31
+- `chatReadBlocked()` : S31
+- `chatSettings` : S26
+- `chatWidgetEl` : S29
+- `chBadWords` : S30, S31
+- `chCaps` : S30, S31
+- `chCooldown` : S30, S31
+- `check()` : S39
+- `checkApiHash()` : S33
+- `checkCollabHash()` : S2
+- `checkContent` : S2
+- `checkContent()` : S2, S40, S41, S43, S51
+- `checkConverterHash` : S24
+- `checkConverterHash()` : S1
+- `checkEmail(email)` : S39
+- `checkFn()` : S28
+- `checkForNewMentions()` : S26, S29
+- `checkImportHash()` : S33
+- `checkManageHash()` : S33
+- `checkOverlappingPages()` : S2
+- `checkRecentsHash()` : S1
+- `checkSubmenuLeave(id)` : S5
+- `checkTextPopupForLink` : S4
+- `checkTextPopupSingleWord` : S4
+- `checkTextPopupSingleWord()` : S7
+- `chev-r` : S23
+- `chevron_right` : S41
+- `childList` : S7, S32
+- `Chinese (Traditional)` : S25
+- `chip(it)` : S43
+- `chipDrag` : S43
+- `chipGroup(id,key,cb)` : S2
+- `chips(id, [[value,label]...])` : S40
+- `chk(body)` : S2
+- `chk(cat, label, pts, fn)` : S20
+- `chk(id,val)` : S12
+- `chMaxLen` : S30, S31
+- `chNoEmoji` : S30, S31
+- `chNoLinks` : S30, S31
+- `chNoMention` : S30, S31
+- `chNoNotif` : S30, S31
+- `chNoRead` : S30, S31
+- `chNoSend` : S30, S31
+- `chNoSound` : S30
+- `choose(id)` : S39
+- `chPrefix` : S30
+- `chPrefixText` : S30, S31
+- `chProfanity` : S30, S31
+- `chunks(text)` : S52
+- `circle-out` : S3
+- `clamp(len*70, 3300, 12000)` : S19
+- `_clampPopupInViewport(pop)` : S2
+- `clampPos(el, x, y)` : S38
+- `clampTo` : S46
+- `clampW` : S44
+- `clean(html)` : S34
+- `cleanStrokes` : S46
+- `cleanupDock` : S35
+- `cleanupDock(el, kind)` : S35
+- `clear()` : S49
+- `clearAll` : S30, S31
+- `clearCss()` : S39
+- `clearDoc` : S31
+- `clearFormatting` : S37
+- `clearFormatting()` : S3
+- `clearGrammarHighlights()` : S13
+- `clearHistory` : S45
+- `clearHistory()` : S45
+- `clearInk` : S46
+- `clearLocalEditorForParticipant()` : S28
+- `_clearPartSearch` : S29
+- `clearSel` : S31
+- `clearSpellHighlights()` : S1
+- `clearStorage` : S31
+- `clearVars()` : S39
+- `clip-path` : S35
+- `close()` : S30, S39
+- `closeAllMdl` : S2
+- `closeAllMdl()` : S8
+- `_closeAllOverlays` : S39
+- `_closeAllOverlays(id)` : S8
+- `_closeAllOverlays(menuId)` : S44
+- `closeAuthModal()` : S17
+- `closeCollabBanner()` : S2
+- `closeCollabLandingScreen()` : S2
+- `closeExpOptions()` : S8
+- `closeFontChooser()` : S2
+- `closeFormatBlockDropdown()` : S3
+- `closeFormsMenu` : S38
+- `closeFormsMenu()` : S3
+- `closeGraphModal()` : S41
+- `closeHrNavigator()` : S4
+- `closeImgNavigator()` : S5
+- `closeInlinePanel()` : S5
+- `closeInsertDropdown` : S44
+- `closeInsertDropdown()` : S3
+- `closeLatexModal()` : S13, S41
+- `closeLinkNavigator()` : S5
+- `closeMdl` : S23
+- `closeMdl(id)` : S8
+- `closeMdl(modal.id)` : S41
+- `closeMindmapOverlay()` : S41
+- `closePageNavigator()` : S36
+- `closePops` : S38
+- `closePops(except)` : S38
+- `closeQrModal()` : S41
+- `closeRad()` : S43
+- `closeRadial` : S43
+- `closeReasons` : S28
+- `closeRecentsScreen()` : S1
+- `closeShapeModal()` : S23, S41
+- `closeSidebar` : S31
+- `closeSpecialBtnPicker()` : S7
+- `closeTableNavigator()` : S5
+- `closeWinMenu` : S43
+- `closeWinMenu()` : S5, S13
+- `.cls-close` : S40
+- `CM2` : S9
+- `.cmarg-*` : S42
+- `.cmarg-remove-btn` : S42
+- `.cmarg-search` : S41
+- `cmargPollTimer` : S28
+- `cmd(icon, title, command, value)` : S37
+- `cmd(id, c, p)` : S30
+- `cmdBlocked(c)` : S31
+- `#collabBanner` : S28, S35
+- `#collabBanner.visible` : S49
+- `#collabBannerClose` : S28
+- `#collabBannerText` : S28
+- `#collabChatDock` : S29
+- `#collabChatFloatBody` : S29
+- `#collabChatInput` : S29
+- `#collabChatInputRow` : S29
+- `#collabChatLog` : S29
+- `#collabChevron.open` : S29
+- `#collabConfigChevron` : S29
+- `#collabConfigDropdown` : S29
+- `#collabConfigSbSection` : S29
+- `#collabd` : S2
+- `#collabDropdown.open` : S29
+- `#collabDropdownInner` : S29
+- `colLabel(c)` : S6
+- `#collabImportBadgeName` : S2
+- `collabImportBase(file)` : S2
+- `#collabl` : S2
+- `collabLandingCancelJoin()` : S2
+- `collabLandingCreate` : S19
+- `collabLandingCreate()` : S2
+- `collabLandingJoin` : S19
+- `collabLandingJoin()` : S2
+- `collabLandingNameChanged(v)` : S2
+- `collabLandingSwitchTab(tab)` : S2
+- `#collabPartCard` : S29
+- `Collage (n/5)` : S38
+- `'collage2'` : S37
+- `'collage5']` : S37
+- `collages()` : S37
+- `.collapse-btn` : S44
+- `collapsed-popup` : S2
+- `collectData()` : S10, S11, S12, S17, S24, S25, S51
+- `collides(m)` : S42
+- `colOpen` : S39
+- `color:var(--ui-link)` : S39
+- `colorchooser1.html` : S2
+- `colSpan` : S20
+- `commit(ops, typing, root, decorative)` : S49
+- `compressImgToDataUrl(src, EXP.scdQuality/100)` : S9
+- `compressImgToDataUrl(src, quality)` : S11
+- `computeStats()` : S37
+- `configParticipantList()` : S29
+- `confirm('Discard your edits?')` : S50
+- `confirmDeletePage()` : S7
+- `confirmHrSelect()` : S4
+- `confirmImgSelect()` : S5
+- `confirmInsertSpecialBtn()` : S7
+- `confirmLinkSelect()` : S5
+- `confirmTableSelect()` : S5
+- `[Content_Types].xml` : S11
+- `contentEditable='false'` : S2
+- `[contenteditable]` : S45
+- `contextWords` : S14
+- `continueSelectionMode()` : S4
+- `contrast(1+con/100)` : S50
+- `#conv-doc-meta-label` : S24
+- `#conv-doc-name-label` : S24
+- `#conv-done-filename-input` : S24
+- `#conv-done-meta` : S24
+- `#conv-pdf-quality` : S24
+- `#conv-pdf-type` : S24
+- `#conv-settings-fab` : S24
+- `#conv-toast-container` : S24
+- `#conv-tr-skip-select` : S25
+- `CONV.fileName` : S24
+- `convCloseSettings()` : S24
+- `convDownloadResult` : S24
+- `convDownloadResult()` : S24
+- `converter-mode` : S1, S12
+- `#converterApp` : S1, S24
+- `_convEventsBound` : S24
+- `convHandleFile` : S24
+- `convHandleFile(file)` : S24
+- `convLoadForSelection(data)` : S24
+- `convOpenSettings` : S24
+- `convOpenSettings()` : S24
+- `convRenderThumbnails(n)` : S24
+- `convReset` : S24, S25
+- `convReset()` : S24
+- `convResizeInput` : S24
+- `convResizeInput(inp)` : S24
+- `convRunTranslate()` : S24, S25
+- `convRunUpdate(data)` : S24
+- `convShowDone(meta)` : S24
+- `convShowPage` : S24
+- `convShowPage('upload')` : S24
+- `convStartConvert` : S24
+- `convStartConvert()` : S24
+- `convToast(msg)` : S24
+- `convTogglePage(num, el)` : S24
+- `convUpdateSelectAllBtn()` : S24
+- `cooldownMs` : S29
+- `Copied.` : S45
+- `_copyCode` : S29
+- `copyDoc` : S31
+- `copyToAll` : S31
+- `copyToAll()` : S30
+- `cpp-*` : S40
+- `.cpp-btn` : S40
+- `.cpp-color-inp` : S42
+- `cpp-primary-btn` : S40
+- `.cpp-section-label` : S40
+- `craftBanner` : S19
+- `craftBanner()` : S5
+- `crc32` : S9, S10
+- `crc32(b)` : S9
+- `CRC_T` : S10
+- `create(id, size, pos, cfg)` : S38
+- `createAbsolutePositionFromRelativePosition(rel, doc)` : S29
+- `createButton` : S8
+- `createCheckBox` : S8
+- `createCollage` : S38
+- `createCollage(size)` : S37
+- `createDocFromPageManagerSelection` : S28
+- `createDocFromPageManagerSelection()` : S10
+- `createDropdown` : S8
+- `createOptionList` : S8
+- `createRadioGroup` : S8
+- `createTextField` : S8
+- `.crop-zone` : S42
+- `_croppedImgData` : S6, S50
+- `crossOrigin` : S10
+- `crossOrigin='anonymous'` : S48
+- `crypto.getRandomValues` : S7, S8, S33
+- `crypto.subtle` : S3
+- `.css` : S39
+- `css()` : S31
+- `CSS.highlights` : S51
+- `_cssAlpha(str)` : S8
+- `_cssColorToRgb(str)` : S8
+- `cssText` : S40, S42, S44
+- `.ctab-swatch` : S42
+- `ctabBuildMap(design)` : S10
+- `ctabColToIndex(letters)` : S10
+- `ctabParseCellList(strOrArr)` : S10
+- `ctabParseRange(part)` : S10
+- `ctabParseRef(ref)` : S10
+- `ctabPlainThumb()` : S10
+- `ctabThumbSvg(item)` : S10
+- `ctl-cmd` : S28, S31
+- `ctl-reply` : S28
+- `ctl-state` : S28, S31
+- `ctlHtml(control, values)` : S30
+- `ctlSend(id, msg)` : S30
+- `ctrlIgnore` : S49
+- `ctrlOnly` : S49
+- `ctrlTimer` : S49
+- `.ctx-item` : S40
+- `ctx-item` : S40
+- `.ctx-popup` : S35, S40
+- `.ctx-popup.bottom-sheet` : S35
+- `ctxCell` : S1
+- `ctxTable` : S1
+- `cubic-bezier(.2,.8,.2,1)` : S36
+- `cubic-bezier(.22,1,.36,1)` : S35
+- `cubic-bezier(.34,1.2,.64,1)` : S40
+- `[cur` : S22
+- `cur/total` : S7, S37
+- `curId` : S30
+- `curPage()` : S37
+- `currentColor` : S11, S12, S45
+- `currentContextPage` : S1
+- `_currentDocDriveId` : S11, S17
+- `_currentDocId` : S1, S17, S33
+- `_currentDocIsLive` : S11, S17, S33
+- `currentIdentity()` : S26
+- `currentRepresentativeStyles()` : S27
+- `cursor:not-allowed` : S40
+- `cursorAbove` : S4
+- `cursorBelow` : S4
+- `curTab` : S30
+- `customCss` : S30, S31
+- `customFonts` : S27
+- `customlinks.json` : S7
+- `customMargins` : S12
+- `#customMarginsEnabled` : S27
+- `customMarginsEnabled` : S12
+- `cx(cmd, value)` : S39
+
+## D
+
+- `d.initial` : S28
+- `d.removed` : S28
+- `d/m/y` : S20
+- `.danger` : S40
+- `darkOff` : S31
+- `darkOn` : S31
+- `data-*` : S40, S47
+- `data-auth` : S7, S10, S36, S49
+- `data-auth="<id>"` : S7
+- `data-banner-locked="true"` : S6
+- `data-bg-t` : S40
+- `[data-bk]` : S44
+- `data-bs` : S40
+- `data-cap-num` : S52
+- `[data-cap-num="fig"]` : S52
+- `data-cap-pos` : S52
+- `data-cap-style` : S52
+- `data-cap-text` : S52
+- `data-cust-bullet` : S5
+- `data-cust-color` : S5
+- `data-cust-digits` : S5
+- `data-cust-type="custom"` : S5
+- `data-dwi` : S14, S37
+- `[data-dwi="mic"]` : S45
+- `[data-dwi="mic_off"]` : S45
+- `[data-dwi="stop_circle"]` : S51
+- `[data-dwi="volume_up"]` : S51
+- `data-ew=id` : S38
+- `data-export="skip"` : S11
+- `data-fmt-ico` : S34
+- `data-fw` : S3, S44
+- `data-fw-file-name` : S3
+- `data-hr-color-type` : S4, S44
+- `data-hr-grad-from` : S44
+- `data-hr-grad-from/to/angle` : S44
+- `data-hr-line-style` : S44
+- `data-img-link` : S6
+- `data-img-onclick` : S6
+- `data-img-onclick="map"` : S48
+- `data-img-redir` : S6
+- `data-label` : S43
+- `data-latex-color` : S13
+- `data-latex-src` : S13, S44
+- `data-locked="1"` : S40
+- `data-map-pins` : S48
+- `data-map-state` : S48, S49
+- `data-mode="play"` : S21
+- `[data-mpsz="WxH"]` : S48
+- `data-no` : S44
+- `data-no-export` : S11
+- `data-no-redir="true"` : S7, S23
+- `data-pdf-ico` : S34
+- `data-pg-key` : S9
+- `data-ph` : S40
+- `data-rot` : S40
+- `data-sb-key` : S44
+- `data-sc-accent` : S40
+- `data-sc-accent="rainbow"` : S40
+- `data-sc-cap` : S52
+- `data-sc-locked` : S41
+- `data-sc-overlap` : S40
+- `data-sc-overlap="0"` : S41, S42
+- `[data-sc-overlap="0"]` : S42
+- `[data-sc-overlap]` : S42
+- `data-scctl-key` : S30
+- `data-scctl-label` : S30
+- `data-scctl-pglock` : S31
+- `data-sh` : S40
+- `data-shape*` : S4
+- `data-shape-id` : S23
+- `[data-shape-type]` : S32
+- `data-snippet-num` : S4
+- `data-stage="edit"` : S41
+- `data-style` : S7
+- `data-tc` : S40
+- `data-undo-ignore` : S49
+- `[data-undo-ignore]` : S49
+- `data-yes` : S44
+- `data.meta.lockImages` : S9
+- `data.meta.title` : S12, S18
+- `data.pages` : S24, S51
+- `data.title` : S2, S11, S12, S18, S24
+- `dataset.f` : S36
+- `dataset.rot` : S40
+- `dataToBytes(url)` : S10
+- `Date.now().toString(36)` : S1
+- `Date.now()_random` : S36
+- `dateTimeMdl` : S41
+- `_db` : S1
+- `DB_NAME='SCEditorDB'` : S1
+- `DB_VER=2` : S1
+- `dbDelete(id)` : S1
+- `dbGetAll()` : S1
+- `dbGetBin()` : S1
+- `dbMoveToBin` : S33
+- `dbMoveToBin(id)` : S1
+- `dbPermanentDelete(id)` : S1
+- `dbRename(id, newTitle)` : S1
+- `dbRestoreFromBin` : S33
+- `dbRestoreFromBin(id)` : S1
+- `dbSaveCurrent()` : S2, S17
+- `dbTouchOpened(id)` : S1
+- `dc_setMode()` : S21
+- `de-DE` : S45
+- `decode(buf, onStage)` : S9
+- `decor(className)` : S49
+- `decorCls` : S49
+- `decStr` : S9
+- `dedupe(t)` : S45
+- `def.badge()` : S38
+- `def.tap()` : S38
+- `(default)` : S31
+- `defaultPagePerm()` : S27
+- `_defaultSaveLocation` : S1, S18
+- `defaultSlot` : S38
+- `defaultSlot(el)` : S38
+- `defaultValue` : S3
+- `defCfg(id)` : S37
+- `deferAct` : S37, S38
+- `deferAct(btn, f)` : S37
+- `defOf` : S38
+- `defOf(id)` : S37
+- `_defwUrlPreview()` : S7
+- `(deg-90)` : S12
+- `del()` : S2
+- `delay(400)` : S24
+- `delay(ms)` : S12
+- `delete_forever` : S39
+- `delete_history` : S39
+- `delete_outline` : S39
+- `delete_sweep` : S39
+- `deleteCol` : S7
+- `deleteContent` : S49
+- `deletedAt` : S1, S33
+- `deleteFcFont(name, item)` : S2
+- `deleteHardLine` : S49
+- `deletePage*` : S31
+- `deletePageManagerPage` : S28
+- `deletePageManagerPage()` : S10
+- `deleteRow` : S7
+- `deleteSoftLine` : S49
+- `deleteTable` : S7
+- `deleteWord` : S49
+- `deniedMessage]` : S28
+- `denyJoinRequest` : S29
+- `denyJoinRequest(id)` : S28
+- `depickField()` : S3, S41
+- `depickImg()` : S6, S40, S43
+- `describe(el)` : S43
+- `describe(el,i) -> {label` : S44
+- `...describe}` : S43
+- `destination-out` : S21, S50
+- `detectLang()` : S45
+- `detectShapes` : S46
+- `deviceId` : S26, S28
+- `{deviceId` : S28
+- `dialog()` : S31
+- `dictationHistMdl` : S45
+- `dictationMdl` : S45
+- `dictLoaded` : S1
+- `dictLoading` : S1
+- `diffChildren` : S26
+- `diffChildren(domParent, yParent, nodeMap)` : S26
+- `digitalSignature` : S3
+- `digits(v,a,b,name)` : S2
+- `digitToCustom(n)` : S5
+- `.dim` : S42
+- `_DIRS8` : S22
+- `disabled()` : S37
+- `dismissBanner` : S29
+- `display:inline-block` : S23
+- `displayScale` : S21, S22
+- `div#<id>NavMenu` : S44
+- `div#scStash.toolbar.sc-stash` : S43
+- `div.apb-choose` : S49
+- `div.ew.ew-<size>` : S38
+- `div.latex-block` : S13
+- `div.sc-body` : S41
+- `div.sidebar.sb-fw` : S44
+- `div.tbx[contenteditable][data-tbx="1"]` : S40
+- `dlBlob` : S24
+- `dlBlob(blob, name)` : S12
+- `_dmDocId` : S18
+- `_dmDocIsLive` : S18
+- `_dmDocIsPinned` : S18
+- `_dmDocTitle` : S18
+- `_dmDragStartY/CurY/ing/_dmSheetH` : S18
+- `_dmInitDrag()` : S18
+- `_dmSheetStack` : S18
+- `.dng` : S30
+- `doAction(a)` : S31
+- `_doApplyFontSize` : S4
+- `_doApplyFontSize(size)` : S5
+- `DOC._lastJson` : S9
+- `DOC._lastTitle` : S9
+- `DOC.flush()` : S1, S11
+- `DOC.lockedTitle` : S1, S11
+- `doc.on('update')` : S26
+- `DOC.opening` : S1, S11, S18, S49
+- `DOC.saveLocal()` : S1, S11
+- `DOC.schedule()` : S9, S36, S49, S51
+- `DOC.startTick()` : S17
+- `doc.transact(..., 'local')` : S27
+- `.doc/.docx/.pdf/.txt/.scd/.uscd/.htm/.html` : S20
+- `docId` : S33, S34
+- `docId (kept)}` : S17
+- `docId}` : S34
+- `{docId}` : S34
+- `dock(o, before)` : S38
+- `DOCK_SEL` : S35
+- `dockChat` : S29
+- `dockChat()` : S29
+- `dockHit(x, y)` : S38
+- `dockSlot(x)` : S38
+- `docProps/app.xml` : S11
+- `docProps/core.xml` : S11
+- `DocsView` : S19
+- `#docTitle` : S1, S12, S17, S18, S20, S27, S28, S31, S51
+- `document.body` : S11, S37
+- `document.execCommand` : S31, S37, S45, S49
+- `document.fonts` : S27
+- `document.fonts.check` : S4
+- `document.fonts.load('16px "<name>"')` : S4
+- `document.fonts.ready` : S8, S33
+- `document.queryCommandState` : S47
+- `document_is_read_only` : S34
+- `doExport` : S30
+- `doExport(fmt)` : S10, S18
+- `doExportWithOpts` : S10, S30
+- `doExportWithOpts(fmt)` : S8
+- `doFind()` : S7, S8
+- `doFindReplace(doReplace)` : S7, S8, S51
+- `doInsertESign()` : S16
+- `_doInsertHR()` : S5
+- `DOMContentLoaded` : S15, S18, S29, S34, S35
+- `domNodeToYType` : S26
+- `domNodeToYType(node, nodeMap)` : S26
+- `_done` : S45
+- `_dontSaveEmpty` : S1
+- `doReplace` : S8
+- `doSearch` : S48
+- `doTranslateDocument()` : S16
+- `doWarpPage()` : S8
+- `.down` : S37
+- `Downloading N file(s)` : S24
+- `downloadPerms` : S26, S29
+- `downloadPerms[myDeviceId]` : S27
+- `.drag` : S41, S42
+- `drag-over` : S24
+- `drag_indicator` : S44
+- `.dragover` : S41
+- `draw()` : S2
+- `draw(g, exporting)` : S48
+- `draw1.html` : S2
+- `drawable(e)` : S46
+- `drawBC(c,sc,b,o)` : S2
+- `drawBgAndBorder(el, cs)` : S9
+- `drawImage` : S36
+- `Drawing...` : S6
+- `_drawInsert(dataUrl)` : S2
+- `drawLabel` : S48
+- `drawPin` : S48
+- `drawQR(c,S,m,o)` : S2
+- `drawStroke` : S46
+- `drawVertRuler(...)` : S10
+- `drawWords(node)` : S9
+- `drive.file` : S6, S16
+- `#driveBackupOverlay` : S18
+- `driveCreateFile(name, content)` : S16
+- `driveDeleteFile(fileId)` : S16
+- `driveFetchAll` : S16
+- `driveFetchAll()` : S17
+- `driveFetchAll(false)` : S17
+- `driveFetchAll(silent)` : S17
+- `_driveFetching` : S17
+- `driveFetchPublicContent(fileId)` : S16
+- `driveGetContent(fileId)` : S16
+- `driveGetPublicPermissionId` : S16
+- `driveIsPublic` : S16
+- `_driveLoaded` : S16, S17
+- `_driveLoaded=false` : S17
+- `driveRemovePublic` : S16, S18
+- `driveRequest` : S6
+- `driveRequest(path, options, _retry)` : S16
+- `driveSaveCurrent()` : S17
+- `driveSetPublic` : S18
+- `driveSetPublic(fileId)` : S16
+- `driveSyncLiveDoc(fileId)` : S18
+- `_driveTitleRenameTimer` : S1
+- `driveUnliveDoc(fileId, deleteFromDrive=true)` : S17
+- `driveUpdateFile` : S17
+- `driveUpdateFile(fileId, content)` : S16
+- `.dt-item` : S42
+- `DT_FORMATS` : S12
+- `dtFilter(q)` : S12
+- `dtSelectedFmt` : S12
+- `dupCards(cards)` : S36
+- `dw-cursor-target` : S5
+- `_dwEnsureCursorOnCurrentPage()` : S5
+- `_dwGetCursorRange()` : S5
+- `--dwi` : S45
+- `.dwi` : S40
+- `_dwPageFromRange(r)` : S5
+- `_dwRangeInEditor(r)` : S5
+- `_dwStartRange(page)` : S5
+- `DX.build({title` : S11
+- `dynamic_form` : S41
+- `dynamicColor` : S22
+- `dynamicSize` : S22
+
+## E
+
+- `E(s)` : S30
+- `e.g` : S46
+- `E.table` : S41
+- `"#e53935"` : S44
+- `'#e53935'` : S46
+- `'ean13'` : S2
+- `ean13bits(d)` : S2
+- `'ean8'` : S2
+- `ecEff()` : S2
+- `echo-all` : S51
+- `#echo-list` : S51
+- `#echo-open-list` : S51
+- `#echo-openers` : S51
+- `echo-pick` : S51
+- `#echo-total` : S51
+- `#echo-words` : S51
+- `echoClear()` : S51
+- `-ed` : S20
+- `edit()` : S2
+- `editableOf` : S45
+- `editFormField(el)` : S3, S44
+- `editImg` : S48
+- `_editingBanner` : S41
+- `_editingImg` : S41
+- `#editorArea` : S7, S8, S12, S19, S20, S27, S31, S32, S39, S42, S45, S46, S47, S49, S52
+- `#editorArea.scrollTop` : S31
+- `#editorAreaWrapper` : S2, S37, S40, S43
+- `#editorArea{filter:blur(6px)}` : S31
+- `#editorArea{zoom}` : S31
+- `#editorContainer` : S1, S2, S18, S32, S33
+- `editorMode` : S12
+- `EditorWidgets` : S37, S38
+- `eject(o)` : S38
+- `el.__scCollabTimer` : S26
+- `el.closest('.sc-banner-shield')` : S43
+- `elementFromPoint` : S40, S43
+- `elementFromPoint().closest('.page-content')` : S40
+- `elementsFromPoint` : S39
+- `em/rem` : S20
+- `embeddedFonts` : S9, S12, S17
+- `embeddedFonts:'ef'` : S9
+- `en-GB` : S45
+- `en-IN` : S45
+- `en-US` : S45
+- `en/de/fr/it` : S48
+- `enabled()` : S28
+- `enc128` : S2
+- `enc39` : S2
+- `encCb` : S2
+- `encItf` : S2
+- `encodeURIComponent` : S2
+- `encodeURIComponent(JSON.stringify(cfg))` : S3
+- `/Encrypt` : S8
+- `encryptPdfBytes(bytes, password)` : S8
+- `endDrag()` : S36
+- `endOnly` : S19
+- `endStroke` : S46
+- `_enlB64u` : S6
+- `_enlCompute(src)` : S6
+- `enlimg.html` : S6
+- `_enlWebp()` : S6
+- `ensureChatFloat()` : S29
+- `ensureChatWidget()` : S29
+- `ensureColorId` : S2
+- `ensureConfigParticipantShell()` : S29
+- `ensureLibLoaded(prefix)` : S12
+- `ensureModal()` : S30
+- `ensureStyle()` : S39
+- `ensureYjs()` : S26, S28
+- `enter()` : S44
+- `enterPageManagerMultiMode(startPage)` : S10
+- `.err` : S32
+- `error:'internal_error'` : S33
+- `error:'missing_docid'}` : S33
+- `error:'unknown_command'` : S34
+- `es-ES` : S45
+- `es/ed/e` : S20
+- `esc(s)` : S12, S29
+- `esc2` : S44
+- `escHtml(str)` : S1
+- `#esignCanvas` : S16
+- `esignClear()` : S16
+- `esignLoadFile(input)` : S16
+- `esignMdl` : S16
+- `esignSwitchTab(tab)` : S16
+- `esignUndo()` : S16
+- `esignUpdateBrush()` : S16
+- `ESX.width` : S16
+- `ESX_FONTS` : S16
+- `esxBind()` : S16
+- `esxBuildFonts()` : S16
+- `esxCv()` : S16
+- `esxExport()` : S16
+- `esxHas()` : S16
+- `esxLoadFile(file)` : S16
+- `esxLoadFonts()` : S16
+- `esxQueue()` : S16
+- `esxRender()` : S16
+- `esxRenderType(ctx, c)` : S16
+- `esxRenderUpload(ctx, c)` : S16
+- `esxReset()` : S16
+- `esxSetInk(hex)` : S16
+- `esxSetText(v)` : S16
+- `esxSetWidth(w)` : S16
+- `esxStroke(ctx, s)` : S16
+- `esxSyncUI()` : S16
+- `esxToggleClean()` : S16
+- `ev.source` : S34
+- `EvalError` : S31
+- `evaluate()` : S20
+- `EventTarget.prototype.dispatchEvent` : S34
+- `.ew` : S37, S39, S40
+- `.ew-b` : S37
+- `.ew-badge` : S37, S38
+- `.ew-bar` : S40
+- `.ew-bin-hot` : S37
+- `.ew-body` : S37, S38
+- `.ew-chip` : S37, S40
+- `.ew-chip-round` : S37
+- `.ew-col-head` : S37
+- `.ew-col-ic` : S37
+- `.ew-col-title` : S37
+- `.ew-collage-grid` : S37
+- `.ew-collage-hint` : S37
+- `.ew-collage-pop` : S38, S40
+- `.ew-crow` : S37
+- `.ew-cval` : S37
+- `.ew-dock` : S38, S40
+- `.ew-dock-mark` : S38, S40
+- `.ew-dock>.ew-docked:not(:first-child)::before` : S40
+- `ew-docked` : S38
+- `.ew-drag` : S37
+- `ew-drag` : S38
+- `.ew-drag.ew-hot` : S37
+- `.ew-drop` : S37
+- `ew-drop` : S38
+- `.ew-f` : S37
+- `.ew-fab` : S37, S38
+- `.ew-gear` : S37
+- `.ew-goal` : S37
+- `.ew-grid` : S37
+- `.ew-grip` : S37, S38
+- `.ew-grp-lbl` : S37
+- `.ew-icon-prev` : S37
+- `.ew-in` : S37
+- `ew-in` : S38
+- `.ew-lbl` : S37
+- `.ew-link` : S37
+- `.ew-mask` : S37
+- `.ew-mbox` : S37
+- `.ew-mbtn` : S37
+- `.ew-mdl` : S37, S39
+- `.ew-menu-hint` : S37
+- `.ew-menu-hint{contain:inline-size}` : S39
+- `.ew-mfoot` : S37
+- `.ew-mhdr` : S37
+- `.ew-note` : S37, S40
+- `.ew-out` : S37
+- `ew-out` : S38
+- `.ew-pill` : S37
+- `.ew-placed` : S37
+- `ew-placed` : S38
+- `.ew-pop` : S37
+- `.ew-pop-foot` : S37
+- `.ew-pop.ew-collage-pop` : S37
+- `.ew-pop.up.al-l` : S38
+- `.ew-prev` : S37
+- `.ew-primary` : S37
+- `.ew-sec-box` : S42
+- `.ew-sec-lbl` : S37, S42
+- `.ew-seg` : S37, S42
+- `.ew-stat` : S37
+- `.ew-sz` : S37
+- `.ew-tbarrow` : S40
+- `.ew.ew-child` : S37
+- `.ew.ew-docked` : S40
+- `.ew.ew-icon` : S37
+- `.ew.open` : S37
+- `#ewBin` : S37, S38, S39
+- `#ewColMdl` : S38
+- `#ewDdList` : S38, S42
+- `#ewDdList{max-width:300px}` : S39
+- `#ewDock` : S38
+- `#ewDockMark` : S38
+- `#ewStyles` : S36, S37
+- `execCommand` : S4, S30, S46, S47
+- `execCommand('copy')` : S33
+- `execCommand('delete')` : S45
+- `execCommand('fontName')` : S14
+- `execCommand('fontSize','7')` : S14
+- `execCommand('formatBlock', false, tag)` : S3
+- `execCommand('insertHTML')` : S13
+- `execCommand('insertText')` : S13, S45, S51
+- `execCommand('paste')` : S5
+- `execCommand('undo')` : S49
+- `execCommand(cmd, false, value\|\|null)` : S14
+- `execJs(code, reply)` : S31
+- `_executeDeletePage` : S7, S10, S28
+- `_executeDeletePage(pageEl)` : S7
+- `exit()` : S44
+- `exitPageManagerMultiMode()` : S10
+- `exp-*` : S40
+- `exp-do-btn` : S40
+- `.exp-fmt-tab` : S8
+- `EXP.jpgFmt` : S9, S33
+- `EXP.pdfQuality` : S24
+- `EXP.pdfTech` : S24
+- `EXP[fmt+'Quality']` : S8
+- `EXP[key]` : S8
+- `expandPercent` : S14
+- `#expOpts-<fmt>` : S8
+- `EXPORT_FNS` : S30, S31
+- `exportDOCX` : S30, S33
+- `exportDOCX()` : S8, S11
+- `exportedAt` : S9, S12
+- `exportImgWithOpts` : S1, S28, S33
+- `exportImgWithOpts()` : S8, S9, S24
+- `exportJPG` : S30
+- `exportJPG()` : S11
+- `exportJson` : S31
+- `exportJson()` : S30
+- `#exportMdl` : S10
+- `exportMdl` : S8, S11
+- `exportPageFilter` : S1
+- `exportPDF` : S30, S33
+- `exportPDF()` : S8, S10, S24
+- `exportPDFNative` : S8, S9, S30, S33
+- `exportPDFNative()` : S8, S24
+- `exportPDFStructured` : S8, S30, S33
+- `exportPDFStructured()` : S8, S24
+- `exportSCD` : S28
+- `exportSCD()` : S10
+- `exportSCDWithOpts` : S9, S28
+- `exportSCDWithOpts()` : S8
+- `exportSilent` : S1
+- `exportTXT` : S30
+- `exportTXT()` : S9, S11
+- `exportTXTWithOpts` : S30
+- `exportTXTWithOpts()` : S8, S9
+- `exportUSCD` : S28, S30
+- `exportUSCD()` : S9
+- `Extended_Pictographic` : S20
+- `extractFontNameFromUrl(url)` : S4
+
+## F
+
+- `f(selectedText)` : S37
+- `'#f59f00'` : S46
+- `f_<key>` : S30
+- `f_copy` : S31
+- `f_cut` : S31
+- `f_paste` : S31
+- `f_typing` : S31
+- `fabric.Canvas('fabricCropCanvas', {selection:true})` : S6
+- `#fabricCropMdl` : S6
+- `.fail(msg)` : S33
+- `failedAttempts` : S28
+- `"#fb8c00"` : S44
+- `'#fb8c00'` : S48
+- `_fbSavedRange` : S3
+- `.fc-*` : S42
+- `fc-*` : S40
+- `fc-font-item` : S40
+- `.fc-style-item` : S3
+- `FC.savedRange` : S2, S4
+- `_fcAddCustomFonts(newFonts, label)` : S4
+- `fcApplyFancyFont(fontDef)` : S4
+- `_fcBuildFancyMap(fontDef)` : S4
+- `_fcCloseSwipeReveal()` : S4
+- `fcFancyTransform(text, map)` : S4
+- `_fcGetBaseForNode(tn)` : S4
+- `_fcLoadedOnlineFonts` : S12
+- `_fcLoadPersistedCustomFonts()` : S4
+- `_fcNormalizeFancyList(raw)` : S4
+- `#fcScopeDoc` : S2
+- `#fcScopeRow` : S2
+- `#fcScopeSel` : S2
+- `fcSelectFont(name)` : S2
+- `FEATURE(key, label, fns, cmds)` : S30
+- `feed(blob, name)` : S19
+- `fetch(..., {cache:'no-cache'})` : S19
+- `#fetchdoc(` : S33
+- `#fetchdoc(docid)` : S33
+- `fetchIconNamesFromGitHub(prefix)` : S12
+- `fetchIconSvg(url)` : S12
+- `fgFor(bg)` : S37
+- `FIELD_TYPES` : S3
+- `fieldname="val1","val2","val3"` : S14
+- `fieldPropsMdl` : S41
+- `fields=id,name,modifiedTime,size` : S16
+- `Figure.` : S52
+- `fileAttachment` : S3
+- `fileName` : S24
+- `FileReader` : S11
+- `FileReader.readAsText` : S24
+- `fill(_editingImg)` : S52
+- `fill(card)` : S36
+- `fill(null)` : S52
+- `fillPanel` : S40
+- `fillPanel()` : S40
+- `filter(f)` : S20
+- `filter(q)` : S39
+- `filter:hue-rotate((h-210)deg) saturate(s)` : S40
+- `filterBtnPresets()` : S7
+- `filterCmargLibrary(q)` : S10
+- `filterCtabLibrary(q)` : S10
+- `filterFcFancyFonts(q)` : S4
+- `filterFcFonts(q)` : S2
+- `filterFcOnlineFonts(q)` : S2
+- `#findCount` : S8
+- `findEntry(data, email)` : S39
+- `#findInput` : S8
+- `findMdl` : S8
+- `findReplaceMdl` : S8
+- `findScroller` : S46
+- `findSetting(tab,key)` : S30
+- `finish()` : S46
+- `finishImport` : S18, S19
+- `finishImport(..., false)` : S11
+- `finishImport(..., true)` : S11
+- `finishImport(data, file, false)` : S11
+- `finishImport(data, file, migrate)` : S11
+- `finishPointer` : S6
+- `.finput` : S40, S41
+- `firstTextEl(range)` : S47
+- `fit()` : S2
+- `fitBounds(s, n, w, e)` : S48
+- `fix(el)` : S34
+- `fixCount` : S14
+- `fixDots` : S46
+- `Fixed N spelling mistake(s)` : S1
+- `fixOf(label)` : S20
+- `fixPunct` : S46
+- `fixSpaces` : S46
+- `flag(el)` : S41
+- `flash()` : S5
+- `flashNow` : S31
+- `flex-shrink:0` : S41
+- `flip(el, label)` : S41
+- `flip(fn)` : S36
+- `floor(r*span/54)` : S43
+- `flush()` : S11, S17
+- `fmt(n)` : S2
+- `fmt-opt` : S40
+- `#<fmt>QualityVal` : S8
+- `fmt_*` : S33
+- `fmt_docx` : S34
+- `fmt_jpg` : S34
+- `fmt_md` : S34
+- `fmt_pdf` : S34
+- `fmt_png` : S34
+- `fmt_scd` : S34
+- `fmt_txt` : S34
+- `fmt_uscd` : S34
+- `fmt_webp` : S34
+- `fmtVer` : S9
+- `fn(icon, title, name, ...args)` : S37
+- `:focus-visible` : S42
+- `focusActivePageContent()` : S12
+- `focusEditor` : S31
+- `focusTarget()` : S45
+- `fold(node, name)` : S20
+- `folder_delete` : S39
+- `@font-face` : S11, S12
+- `font-family` : S20, S46, S47
+- `font-size` : S7, S20, S47
+- `font-size:0` : S41
+- `font-size:Npt` : S14
+- `font[size="7"]` : S14
+- `fontDef._map` : S4
+- `FontFace` : S12, S27
+- `fontFamily` : S3
+- `fontKey` : S16
+- `fontName` : S30
+- `fontPollTimer` : S28
+- `fontPt` : S20
+- `fonts.google.com/specimen/<Family>` : S2
+- `#fontSize` : S3, S5, S37
+- `fontSize` : S3, S5, S30, S47
+- `fontsReq` : S16
+- `fontStep(d)` : S37
+- `Footer...` : S7
+- `#footerEditable` : S14
+- `footerN.xml` : S11
+- `footers[]` : S9
+- `forceDark` : S30
+- `forceLight` : S30
+- `foreColor` : S30, S47
+- `formatBlock` : S30, S37
+- `#formatBlockDropdown` : S3, S35
+- `#formatBlockDropdown.bottom-sheet` : S35
+- `#formatBlockLabel` : S3
+- `formatDate(ts)` : S1
+- `formatDateWithPattern(pattern, now)` : S12
+- `formatSize(bytes)` : S1
+- `formFieldPopupDelete()` : S3
+- `formFieldPopupEdit()` : S3
+- `#formNavMenu` : S44
+- `.forms-dd-back` : S42
+- `forwardDelete` : S30
+- `.fp-*` : S42
+- `.fp-box` : S42
+- `.fp-color` : S42
+- `.fp-colors` : S42
+- `.fp-demo` : S42
+- `.fp-f` : S42
+- `.fp-hidden` : S42
+- `.fp-knob` : S42
+- `.fp-paper` : S42
+- `.fp-style-card` : S42
+- `.fp-styles` : S42
+- `.fp-sw-t` : S42
+- `.fp-switch` : S42
+- `.fp-tog` : S42
+- `.fp-togs` : S42
+- `.fp-two` : S42
+- `.fp-unit` : S42
+- `fpApplyVisibility(type)` : S3
+- `fpBuildAutoPattern(checkedFn, valFn)` : S3
+- `fpEditTarget` : S3, S41
+- `fpGatherConfig(type)` : S3
+- `fpOnActionChange()` : S3
+- `fpPick(selectId, value)` : S3
+- `fpPopulateActionPages(selected)` : S3
+- `#fpPreview` : S42
+- `fpPreviewText(cfg)` : S3
+- `fpRefreshPreview()` : S3
+- `fpSave()` : S3
+- `fpSyncControls()` : S3
+- `fpUpdateStyleControlState()` : S3
+- `fr-FR` : S45
+- `(frameH-28)/h, 1)` : S50
+- `_francLoaded` : S25
+- `#frCase` : S51
+- `#frCount` : S8, S51
+- `#frFindInput` : S8, S51
+- `{from:'Auto-detect'` : S25
+- `#frPages` : S8, S51
+- `#frRegex` : S51
+- `#frReplaceInput` : S8, S51
+- `#frWord` : S51
+- `_fsActiveSpan` : S3, S5
+- `_fsApplying` : S3, S5
+- `_fsRangeUsable(r)` : S5
+- `_fsSavedRange` : S4, S5
+- `ftp://` : S7, S23
+- `fullscreenOn` : S31
+- `Function(actionValue)()` : S3
+- `_fw*` : S3
+- `.fw-*` : S11
+- `.fw-action-control` : S3
+- `.fw-dsig-badge` : S3, S42
+- `.fw-dsig-btn` : S3
+- `.fw-field` : S2, S3, S8, S20, S32, S42, S44
+- `.fw-field.fw-locked` : S40
+- `.fw-field.selected` : S40
+- `.fw-image-holder` : S3
+- `.fw-label` : S44
+- `.fw-live-ctrl` : S3
+- `fw-locked` : S41
+- `.fw-mini-btn` : S3, S42
+- `.fw-sign-canvas` : S3
+- `fw-used-locked` : S3
+- `_fwAllValues()` : S3
+- `_fwApplyAllSizes()` : S3
+- `_fwApplyExactSize(field)` : S3
+- `_fwBarcodeRender(field,cfg,value)` : S3
+- `_fwBound` : S3
+- `_fwCanvasRestore(field,cfg,canvas)` : S3
+- `_fwChoiceMarkup(cfg)` : S3
+- `_fwChoiceValues(cfg)` : S3
+- `_fwEncodeCfg(el, cfg)` : S3
+- `_fwExecuteAction(field)` : S3
+- `_fwFieldValue(field)` : S3
+- `_fwGetCfg(el)` : S3
+- `_fwInteractiveMarkup(cfg)` : S3
+- `_fwMakeInput(cfg, type)` : S3
+- `_fwSelectMarkup(cfg)` : S3
+- `_fwStartSizeWatcher()` : S3
+- `_fwWireAdvanced` : S3
+- `_fwWireAdvanced(field,cfg)` : S3
+- `_fwWireChoices(field,cfg)` : S3
+- `_fwWireDigitalSignature(field,cfg)` : S3
+- `_fwWireInputValidation(field,cfg)` : S3
+- `_fwWireSelect(field,cfg)` : S3
+- `_fwWireSignature(field,cfg)` : S3
+
+## G
+
+- `G.hostChat` : S31
+- `G.hostToast` : S31
+- `G.listeners` : S31
+- `G.nativeAlert` : S31
+- `G.nativeConfirm` : S31
+- `G.origFns` : S31
+- `G.OrigFunction` : S31
+- `G.OrigNotif` : S31
+- `G.timers` : S31
+- `G.wrapped` : S31
+- `#g_id_signin_inline` : S17
+- `gateRules` : S28
+- `gatesInstalled` : S28
+- `gather(preferSel)` : S52
+- `_gen` : S9
+- `genCode()` : S28
+- `genDocId()` : S33
+- `genId` : S33
+- `genId()` : S1, S10, S11, S17, S18
+- `geo:lat,lon?q=lat,lon(label)` : S48
+- `geom()` : S36
+- `get items()` : S43
+- `get(id)` : S30
+- `getAll()` : S33
+- `getBoundingClientRect` : S40, S42
+- `getBoundingClientRect()` : S29
+- `getCellStyleFromControls()` : S6
+- `getClosestWords(word, count=5)` : S1
+- `getCoalescedEvents()` : S46
+- `getCookie(name)` : S2
+- `getCurrentPageEl()` : S7, S40
+- `getCurrentPageNum()` : S7
+- `getCurrentPosition` : S48
+- `getDoc` : S31
+- `getDock()` : S38
+- `getIdentity` : S29
+- `getImageData` : S22
+- `getImgStyleFromControls()` : S6
+- `getImportedFontLinks()` : S4, S12
+- `getLiveIndex()` : S17
+- `getPage` : S31
+- `getPageContentByIndex(n)` : S7
+- `getPageElByIndex(n)` : S7
+- `getPageFooterByIndex(n)` : S7
+- `getPageHeaderByIndex(n)` : S7
+- `getPagesForSearch(#frPages)` : S51
+- `getPagesForSearch(pagesStr)` : S7
+- `getPagesForSearch(str)` : S8
+- `getPredictionWords(partial, count=5)` : S1
+- `getRecentIcons()` : S12
+- `getTemplateLinks()` : S12
+- `getTitle()` : S12
+- `_getToken()` : S16
+- `getTranslateUsage()` : S15
+- `getUserMedia({audio:true})` : S45
+- `getWordFragments` : S8
+- `getWordFragments(textNode, start, end)` : S9
+- `ghostOut` : S35
+- `ghostOut(el, kind, oldClass, oldStyle)` : S35
+- `ghp_` : S20
+- `git/trees/<branch>?recursive=1` : S12
+- `github.com/<user>/<repo>/blob/<path>` : S19
+- `githubHttpError` : S12
+- `globalStyle` : S27
+- `globalStyleObserver` : S28
+- `#gmCount` : S2
+- `#gmOw` : S2
+- `#gmRw` : S2
+- `go(card)` : S36
+- `.good` : S32
+- `google.com/maps/search/?api=1&query=lat` : S48
+- `GOOGLE_API_KEY` : S16
+- `GOOGLE_CLIENT_ID` : S16
+- `_googleUser` : S16, S19
+- `_googleUser.email` : S39
+- `_googleUser.name` : S26
+- `gotoPage(i)` : S37
+- `.grad-chip` : S41
+- `gradientAngle` : S12
+- `.grammar-error` : S13
+- `grammar-error` : S49
+- `grammarCheck` : S1
+- `#grammarSugBox` : S13, S40
+- `grammarTimer` : S1
+- `graphMdl` : S41
+- `grayscale()` : S50
+- `grid-column:auto!important` : S42
+- `gridSpan` : S11
+- `.group` : S30
+- `groupLines` : S46
+- `[Guest]` : S30
+- `guideRaf:0` : S32
+- `guideTimer` : S32
+- `guideTimer:0}` : S32
+
+## H
+
+- `H(id)` : S2
+- `h(x)` : S23
+- `H1-H6` : S20
+- `h1-h6` : S11, S37, S45
+- `H1..H6` : S3
+- `h2c` : S11, S21, S22, S24
+- `h2c(el, opts)` : S10
+- `handle(el, state)` : S35
+- `handleBannerPartClick(el,e)` : S5
+- `handleFcFancyJsonUpload(input)` : S4
+- `handleFinal` : S45
+- `handleFinal(t)` : S45
+- `handleFontUpload(input)` : S2
+- `handleFontUploadFc(input)` : S2
+- `handleForcedDisconnect` : S28
+- `handleForcedDisconnect(message)` : S28
+- `handleImgOnClick(img, e)` : S6
+- `handleImport` : S11, S19
+- `handleImport(file)` : S11
+- `handleMessage` : S28
+- `handleMessage('host', data)` : S28
+- `handleMessage(fromDeviceId, msg)` : S28
+- `handleOneTapCredential(response)` : S17
+- `handleUSCDImport` : S11
+- `handleUSCDImport(file)` : S9
+- `HandwritingStroke` : S46
+- `HarperEngine.isLoaded` : S1
+- `.has` : S38, S40
+- `:has(#sidebar.collapsed)` : S44
+- `has(text, term, endOnly)` : S19
+- `hasContent` : S1
+- `hasL` : S2
+- `hasLetters(s)` : S20
+- `hasTitle` : S20
+- `Header...` : S7
+- `#headerEditable` : S14
+- `headerN.xml` : S11
+- `headers[]` : S9
+- `HeadingN` : S11
+- `headLen(raw)` : S9
+- `headLevel` : S20
+- `headLevel(b)` : S20
+- `-height` : S35
+- `hex(c)` : S10
+- `hexA(bg1, a)` : S40
+- `hexA(bg1,a)` : S40
+- `hexA(bg2,a))` : S40
+- `hexA(hex, alpha)` : S40
+- `.hf-color-wrap` : S42
+- `.hf-sep` : S42
+- `hfApplyFont(type, family)` : S14
+- `hfApplyFontSize(type, size)` : S14
+- `hfFocusRestore` : S13, S14
+- `hfFocusRestore(type)` : S14
+- `#hfFont-footer` : S14
+- `#hfFont-header` : S14
+- `hfFormat` : S13
+- `hfFormat(type, cmd, value)` : S14
+- `hfGetEditable` : S13
+- `hfGetEditable(type)` : S14
+- `hfPopulateFonts` : S2
+- `hfPopulateFonts()` : S14
+- `hfSyncToolbar` : S14
+- `hfSyncToolbar(type)` : S14
+- `hi-IN` : S45
+- `hidden:[keys]` : S44
+- `hiddenFromOthers` : S31
+- `hiddenFromOthers(id)` : S31
+- `hide()` : S40
+- `hideAllMobileSheets()` : S4
+- `hideAllSubmenus()` : S5
+- `hideBannerPopup()` : S6
+- `hideCtxMenu()` : S7
+- `hideCursor` : S30, S31
+- `hideCursorNow()` : S31
+- `hideDoc` : S30, S31
+- `hideFieldPopup()` : S3
+- `hideGrammarSugBox()` : S13
+- `hideHrPopup()` : S4
+- `hideImgPopup()` : S4, S43
+- `hideImportChoice` : S11
+- `hideMobileSheetBackdrop` : S3
+- `hideMobileSheetBackdrop()` : S4
+- `hideResizeH()` : S6
+- `hideRulersForExport` : S21
+- `hideRulersForExport()` : S10, S22
+- `hideSelectors` : S30, S31
+- `hideSpellSugBox()` : S1
+- `hideSubmenu(id)` : S5
+- `hideTextPopup()` : S4
+- `hideTranslateBgNotice` : S16
+- `hideViewingPanel()` : S8
+- `hideWordPredBox()` : S1
+- `highlightMentions(esc(text))` : S29
+- `highlightMentions(escapedText)` : S29
+- `highlightOf` : S47
+- `hiliteColor` : S30, S47
+- `hint(t, err)` : S2
+- `history.replaceState` : S2, S12, S33
+- `history.slice(-4)` : S15
+- `historyRedo` : S49
+- `historyUndo` : S49
+- `histPush(t)` : S45
+- `histRender()` : S45
+- `hit(a, b, margin)` : S38
+- `hit(a,b)` : S42
+- `.hold-fill` : S4
+- `_holdBound` : S4
+- `holdFn` : S5
+- `.holding` : S42
+- `holdTimeout` : S21
+- `/home/name/` : S20
+- `(host)` : S29
+- `Host-controlled` : S30
+- `hostConn` : S26, S28, S29
+- `_hostDeviceId` : S27, S28
+- `hostDeviceId` : S28
+- `hostDeviceId()` : S27
+- `hostOf` : S35
+- `hostSend(msg)` : S31
+- `hostSettings` : S28
+- `.hot` : S37, S42, S43
+- `hover()` : S36
+- `(hover:none)` : S40, S41
+- `_hrBound` : S4
+- `hrCollapsed` : S2
+- `#hrColorInp` : S4, S44
+- `#hrColorInp_btn` : S44
+- `#hrColorInpCollapsed` : S4
+- `[{href` : S48
+- `#hrGradAngle` : S44
+- `#hrGradFrom` : S44
+- `#hrGradTo` : S44
+- `_hrInsertConfirm()` : S5
+- `_hrInsertStyle(style)` : S5
+- `.hrnav-cancel` : S44
+- `.hrnav-confirm` : S44
+- `.hrnav-panel` : S35, S44
+- `#hrNavConfirm` : S4
+- `_hrNavFlashTimer` : S4
+- `_hrNavHoldTimer` : S4
+- `#hrNavList` : S4
+- `#hrNavMenu` : S35, S44
+- `_hrNavSelectedHr` : S4
+- `#hrOpacityLbl` : S4
+- `#hrOpacitySlider` : S4
+- `#hrPopup` : S4
+- `hrPopup` : S2
+- `hrPopupAction(action)` : S4
+- `hrPopupApplyColor` : S44
+- `hrPopupApplyColor()` : S4, S44
+- `hrPopupApplyOpacity` : S44
+- `hrPopupApplyOpacity()` : S4
+- `hrPopupSetColor(color)` : S4
+- `_hrPopupSuppressHide` : S4
+- `_hrPopupTarget` : S44
+- `hrStyleSolid/Dotted/Dashed` : S4
+- `#hrWidthLbl` : S44
+- `#hrWidthSlider` : S44
+- `.hrx-sw` : S44
+- `HRX_COLORS` : S5
+- `hrxAccentHex()` : S44
+- `hrxApplyWidth(v)` : S44
+- `hrxHelpers` : S44
+- `hrxInsPick(c)` : S5
+- `#hrxInsPrev` : S5
+- `hrxInsSync()` : S5
+- `hrxPaint(el, sp)` : S44
+- `hrxPickColor(c)` : S44
+- `#hrxPill` : S44
+- `#hrxPrevLine` : S44
+- `hrxSpecFromHr(hr)` : S44
+- `hrxStyles3` : S44
+- `hrxSyncPopup()` : S44
+- `hsl(h+4.3, 24.1%, 11.4%)` : S44
+- `hsl(h-0.2, 78.7%*s, 46.1%+l)` : S40
+- `hTag` : S20
+- `html2canvas` : S10
+- `HTMLAnchorElement.prototype.click` : S34
+- `htmlToMarkdown` : S33
+- `htmlToMarkdown(el)` : S9
+- `[hue` : S39
+- `hue-rotate` : S39
+- `hue-rotate(deg)` : S50
+
+## I
+
+- `iAmChatDisabled()` : S28
+- `iAmMuted()` : S28
+- `ic(name)` : S41
+- `.ic-count` : S41
+- `.ic-hint` : S41
+- `.ic-libbar` : S41
+- `.ic-search` : S41
+- `.ic-status` : S41
+- `.ic-svg-input` : S41
+- `.icon-angle-row` : S41
+- `.icon-btn` : S40
+- `icon-btn` : S40
+- `.icon-color-row` : S41
+- `.icon-grid` : S41
+- `.icon-grid-item` : S41
+- `.icon-lib-chip` : S41
+- `.icon-lib-rail` : S41, S42
+- `.icon-mode-btn` : S41
+- `.icon-mode-toggle` : S41
+- `.icon-reload-btn` : S41
+- `.icon-search-chip` : S41
+- `.icon-search-chip-group` : S41
+- `.icon-search-filter-row` : S41
+- `icon:'dashboard_customize'` : S37
+- `ICON_LIBS` : S12
+- `iconAppendBatch` : S12
+- `iconColor:null` : S37
+- `iconColorMode` : S12
+- `iconDbOpen/Get/Put` : S12
+- `_iconGridObs` : S12
+- `iconLibFilter` : S12
+- `iconLibState[prefix]` : S12
+- `iconMdl` : S41
+- `iconNow` : S37
+- `iconNow()` : S37
+- `iconObsCallback` : S12
+- `iconRawUrlBuilder` : S12
+- `icons/` : S12
+- `icons/outline/` : S12
+- `iconSearchAppendBatch` : S12
+- `iconSearchDebounced` : S12
+- `iconSearchObsCallback` : S12
+- `_iconSearchToken` : S12
+- `iconSelected` : S12
+- `iconSvgCache` : S12
+- `id,name,modifiedTime,size` : S17
+- `id-ID` : S45
+- `{id:'n1'` : S2
+- `#<id>NavConfirm` : S44
+- `#<id>NavList` : S44
+- `idBadge` : S30, S31
+- `idBadgeText` : S30
+- `IDBObjectStore.prototype.put` : S33
+- `ident(r)` : S31
+- `idForceColor` : S30, S31
+- `idForceName` : S30, S31
+- `idLockColor` : S30
+- `idLocked` : S31
+- `idLocked('name'/'color')` : S31
+- `idLockName` : S30
+- `idLockPfp` : S30, S31
+- `idNoCursor` : S30, S31
+- `idNoJoinNotif` : S30, S31
+- `idNoPresence` : S30
+- `(idx+1)/TIPS.length` : S12
+- `if (!isHost) return;` : S29
+- `ignore(selector)` : S49
+- `ignoreSels` : S49
+- `_igWorker` : S6
+- `(ilvl+1)*720+360` : S11
+- `.image-resize-handle` : S8, S11, S42
+- `image/img/photo/picture/screenshot` : S20
+- `image/png` : S50
+- `#imageMdl` : S6
+- `imageMdl` : S41
+- `imageSmoothingQuality='high'` : S50
+- `img,table,svg,canvas,[contenteditable]` : S47
+- `img-active` : S43
+- `img-locked` : S4, S41
+- `.img-selected` : S36
+- `img.img-locked` : S27
+- `.../img/verifiedonlybottomright.png` : S39
+- `#imgAltText` : S6
+- `_imgBound` : S6
+- `#imgCapNum` : S52
+- `#imgCapPos` : S52
+- `#imgCapStyle` : S52
+- `#imgCapText` : S52
+- `imgChipSel(btn, groupId)` : S6
+- `imgChipSelById(groupId, val)` : S6
+- `imgChoose('insert')` : S6
+- `imgClearPick()` : S6
+- `imgCollapsed` : S2
+- `imgCtrlPreview` : S50
+- `imgCtrlPreview()` : S6
+- `imgData` : S1, S21, S22
+- `imgData}` : S21
+- `imgData}]` : S22
+- `imgDeleteDrive(item)` : S6
+- `_imgEl(id)` : S6
+- `imgEnlargeOpen(img)` : S6
+- `imgEnlDisable` : S6
+- `imgEnlUrl(src)` : S6
+- `imgExportHref(el)` : S11
+- `imgExportHref(img)` : S6
+- `imgExtractUrls(html, base)` : S6
+- `imgFetchHtml(url)` : S6
+- `imgFetchUrl` : S19
+- `imgFetchUrl()` : S6
+- `imgGenCheck()` : S6
+- `imgGenEnd()` : S6
+- `imgGenLoadHelper()` : S6
+- `imgGenReset()` : S6
+- `imgGenStart()` : S6
+- `imgGenStatus(t)` : S6
+- `imgIsDirect(url)` : S6
+- `imgLink` : S48
+- `imgLoadDrive(force)` : S6
+- `_imgLoadEl` : S50
+- `_imgLoadEl(src)` : S6
+- `#imgNavConfirm` : S4
+- `#imgNavList` : S4
+- `#imgNavMenu` : S35
+- `#imgOnClickType` : S6
+- `imgOnClickTypeChange()` : S6
+- `imgOpenDrivePicker()` : S6
+- `imgPickDrive(item)` : S6
+- `imgPickRemote(item)` : S6
+- `#imgPopup` : S4
+- `imgPopup` : S2
+- `imgPopupDelete()` : S4
+- `imgPrimary()` : S6
+- `#imgPrimaryBtn` : S6
+- `imgRedir` : S48
+- `_imgRefresh()` : S6
+- `imgRenderGrid(grid, items, onPick, onDelete)` : S6
+- `imgRenderPicked()` : S6
+- `imgResetControls` : S52
+- `imgResetControls()` : S6
+- `#imgResizeOverlay` : S42
+- `#imgSelectionBorder` : S11
+- `imgSetImage(src, name)` : S6
+- `imgSetPreview` : S50
+- `imgSetPreview(src)` : S6
+- `imgSrcTab(name, silent)` : S6
+- `_imgTapStart/_imgTapEnd` : S6
+- `_imgToDataURL(imgEl, cssW, cssH)` : S8
+- `imgToDataURL(url, headers)` : S6
+- `imgTogglePreview(force)` : S6
+- `imgUrlStatus(t)` : S6
+- `imgworker2.js?v=225` : S6
+- `impDis()` : S37
+- `#impDrop` : S32
+- `impFetchUrl` : S19
+- `impFetchUrl()` : S19
+- `#impFile` : S32
+- `impFiles(files)` : S33
+- `impImportDriveFile(f)` : S19
+- `#impLink` : S32
+- `impLink(text)` : S33
+- `#impLinkBtn` : S32
+- `#impList` : S32
+- `impLoadDrive(force)` : S19
+- `impOpenDrivePicker()` : S19
+- `#import` : S33
+- `import('./vendor/yjs.mjs')` : S26
+- `#import[l|d]` : S33
+- `#importBtn` : S2, S27, S37
+- `#importChoice` : S11
+- `importChoiceDirect()` : S11
+- `importChoiceUpdate()` : S11
+- `#importd` : S33
+- `#importDZ` : S11, S19
+- `importDZ` : S11
+- `importedFontLinks` : S9, S12
+- `importedFontLinks:'fl'` : S9
+- `importJson` : S31
+- `importJson()` : S30
+- `#importl` : S33
+- `#importScreen` : S32, S33
+- `#importStatus` : S42
+- `#impRecentsBtn` : S32
+- `impRow(name, status)` : S33
+- `impSave` : S34
+- `impSave(data, fallbackName)` : S33
+- `#impSrcDriveTab` : S19
+- `impSrcTab(name, silent)` : S19
+- `#impSrcWrap` : S19
+- `#impUrlInput` : S19
+- `impWhy()` : S37
+- `In this session (N)` : S29
+- `in_recycle_bin` : S34
+- `inBin` : S33
+- `inBin}` : S33
+- `inCollage` : S38
+- `.ind` : S32
+- `_indentMarker` : S3
+- `#indentPopup` : S3
+- `_indentSavedRange` : S3
+- `indexOf` : S8
+- `inh.link` : S11
+- `init()` : S13, S48
+- `initConverterUI(mode)` : S24
+- `initEditor()` : S2, S33
+- `initESignCanvas()` : S16
+- `initHoldDetection()` : S2, S4
+- `initPageIndicatorDrag()` : S7
+- `initTheme()` : S2, S12
+- `initTips()` : S2, S12
+- `initTokenClient` : S16
+- `injectOnlineFontLink(url, fontName)` : S4
+- `ink(c)` : S2
+- `ink:[[xs` : S46
+- `#inkTraceCanvas` : S22
+- `inkTraceClose()` : S22
+- `#inkTraceFab` : S22, S36, S37, S39
+- `#inkTraceGallery` : S22
+- `inkTraceGalleryClose()` : S22
+- `inkTraceLaunch()` : S21, S22
+- `#inkTraceOpenEditorWrap` : S22
+- `#inkTraceOverlay` : S22
+- `#inkTracePanel` : S22, S36, S37, S39
+- `#inkTracePanel.open` : S40
+- `inkTracePauseResume()` : S22
+- `#inkTracePenTip` : S22
+- `#inkTraceProgressFill` : S22
+- `INLINE_TAGS` : S11
+- `inlineNodes` : S11
+- `inlineStats` : S20
+- `inLogo` : S2
+- `innerHeight-40]` : S29
+- `innerHTML` : S34
+- `innerText` : S11, S52
+- `innerWidth-60]` : S29
+- `inPlainPage` : S40
+- `input/select/textarea` : S49
+- `input/textarea/select` : S49
+- `input[type=color]` : S40, S46
+- `inputType` : S31
+- `.insert-box` : S42
+- `.insert-box.ew-menu-box` : S37
+- `.insert-box.ew-sec-box` : S37
+- `insertAt(index)` : S36
+- `insertAtCursor` : S12, S34, S48
+- `insertAtCursor(img)` : S2
+- `insertAtCursor(node)` : S7
+- `insertBanner()` : S6
+- `insertBeforeLast()` : S49
+- `insertChunk(s)` : S45
+- `insertCompositionText` : S49
+- `insertDateTime()` : S12
+- `#insertDdBtn` : S38
+- `#insertDdBtn.ew-bin-on` : S37
+- `#insertDropdown` : S3, S35
+- `#insertDropdown.bottom-sheet` : S35, S42
+- `insertHoldNavExtra` : S44
+- `insertHorizontalRule` : S30
+- `insertHr` : S46
+- `insertHR()` : S5
+- `insertHTML` : S7, S30, S46
+- `insertImage` : S30, S52
+- `insertImage()` : S2, S6
+- `insertLatexFormula()` : S13
+- `_insertLatexSymbol(cmd)` : S13
+- `insertLineBreak` : S30, S40, S45
+- `insertLink` : S30
+- `insertLink()` : S7
+- `insertOrderedList` : S5, S30
+- `insertParagraph` : S30, S40, S45
+- `insertReplacementText` : S49
+- `insertSelectedIcon()` : S12
+- `insertShape()` : S23
+- `insertSpecialBtn(type)` : S7
+- `insertTable` : S30
+- `insertTable()` : S6
+- `insertTable(range, rows, cols)` : S46
+- `insertText` : S4, S30, S31, S37, S46, S49
+- `insertText(range, segs)` : S46
+- `insertUnorderedList` : S30
+- `insertWordPrediction(word)` : S1
+- `_inSession` : S29
+- `installActionGates` : S28
+- `installActionGates()` : S28
+- `installGuards()` : S31
+- `installGuardsOnce` : S31
+- `installGuardsOnce(heal)` : S31
+- `installRecentsGate` : S28
+- `installRecentsGate()` : S28
+- `interimResults` : S45
+- `IntersectionObserver` : S12, S36
+- `inventory_2` : S43
+- `invert(100%)` : S50
+- `is/are/was/were/been/being/be/am` : S20
+- `IS_ANDROID` : S45
+- `isActionPart` : S6
+- `isActive` : S45, S46
+- `isArmed` : S47
+- `_isAuthenticating` : S16
+- `isAuto(c)` : S46
+- `isBannerLocked` : S41
+- `isBannerLocked(b)` : S6
+- `isBlockDisp(d)` : S11
+- `isCol` : S37
+- `isDark()` : S37
+- `isDocEmpty()` : S17
+- `isDocLive(docId)` : S17
+- `isDragging` : S1
+- `_isHost` : S29
+- `isHost` : S26, S28
+- `isLegacyFile` : S33
+- `isLegacyFile(data)` : S11
+- `isLoaded` : S13
+- `isLoading` : S13
+- `_isLoadingData` : S1, S7, S49
+- `isLocked(b)` : S40
+- `isP` : S9
+- `isResizing` : S1
+- `isShown(kind, class, style)` : S35
+- `isSkippable(el)` : S11
+- `isValidWord(word)` : S1
+- `isWord(w)` : S46
+- `it-IT` : S45
+- `it.html` : S43
+- `IT.penSize` : S22
+- `IT.speed` : S22
+- `_itBlit()` : S22
+- `_itColor(x,y)` : S22
+- `_itDensity(x,y)` : S22
+- `_itDone()` : S22
+- `_itFindStart()` : S22
+- `.itg-page-label` : S42
+- `_itMarkDraw(from,to)` : S22
+- `_itNeighbors(x,y)` : S22
+- `itPanelApply()` : S22
+- `#itPanelPen` : S22
+- `#itPanelPenVal` : S22
+- `#itPanelSpeed` : S22
+- `#itPanelSpeedVal` : S22
+- `#itPauseBtn` : S22
+- `_itShowGallery()` : S22
+- `_itSnapshotPage()` : S22
+- `_itStartPage(idx)` : S22
+- `_itSyncPanel()` : S22
+- `_itTick` : S22
+- `_itTick(now)` : S22
+
+## J
+
+- `J.Smith` : S46
+- `J0(d)` : S9
+- `ja-JP` : S45
+- `javascript...` : S23
+- `join-approved` : S28
+- `join-pending` : S28
+- `join-rejected` : S28
+- `join-request` : S28
+- `_joinClicked` : S29
+- `joinerDeviceId` : S28
+- `joinLeaveNotifsEnabled` : S28
+- `joinSession` : S29
+- `joinSession(code, password)` : S28, S29
+- `joinSilenced` : S31
+- `joinSilenced(name)` : S31
+- `#jpgBundle` : S9
+- `jpgFmt` : S8
+- `JSON.parse` : S11, S24, S51
+- `JSON.stringify(collectData(), null, 2)` : S51
+- `JSON.stringify(S0)` : S31
+- `JSON.stringify(updated, null, 2)` : S24
+- `justBroke` : S45
+- `justifyLeft/Right/Center/Full` : S30
+
+## K
+
+- `.katex` : S3
+- `.katex-display` : S3, S41
+- `.katex{font-size:1em}` : S41
+- `keepIO` : S9
+- `keepKids` : S38
+- `keepNext` : S11
+- `keepSubmenu(id)` : S5
+- `keepTitle` : S41
+- `[key` : S12
+- `key: caretKey()}` : S45
+- `kickUser` : S28, S29
+- `kickUser(id)` : S28
+- `kids(id, side)` : S2
+- `kindOf(el)` : S35
+- `ko-KR` : S45
+
+## L
+
+- `l (label)` : S23
+- `(l+1)*720` : S11
+- `.l/.r` : S40
+- `.label` : S30
+- `label.sc-ov-row` : S42
+- `labelBold` : S3
+- `labelColor` : S3
+- `labelSize` : S3
+- `langPair` : S16, S25
+- `language-not-supported` : S45
+- `laser-mode` : S21
+- `_laserColor()` : S21
+- `laserHue` : S21
+- `laserRaf` : S21
+- `laserTrails` : S21
+- `last()` : S20
+- `lastAct` : S31
+- `lastBI` : S49
+- `lastChatSentAt` : S28
+- `lastClick` : S47
+- `lastDrag` : S36
+- `lastEmail` : S39
+- `lastFrameTime` : S22
+- `_lastFwUid` : S3
+- `lastHash}` : S33
+- `lastImgExport` : S1
+- `lastIns` : S45
+- `_lastJson` : S17
+- `lastKnown` : S49
+- `lastLoaded` : S9
+- `lastOp` : S30
+- `lastOp[id]` : S30
+- `lastOpened` : S1, S33
+- `lastOpened (kept from existing)` : S17
+- `lastOpened:0` : S33
+- `lastRange` : S1
+- `lastReset` : S7
+- `lastSeenChatCount` : S29
+- `lastSel` : S49
+- `lastSel:null` : S32
+- `_lastTitle` : S17
+- `lastToast:0` : S32
+- `lastTouchAt` : S43
+- `lastTry` : S39
+- `lastType` : S49
+- `\LaTeX` : S13
+- `.latex-block` : S13, S42, S44
+- `.latex-body` : S41
+- `.latex-inline` : S42, S44
+- `LATEX_COLOR_PRESETS` : S13
+- `LATEX_SYMBOLS` : S13
+- `LATEX_TEMPLATES` : S13
+- `latexClearInput()` : S13
+- `_latexColor` : S13
+- `_latexCurrentPalCat` : S13
+- `latexCustomColor` : S12
+- `_latexEditEl` : S13, S41
+- `latexMdl` : S13, S41
+- `_latexMode` : S13
+- `#latexNavMenu` : S44
+- `#latexPreview` : S41
+- `#latexPreviewError` : S42
+- `latexRenderAll()` : S13
+- `latexRestoreRange()` : S13
+- `_latexSavedRange` : S13
+- `latexSaveRange()` : S13
+- `latexSymSearch(q)` : S13
+- `layers_clear` : S41
+- `layout()` : S2, S48, S52
+- `LAYOUT_PAGES` : S20
+- `LAZY._lockSrcs` : S11
+- `LAZY._wcNow` : S7
+- `LAZY.enabled` : S7
+- `LAZY.manual` : S10
+- `LAZY.threshold` : S10
+- `lazyAutoCheck()` : S10
+- `_lazyBuildPages(data)` : S10
+- `_lazyCardBtn()` : S9
+- `_lazyCheck` : S2
+- `_lazyCheck(pc)` : S9
+- `_lazyDone(toast)` : S9
+- `_lazyDrawMap()` : S9
+- `_lazyHydrate(pc)` : S9
+- `lazyHydrateAll(false)` : S8, S9, S11, S51
+- `lazyHydrateAll(toast)` : S9
+- `_lazyIO(root, margin, cb)` : S10
+- `lazyLoadIconThumb` : S12
+- `_lazyObserve()` : S10
+- `#lazyPagesEnabled` : S10
+- `lazyPagesEnabled` : S12
+- `lazyPagesManual` : S12
+- `_lazyPump()` : S9
+- `_lazyStatus(auto)` : S9
+- `_lazyStatusSoon()` : S9
+- `_lazyTrim()` : S9
+- `_lazyTrimSoon(ms)` : S9
+- `_lazyUnload(pc)` : S9
+- `lazyUnpin()` : S9
+- `_lazyWatchDoc()` : S10
+- `_lazyWirePc(pc)` : S9
+- `leaveSession` : S29, S31
+- `leaveSession()` : S28
+- `.left` : S41
+- `left/top` : S12, S22, S29, S42
+- `left:-99999px` : S32
+- `left:-9999px` : S11, S21, S22
+- `levenshtein(a, b)` : S1
+- `_libLoadPromises` : S12
+- `linear-gradient(angle` : S40
+- `linear-gradient(angle, from, to)` : S44
+- `lineCap` : S22
+- `lineJoin` : S22
+- `lineKind(s)` : S46
+- `#lineSpacing` : S20
+- `lineSpacing` : S12
+- `.link-preview-box` : S41
+- `.link-type-btn` : S41
+- `_linkEditTarget` : S41
+- `linkMdl` : S41
+- `#linkNavMenu` : S35
+- `links.edit` : S7
+- `links.view` : S7
+- `liOwn` : S11
+- `list()` : S2
+- `list-style:none` : S5
+- `LIST_FMT[list-style-type]` : S11
+- `#listdoc` : S33
+- `listXml` : S11
+- `listXml(part, el, ctx, inh)` : S11
+- `_liveDocsList` : S17
+- `liveImgs` : S20
+- `liveRange()` : S45, S47
+- `lmBlurPause` : S30, S31
+- `lmClicks` : S30, S31
+- `lmClicksPerSec` : S30
+- `lmEdits` : S30
+- `lmEditsOn` : S30, S31
+- `lmIdle` : S30, S31
+- `lmIdleSec` : S30, S31
+- `lmImgKb` : S30
+- `lmImgSize` : S30
+- `lmKeysPerSec` : S30
+- `lmPaste` : S30, S31
+- `lmPasteChars` : S30
+- `lmRate` : S30, S31
+- `lmSession` : S30, S31
+- `lmSessionMin` : S30, S31
+- `lmUndo` : S30, S31
+- `lmUndoMax` : S30
+- `lnkChipSel(btn, groupId)` : S7
+- `lnkChipSelById(groupId, val)` : S7
+- `#lnkDestType` : S7
+- `#lnkTypeButton` : S7
+- `#lnkTypeLink` : S7
+- `load()` : S19
+- `loadCmargLibrary()` : S10
+- `loadCtabLibrary()` : S10
+- `loadCustomLinkPresets()` : S7
+- `loadData` : S1, S12, S18, S24, S49
+- `loadData()` : S12
+- `loadData(data)` : S11, S12, S18, S24, S33, S51
+- `loadData(JSON.parse(rec.data))` : S1
+- `_loadDataCore(data)` : S12
+- `loadDictionary()` : S1, S46
+- `loadFcCustomUrl` : S19
+- `loadFcCustomUrl()` : S2
+- `loadFcFancyCustomUrl` : S19
+- `loadFcFancyCustomUrl()` : S4
+- `loadFcFancyFonts()` : S3, S4
+- `loadFcOnlineFonts()` : S3
+- `loadFcStyles()` : S3
+- `_loadFontFile(file, autoSelect)` : S2
+- `__loadFontFileCore` : S2
+- `loadIconLibrary` : S12
+- `loadImg(src)` : S10
+- `Loading...` : S39
+- `#loadingScreen` : S2, S33
+- `loadOrCreateDeviceId()` : S26
+- `_loadPicker` : S19
+- `_loadPicker()` : S6
+- `loadPinnedOnlineFonts()` : S4
+- `loadPopupCollapseStates()` : S2
+- `loadTemplateFromHash()` : S2, S12
+- `localAddonsState()` : S28
+- `localeCompare` : S51
+- `localStorage` : S4, S14, S26, S28, S37, S44, S45, S46, S51
+- `localStorage.clear()` : S31
+- `localStorage.sc_live_index` : S17
+- `localStorage.sc_promo_toasts` : S19
+- `localStorage.sc_translate_usage` : S15
+- `localStorage['sc-sheet-dock']` : S35
+- `localStorage['sc-tips-v3']='1'` : S12
+- `localStorage['sc_editor_widgets_v1']` : S38
+- `localStorage['sc_loaded_online_fonts']` : S12
+- `localStorage['sc_recent_icons']` : S12
+- `locateCursor` : S5
+- `locateCursor()` : S5
+- `lock()` : S36
+- `lock_open` : S40, S41
+- `lockedFields` : S1
+- `lockedImageSrcs` : S12
+- `lockedImgs` : S1
+- `lockedTitle` : S17
+- `lockImages` : S9
+- `_lockSrcs` : S9
+- `log(id, s)` : S30
+- `longDoc(c)` : S20
+- `lowOpacity` : S30, S31
+- `lpath(a,b)` : S2
+- `LS_GOAL` : S37
+- `LS_NOTE` : S37
+- `LS_POS` : S37
+- `LS_SIZE` : S37
+- `lsGet` : S37
+- `lsSet` : S37
+- `lucide-icons/lucide` : S12
+- `luhn(d)` : S20
+- `.lx-box` : S41
+- `.lx-chip` : S41
+- `.lx-custom` : S41
+- `.lx-empty` : S41
+- `.lx-err` : S41
+- `.lx-grid` : S41
+- `.lx-input` : S41
+- `.lx-mode` : S41
+- `.lx-modes` : S41
+- `.lx-paper` : S41
+- `.lx-ph` : S41
+- `.lx-search` : S41
+- `.lx-sep` : S41
+- `.lx-sw` : S41
+- `.lx-sw.none` : S41
+- `.lx-sym` : S41
+- `.lx-tabs` : S41
+- `-ly` : S20
+- `_lz` : S12
+- `lz-btn` : S40
+- `lzMB` : S9
+- `lzNear` : S9
+- `lzSub` : S9
+
+## M
+
+- `M.w` : S48
+- `#m=<mime>&d=<base64url>` : S6
+- `mailto://` : S7, S23
+- `mailto:name@x.com` : S23
+- `mailto:x@y.z` : S20
+- `.main-content` : S29, S44
+- `makeCell(tag='td')` : S7
+- `makeDocLive` : S11
+- `makeDocLive(docId)` : S17
+- `makeDocLive(id)` : S1, S18
+- `makeImg` : S48
+- `makeImg(...)` : S7
+- `makeImg(png)` : S23
+- `makeImg(src)` : S6
+- `makeNav` : S44
+- `makeNav(o)` : S44
+- `makeRec()` : S45
+- `makeRow(cols)` : S7
+- `makeSwatch` : S2
+- `makeUniqueTitle` : S18, S33
+- `makeUniqueTitle(base, excludeId)` : S1
+- `#manage` : S34
+- `#manage(` : S33
+- `#manage(<id>)=pin` : S33
+- `#manage(docid)=command` : S33
+- `#manage(id)=command` : S33
+- `manage-mode` : S33
+- `^#manage\(\s*([^()]*?)\s*\)\s*=\s*([A-Za-z0-9_]+)\s*$` : S33
+- `#manageScreen` : S32
+- `Map(base -> fancy)` : S4
+- `mapMdl` : S41, S48
+- `_mapPdfFont(fontFamily)` : S8
+- `maps.apple.com/?ll=..&q=..` : S48
+- `.margin-guide` : S32
+- `marginBottom` : S12
+- `marginLeft` : S3, S12
+- `marginRight` : S12
+- `marginTop` : S12
+- `marginTop/Bottom/Left/Right` : S7
+- `markDel()` : S39
+- `markersEnabled` : S28
+- `markersEnabled()` : S29
+- `markNext` : S42
+- `markNext(on)` : S42
+- `mat(name)` : S37
+- `material-symbols` : S12
+- `.material-symbols-outlined` : S34
+- `material-symbols-outlined` : S41
+- `matrix(text, ec)` : S2
+- `max(0.15, 1 - |dx|/240)` : S28
+- `max(1` : S7, S37
+- `max(1,bw)px style color` : S40
+- `max(10` : S48
+- `max(10, ref*0.4)` : S46
+- `max(14*scale, width*scale*3.5)` : S50
+- `max(16, extent*0.06)` : S46
+- `max(2, size/3)` : S50
+- `max(28` : S48
+- `max(3, size/4)` : S50
+- `max(4, longestSide/60)` : S50
+- `max(5, ref*0.14)` : S46
+- `max(5, words / 50)` : S20
+- `max(78` : S36
+- `max(84` : S43
+- `max(96, longestLine*8.2+3x)` : S2
+- `max(ref*1.2, 24)` : S46
+- `max-age=31536000` : S2
+- `max-height:38px` : S40
+- `max-height:92vh` : S41
+- `max-width:100%` : S16, S32
+- `max-width:520px` : S41
+- `max-width:600px` : S40
+- `max-width:720px` : S41
+- `max-width:768px` : S40, S42
+- `max-width:none` : S23
+- `maxAlternatives=1` : S45
+- `maxChars` : S30
+- `maxCharsOn` : S30, S31
+- `maxLen` : S3
+- `.mbox` : S35, S40, S41, S46
+- `.mbox.scf-box` : S41
+- `.md` : S9
+- `meas(n)` : S2
+- `measure(s)` : S46
+- `mentionNotifsEnabled` : S28
+- `mentionNotifsEnabled()` : S29
+- `menuSize` : S37
+- `messageMentionsMe(text)` : S29
+- `meta.lastLoaded` : S1, S11
+- `meta.pageCount` : S51
+- `.mfooter` : S41
+- `.mg-body` : S45
+- `.mg-custom` : S45
+- `.mg-group` : S45
+- `.mg-lbl` : S45
+- `.mg-pen` : S45
+- `.mg-row` : S45
+- `.mg-stat` : S45
+- `.mg-sw` : S45
+- `.mg-sw.auto::after` : S45
+- `MG.allowOverride` : S12
+- `MG.lastSel` : S32
+- `mgAfterMargins` : S7
+- `mgCandidates(pc)` : S32
+- `mgClampPc(pc)` : S32
+- `#mgDelay` : S46
+- `#mgDyn` : S46
+- `mgEnforce` : S32
+- `mgEnforce(touched, mine)` : S32
+- `#mgFont` : S46
+- `#mgLang` : S46
+- `mgLocalRect(el, pageContentRect, zoom)` : S32
+- `mgNodeLen(n)` : S32
+- `mgObs` : S32
+- `mgOverflow(pc)` : S32
+- `mgPcOf(node)` : S32
+- `_mgReady` : S1, S7
+- `mgRestoreSel(fallbackPc)` : S32
+- `mgRevert(records)` : S32
+- `mgScanPc(pc)` : S32
+- `mgScheduleGuides()` : S32
+- `mgSetBorder(on)` : S32
+- `mgSetOverride(on, silent)` : S32
+- `#mgSmart` : S46
+- `mgSnapAll` : S32
+- `mgSnapAll()` : S32
+- `mgSnapAll(announce)` : S32
+- `#mgStartBtn` : S19, S46
+- `#mgStartLbl` : S46
+- `#mgTb` : S46
+- `mgToast()` : S32
+- `mgUpdateGuides()` : S32
+- `.mhdr` : S41
+- `mic_off` : S37, S45
+- `micStatus()` : S45
+- `migrate-to-drive` : S17
+- `migrate-to-local` : S17
+- `migrateLegacyAbsPositions` : S24
+- `migrateLegacyAbsPositions(data)` : S11, S12, S24
+- `MIGRATION_BUILD` : S1, S11, S12
+- `mime|b64` : S9
+- `min(2` : S11
+- `min(24vh, 184px)` : S41
+- `min(30vh, 220px)` : S41
+- `min(30vh, 240px)` : S41
+- `min(44vh, 370px)` : S41
+- `min(46vh, 320px)` : S41
+- `min(46vh, 380px)` : S41
+- `min(48vh, 400px)` : S41
+- `min(540, window - 48)` : S22
+- `min(560` : S11
+- `min(56vh, 440px)` : S41
+- `min(56vh, 460px)` : S41
+- `min(58vh, 440px)` : S41
+- `min(86vh,760px)` : S30
+- `min(880px,96vw)` : S30
+- `min(96vw, 880px)` : S41
+- `min(96vw, 980px)` : S41
+- `min(expires_in - 60, 59*60)` : S16
+- `min(needed, available)` : S16
+- `min(penalty, pts)` : S20
+- `min(scrollWidth+14, 170)` : S4
+- `min(size, 230)` : S23
+- `min(w,h)/48)` : S48
+- `min(W/w, H/h)` : S32
+- `min-height` : S41
+- `min-height: min(88vh, 620px)` : S41
+- `min-height:108px` : S41
+- `min-height:36px` : S40
+- `min-width:40px` : S46
+- `mindmapOverlay` : S41
+- `miniToggle(id, checked, onchange)` : S29
+- `minLen` : S3
+- `minmax(104px, 1fr)` : S41
+- `minmax(104px,1fr))` : S42
+- `minmax(50px, 1fr)` : S41
+- `minmax(66px, 1fr)` : S41
+- `minmax(80px, 1fr)` : S41
+- `mk(cls, html)` : S41
+- `mkCard(page, cur, i)` : S36
+- `mkWrap` : S44
+- `#mmRedo` : S2
+- `mmTranslate(text)` : S16
+- `#mmUndo` : S2
+- `.mng-actions` : S32
+- `.mng-bar` : S32
+- `.mng-btn` : S32
+- `.mng-card` : S32
+- `.mng-chip` : S32
+- `.mng-drop` : S32
+- `.mng-fill` : S32
+- `.mng-icon` : S32
+- `.mng-item` : S32
+- `.mng-linkbox` : S32
+- `.mng-list` : S32
+- `.mng-or` : S32
+- `.mng-row` : S32
+- `.mng-rows` : S32
+- `.mng-screen` : S32
+- `.mng-spin` : S32
+- `.mng-sub` : S32
+- `.mng-title` : S32
+- `MNG_CMDS` : S33
+- `mngApplyTheme(mode)` : S33
+- `#mngCard` : S32
+- `mngDone(title, sub)` : S33
+- `mngEnsureEditor()` : S33
+- `mngFail(msg, extra)` : S33
+- `mngGoRecents()` : S33
+- `mngHide()` : S33
+- `mngOpenInEditor(id, mode, thenPrint)` : S33
+- `mngPrepPage()` : S33
+- `mngProgress(pct, text)` : S33
+- `mngRun` : S33, S34
+- `mngRunData(rec, inBin)` : S33
+- `mockCard<Id>` : S21
+- `.modal` : S8, S35, S39, S46
+- `modal-closing` : S8, S40
+- `.modal-visible` : S8
+- `modal-visible` : S40
+- `modal._scUM` : S41
+- `.modal.open` : S39, S40
+- `mode(dark)` : S39
+- `#modeEditBtn` : S8
+- `#modeViewBtn` : S8
+- `move_to_inbox` : S43
+- `moveAbove` : S4
+- `moveBelow` : S4
+- `moveDocToLocal(fileId)` : S17
+- `moveDom(i, j)` : S36
+- `moz-extension://` : S34
+- `.mp-off` : S48
+- `#mpH` : S48
+- `#mpInsert` : S41
+- `#mpLabels` : S48
+- `#mpLink` : S48
+- `#mpLocate` : S48
+- `#mpPinDel` : S48
+- `#mpPinPanel` : S48
+- `#mpProv` : S48
+- `#mpSearch` : S48
+- `#mpSearchBtn` : S48
+- `#mpStatus` : S48
+- `#mpStyle` : S48
+- `#mpSw` : S48
+- `#mpToolPan` : S48
+- `#mpToolPin` : S48
+- `#mpW` : S48
+- `mpx/mnx/mpy/mny` : S2
+- `#mpZin` : S48
+- `#mpZout` : S48
+- `msg.t` : S28
+- `multiMode` : S10
+- `MutationObserver` : S7, S19, S26, S27, S32, S34, S35, S39, S41, S42, S44, S49
+- `MutationRecord` : S32
+- `mute(fn)` : S49
+- `Muted (can't send chat)` : S29
+- `myDownloadAllowed()` : S27, S28
+- `_myId` : S29
+- `myPagePerm()` : S27
+- `myPagePerm().canAdd` : S28
+- `myPagePerm().canDelete` : S28
+- `myRole()` : S27
+- `myRoleFor` : S28
+- `myRoleFor(id)` : S28
+
+## N
+
+- `N Drive document(s) loaded` : S17
+- `N image(s)` : S24
+- `N matching permission(s)` : S30
+- `N page(s)` : S24, S36
+- `N page(s) traced` : S22
+- `n(v)` : S37
+- `(n)` : S36
+- `N*52/(2*PI))` : S43
+- `N/total` : S21
+- `\n\n---\n\n` : S1, S9, S11, S33
+- `[^.!?\n]+[.!?]*` : S51
+- `NA(why)` : S20
+- `{name,label,time,document...}` : S3
+- `NaN` : S20
+- `narrow(n)` : S35
+- `nativeExec` : S49
+- `naturalWidth/Height` : S11
+- `navigator.clipboard.readText` : S37
+- `navigator.clipboard.readText()` : S4, S13
+- `navigator.clipboard.writeText/readText` : S31
+- `navigator.createHandwritingRecognizer` : S46
+- `navigator.geolocation` : S48
+- `navigator.language` : S45
+- `navigator.serviceWorker.register("./sw.js")` : S47
+- `NavMenu` : S35
+- `nearEdge` : S40
+- `needEn(c, n)` : S20
+- `new Peer(undefined)` : S28
+- `new WorkerLinter({binary: binaryInlined})` : S13
+- `nextPage` : S11
+- `nextSibling` : S32
+- `nice(minUnits)` : S2
+- `.nm` : S30
+- `NNN-NN-NNNN` : S20
+- `no-speech` : S45
+- `no_download_captured` : S34
+- `no_open_document` : S34
+- `no_page` : S34
+- `noAlertBlock` : S30, S31
+- `noAnim` : S30, S31
+- `noAutoCorrect` : S30
+- `noBackspace` : S30, S31
+- `noClipboard` : S30, S31
+- `noClose` : S30, S31
+- `noConfirm` : S30, S31
+- `noContext` : S30, S31
+- `noDark` : S30, S31
+- `nodeMap` : S26, S29
+- `nodesDone}` : S25
+- `nodeValue` : S51
+- `noDownload` : S30, S31
+- `noDrag` : S30, S31
+- `noDrop` : S30, S31
+- `noEnter` : S30, S31
+- `noEval` : S30, S31
+- `noF12` : S30, S31
+- `noFetch` : S30, S31
+- `noFullscreen` : S30, S31
+- `noKeys` : S30, S31
+- `noLabel` : S3
+- `noLeave` : S30, S31
+- `noLS` : S30, S31
+- `nominatim.openstreetmap.org` : S48
+- `noMouse` : S30, S31
+- `.none` : S42
+- `none/solid/grad` : S40
+- `noNewTab` : S30, S31
+- `noPasteRich` : S30, S31
+- `noPrompt` : S30, S31
+- `noReload` : S30, S31
+- `norm()` : S35
+- `norm(w)` : S45
+- `normalize()` : S13, S15
+- `normalize(modal, cfg)` : S41
+- `normalizeSvgColor(svg)` : S12
+- `_normalizeUrl` : S5
+- `_normalizeUrl(u)` : S7, S23
+- `noScroll` : S30, S31
+- `noSelect` : S30, S31
+- `noShortcuts` : S30, S31
+- `not-allowed` : S45
+- `not_found` : S34
+- `'not_found'` : S33
+- `noTab` : S30, S31
+- `noTabSwitch` : S30, S31
+- `note_add` : S49
+- `notifyPeerEvent` : S28
+- `notifyPeerEvent(name, kind)` : S28
+- `noTimers` : S30, S31
+- `noWheelZoom` : S30, S31
+- `noWS` : S30, S31
+- `noXHR` : S30, S31
+- `noZoom` : S30, S31
+- `nPages` : S20
+- `ns/ew/nwse/nesw-resize` : S40
+- `ntBannerColor` : S30, S31
+- `ntBannerText` : S30, S31
+- `ntDesktop` : S30, S31
+- `ntMuteAll` : S30, S31
+- `ntNoErrors` : S30, S31
+- `ntNoMention` : S30, S31
+- `ntNoPeerEvt` : S30, S31
+- `ntPersistBanner` : S30
+- `ntSound` : S30, S31
+- `ntTitleFlash` : S30, S31
+- `ntTitlePrefix` : S30
+- `ntVibrate` : S30, S31
+- `num(id)` : S2
+- `numbering.xml` : S11
+- `numId` : S11
+
+## O
+
+- `O()` : S2
+- `o.empty` : S44
+- `o.paint()` : S38
+- `o.update()` : S38
+- `oauth2/v3/userinfo` : S17
+- `Object.keys(TR_LANG_MAP).sort()` : S25
+- `objKey(num, gen)` : S8
+- `obs.takeRecords()` : S49
+- `observe()` : S36
+- `offCanvas` : S22
+- `.offensive-word` : S15, S20
+- `offensive-word` : S49
+- `OFFENSIVE_WORDS` : S15
+- `✖ (offline) c` : S30
+- `offsetHeight` : S11
+- `offsetLeft` : S32
+- `offsetLeft/Top` : S36
+- `offsetTop` : S32, S36
+- `offsetTop/Left/Width/Height` : S32
+- `offsetWidth` : S32, S40
+- `.ok` : S32
+- `[ok` : S20
+- `.ok(rec, legacy)` : S33
+- `.olcust-preview-box` : S42
+- `_olCustomDigits[digit]` : S5
+- `old2new` : S24
+- `#old2newl/d` : S1
+- `#olDigitGrid` : S5
+- `oldValue` : S32
+- `olPickerNext()` : S5
+- `_olSelectedLists` : S5
+- `#olStartNum` : S5
+- `.on` : S19, S37, S40, S41, S42, S45
+- `on()` : S31
+- `onAwaitingApproval` : S28
+- `onAwaitingCancelled` : S28
+- `[onclick]` : S35
+- `onConfirm(el)` : S44
+- `onConnected({isHost:false})` : S28
+- `onContextMenu` : S2
+- `onContextMenu(e)` : S5
+- `onDigitInput(inp)` : S5
+- `onDocClick` : S2
+- `onDocClick(e)` : S8
+- `onEnd` : S18
+- `onFontLoaded` : S1
+- `_onGuestColorChanged` : S29
+- `_onGuestNameInput` : S29
+- `onInput` : S19
+- `onJoinError` : S28
+- `onLoadJs` : S30
+- `onMessage` : S30, S31
+- `onMessage(msg)` : S31
+- `onMove` : S18
+- `onPageInputAW` : S2
+- `onPageInputAW(e)` : S1
+- `_onPartSearch` : S29
+- `onPaste` : S2
+- `onPaste(e)` : S7
+- `onReply` : S31
+- `onReply(from, msg)` : S31
+- `onStart` : S18
+- `#opChevron` : S2
+- `.open` : S5, S8, S22, S30, S40, S44
+- `open()` : S39, S44
+- `open(id)` : S30
+- `openAedFromManage()` : S14
+- `openAedFromPopup()` : S14
+- `openAskDocument()` : S15
+- `openAuthModal()` : S17
+- `openBannerModal()` : S5
+- `openBox/closeBox` : S40
+- `openCeOptions()` : S14
+- `openCollabLandingScreen` : S19
+- `openCollabLandingScreen(closable)` : S2
+- `openCollabLandingScreen(false)` : S2
+- `openCollabLandingScreen(true)` : S7
+- `openColorChooser` : S29, S37
+- `openColorChooser('tp_<id>')` : S40
+- `openColSettings` : S38
+- `openDateTimeModal()` : S12
+- `openDB()` : S1
+- `openDriveBackupSheet()` : S18
+- `_openedFromRecents` : S1
+- `openEditBanner()` : S5
+- `openEditImgAttrs` : S52
+- `openEditImgAttrs()` : S6
+- `openEditLinkAttrs()` : S7
+- `openEditorWidgetsMenu()` : S38
+- `openEditTableAttrs` : S41
+- `openEditTableAttrs()` : S7
+- `openESignModal()` : S16
+- `openExpOptions()` : S8
+- `openExportModal` : S28, S30, S37
+- `openExportModal()` : S10, S27
+- `openFabricCrop()` : S6
+- `openFieldPropsModal(type, editEl)` : S3
+- `openFindModal` : S37
+- `openFindModal()` : S7, S8
+- `openFindReplaceModal` : S37
+- `openFindReplaceModal()` : S7, S8
+- `openFn` : S4
+- `openFontChooser('document')` : S37
+- `openFontChooser(scope)` : S2
+- `openFooterModal(applyAll)` : S7
+- `openFormsMenu()` : S3
+- `openHeaderModal(applyAll)` : S7
+- `openHistory` : S45
+- `openHistory()` : S45
+- `openHrNavigator()` : S4
+- `openIconModal()` : S12
+- `openIconStylePanel` : S12
+- `openImageModal()` : S6
+- `openImgNavigator()` : S4
+- `openImportModal` : S28, S37
+- `openImportModal()` : S11
+- `openIndentPopup(e)` : S3
+- `openInlinePanel(panelId)` : S5
+- `openLatexModal(editEl)` : S13
+- `openLatexModal(el)` : S44
+- `openLinkModal()` : S7
+- `openLinkModalFromWordPopup()` : S7
+- `openLinkNavigator()` : S5
+- `#OPENLOCAL=` : S12
+- `openMapModal(img)` : S48, S49
+- `openMdl('pageNavMdl')` : S36
+- `openMdl('shapeMdl')` : S23
+- `openMdl(id, opts)` : S8
+- `openMenu()` : S49
+- `openOlCustomModal()` : S5
+- `openOlStyleModal()` : S5
+- `openPageCertificate()` : S10
+- `openPageNavigator` : S37
+- `openPageNavigator()` : S36
+- `openPageSource()` : S51
+- `openPanel()` : S40
+- `openRad(x, y)` : S43
+- `openRadial` : S43
+- `openRaw` : S30
+- `openRecentsScreen()` : S1, S7
+- `openReport()` : S20
+- `openSettings` : S45
+- `openSettings()` : S20
+- `openShapeModal()` : S23
+- `openSidebar` : S31
+- `openSpecialBtnPicker(type)` : S7
+- `openstreetmap.org/?mlat=&mlon=#map=17/..` : S48
+- `openSummarize(mode)` : S15
+- `openTableModal` : S41
+- `openTableModal()` : S6
+- `openTableNavigator()` : S5
+- `openTranslateModal` : S16
+- `openUlCustomModal()` : S5
+- `openUlStyleModal()` : S5
+- `openWarpPageModal()` : S8
+- `openWarpTitleModal()` : S8
+- `#opPanel` : S2
+- `{options:'enable_pre_space'` : S46
+- `opts.silent` : S7
+- `order:-1` : S44
+- `order:-2` : S44
+- `{order:[keys]` : S44
+- `_<originalName>` : S24
+- `ort-wasm-simd-threaded.asyncify.mjs` : S14
+- `ort-wasm-simd-threaded.asyncify.wasm` : S14
+- `outer.id` : S27
+- `.over` : S16, S32
+- `over(p)` : S43
+- `overBin` : S38
+- `overflow-wrap:anywhere` : S40
+- `overflow-x:auto` : S41
+- `#overflowAlert` : S2
+- `overlayCanvas` : S22
+- `overlayCtx` : S22
+- `overscroll-behavior-x:contain` : S42
+- `overscroll-behavior:contain` : S41, S42
+- `ox/oy` : S21
+
+## P
+
+- `p.addons.active` : S29
+- `p.admin` : S29
+- `p.level` : S31
+- `packages/radix-icons/icons/` : S12
+- `padding-left:0` : S5
+- `paddingLeft` : S3
+- `.page` : S7, S9, S11, S12, S20, S22, S24, S27, S32, S36, S46, S49
+- `page-break-after` : S11
+- `page-break-ui` : S11
+- `.page-content` : S1, S2, S5, S7, S9, S10, S12, S13, S20, S23, S27, S29, S31, S32, S36, S40, S42, S43, S46, S49, S51, S52
+- `.page-content#pageContentN` : S7
+- `.page-content:focus` : S23
+- `.page-content[contenteditable="true"]` : S3
+- `.page-content{visibility:hidden}` : S31
+- `.page-footer-area` : S23, S27, S29
+- `.page-footer-area#pageFooterN` : S7
+- `.page-footer-area'` : S49
+- `.page-header-area` : S23, S27, S29, S49
+- `.page-header-area#pageHeaderN` : S7
+- `.page-indicator` : S40, S44
+- `.page-margin-overlay` : S10, S49
+- `.page-num-stamp` : S7, S30, S49
+- `.page-num-stamp-editor` : S11
+- `.page-outer` : S7, S12, S27, S36, S40, S49
+- `.page-outer[data-scctl-hide]` : S31
+- `.page-scale-ruler` : S40, S49
+- `page0` : S20
+- `pageAt(x,y)` : S43
+- `{pageContent` : S27
+- `#pageCount` : S42
+- `pageCount` : S1, S9, S12, S24
+- `pageCount()` : S9
+- `pageEntry(uid)` : S27
+- `_pageH` : S9
+- `#pageIndicator` : S7, S36, S37, S39
+- `#pageMargin` : S20
+- `pageMargin` : S12
+- `_pageN.ext` : S24
+- `#pageNavMdl` : S36
+- `pageNumbering` : S1, S27
+- `pageObserver` : S28
+- `pageOf(el)` : S42
+- `pageOrder` : S26, S27
+- `pageOuter` : S27
+- `pageOuter<uid>` : S36
+- `pagePermFor` : S29
+- `pagePermFor(deviceId)` : S27
+- `pagePerms` : S26, S27
+- `pagePerms.canAdd` : S29
+- `pagePerms.canDelete` : S29
+- `pagePerms.mode` : S29
+- `pagePerms.pages` : S29
+- `pages:[]` : S27
+- `pages[]` : S9, S21
+- `pagesForPermPicker()` : S29
+- `pageSizes` : S12
+- `pagesNow()` : S36
+- `pageSrcMdl` : S51
+- `pageTotal}` : S15
+- `paint(range)` : S47
+- `paint(sec)` : S44
+- `paintIcon(host, cfg, color)` : S37
+- `paintReport()` : S20
+- `paintSidebar(res)` : S20
+- `palette(k)` : S39
+- `pan(dx, dy)` : S48
+- `-panel-jpg` : S24
+- `.panel-open` : S5
+- `-panel-pdf` : S24
+- `-panel-translate` : S24
+- `panelIO` : S9
+- `parse(text)` : S45
+- `parseCmargPages(str, total)` : S10
+- `parseHTML` : S20
+- `parseInt` : S24
+- `parseInt(...) || default` : S14
+- `parsePages` : S51
+- `parsePnPages(str, S.pageCount)` : S8
+- `parsePnPages(str, total)` : S7
+- `parseRGBA` : S47
+- `Part(B, maxW)` : S10
+- `part.maxW` : S11
+- `participantCardHtml(p)` : S29
+- `pass(ok, d)` : S20
+- `passwordEnabled` : S28, S29
+- `{passwordEnabled` : S28
+- `pastePlain` : S5
+- `patchArrayMinimal` : S26
+- `patchArrayMinimal(...)` : S26
+- `patchGlobals()` : S31
+- `patchYText` : S26
+- `patchYText(yt, oldT, newT)` : S26
+- `{path:[start]}` : S22
+- `path=/` : S16
+- `pause (=togglePause)` : S52
+- `pause()` : S45
+- `pBdr` : S11
+- `pc._lz` : S9, S10, S20
+- `pc._mgLast` : S32
+- `pc.innerHTML` : S9
+- `pdf-lib` : S8
+- `PDF_ACROFORM_SKIP_TYPES` : S8
+- `#pdfActions` : S33
+- `_pdfAddKeystrokeValidation(PDFLib, pdfDoc, field, cfg)` : S8
+- `_pdfAddSignatureField(...)` : S8
+- `_pdfApplyPassword()` : S8
+- `pdfBlob` : S1
+- `_pdfBorderlessLastWidget` : S8
+- `#pdfDlBtn` : S33
+- `_pdfEscapeJsString` : S8
+- `#pdfFill` : S8, S33
+- `_pdfHexRgb(PDFLib, hex, fallback)` : S8
+- `_pdfLinkHref(raw, noRedir)` : S6
+- `_pdfMakeAction` : S8
+- `_pdfMakeWidgetBorderless` : S8
+- `#pdfMdl` : S8
+- `#pdfNativeHint` : S8
+- `_pdfSetWidgetAction` : S8
+- `#pdfStatus` : S33
+- `#pdfStructuredHint` : S8
+- `pdfTech` : S8
+- `ped-js` : S50
+- `ped_<key>` : S50
+- `PED_DEF` : S50
+- `PED_FILTER_OK` : S50
+- `PED_IC` : S50
+- `PED_MAP` : S50
+- `PED_PRE` : S50
+- `pedApply()` : S50
+- `pedApplyCrop()` : S50
+- `#pedBefore` : S50
+- `pedBtn` : S50
+- `pedBtns()` : S50
+- `pedBuild` : S50
+- `pedc_<key>` : S50
+- `pedCancel()` : S41, S50
+- `pedChipRow` : S50
+- `pedColor` : S50
+- `pedCommit` : S50
+- `pedCommit()` : S50
+- `pedCropDrag` : S50
+- `pedCropFit` : S50
+- `pedDrawAdj` : S50
+- `pedExport()` : S50
+- `pedFlip('h'|'v')` : S50
+- `#pedFrame` : S50
+- `pedFrame()` : S50
+- `pedFx` : S50
+- `pedHit` : S50
+- `pedIc` : S50
+- `pedLayout()` : S50
+- `pedMdl` : S41, S50
+- `pedo_<key>` : S50
+- `pedOpen()` : S50
+- `pedOptRow` : S50
+- `#pedOv` : S50
+- `pedPick(...,'fmt')` : S50
+- `pedPixelAdj` : S50
+- `pedPresetThumbs()` : S50
+- `pedPt` : S50
+- `pedPush()` : S50
+- `#pedQRow` : S50
+- `pedQueue` : S50
+- `#pedRedo` : S50
+- `pedRender()` : S50
+- `pedResetAll()` : S50
+- `#pedResetBtn` : S50
+- `pedResize()` : S50
+- `pedRotate(+-90/180)` : S50
+- `pedRow` : S50
+- `pedScaleBy(.25/.5/.75/2)` : S50
+- `pedSec` : S50
+- `pedSizeIn` : S50
+- `pedSizeSync` : S50
+- `pedStraighten()` : S50
+- `#pedUndo` : S50
+- `pedUndo()` : S50
+- `#pedZoom` : S50
+- `peek-mode` : S4, S35
+- `_peer(id)` : S29
+- `peer-unavailable` : S28
+- `peerConns` : S26, S28
+- `_peerIds()` : S29
+- `_peerList()` : S29
+- `pendBytes` : S9
+- `pendCtrl` : S49
+- `pendCtrl[]` : S49
+- `{pending:[{id` : S28
+- `pendingApprovals` : S28
+- `pendingOut` : S40
+- `penSize` : S22
+- `penX` : S22
+- `penY` : S22
+- `people:[{id` : S28
+- `performPaste` : S13
+- `performPaste(asPlainText=false)` : S13
+- `perm.pages` : S27
+- `permissions.query` : S45
+- `pfpHtml` : S29
+- `pfpHtml(person, size=26)` : S29
+- `pfpUrl` : S26, S28, S29
+- `pfpUrl:null` : S26
+- `pfpUrl}` : S28
+- `--pg-h` : S9
+- `--pg-w` : S9
+- `PG_*` : S9
+- `PG_PX` : S36
+- `pgAfter()` : S9
+- `pgAllPages()` : S9
+- `pgApplyChosen()` : S9
+- `pgApplyEl(el, d)` : S9
+- `pgCompute(key, orient, cw, ch)` : S9
+- `pgFilter(q)` : S9
+- `pgHideEven` : S30
+- `pgHideOdd` : S30
+- `pgInherit` : S7, S36
+- `pgInherit(page, ref)` : S9
+- `pgItems()` : S9
+- `pgLabel(d)` : S9
+- `pgLockScroll` : S30, S31
+- `pgMar` : S11
+- `pgMax` : S30
+- `#pgmgrCertBtn` : S10
+- `#pgmgrCertFill` : S10
+- `_pgmgrCertReset()` : S10
+- `_pgmgrCertStart(e)` : S10
+- `_pgmgrRefreshStats` : S2
+- `_pgmgrRefreshStats()` : S2, S10
+- `_pgmgrVisible()` : S10
+- `pgNo*` : S31
+- `pgNoAdd` : S30, S31
+- `pgNoBg` : S30, S31
+- `pgNoDelete` : S30, S31
+- `pgNoDup` : S30, S31
+- `pgNoHeader` : S30
+- `pgNoMargins` : S30, S31
+- `pgNoNumbering` : S30, S31
+- `pgNoOrient` : S30, S31
+- `pgNoRename` : S30, S31
+- `pgNoReorder` : S30, S31
+- `pgNoSize` : S30, S31
+- `pgOf` : S8
+- `pgOf(el)` : S9
+- `pgOf(page)` : S36
+- `pgOnlyFirst` : S30
+- `pgPdfFormat` : S8
+- `pgPdfFormat(d)` : S9
+- `pgReadFirst` : S30, S31
+- `pgRefreshUI()` : S9
+- `pgRenderActive()` : S9
+- `pgRenderList()` : S9
+- `pgResetRange(from, to)` : S9
+- `pgRuns(onlyCustomised)` : S9
+- `pgSelect(id)` : S9
+- `pgSummaryText()` : S9
+- `pgSz` : S11
+- `pgTargets()` : S9
+- `pgThumb(w, h)` : S9
+- `.pgx-add` : S36
+- `.pgx-card` : S36
+- `pgx-chip` : S40
+- `.pgx-clone` : S36
+- `.pgx-dup` : S36
+- `.pgx-ghost` : S36
+- `pgx-no-select` : S36
+- `--pgx-s` : S36
+- `--pgx-th` : S36
+- `--pgx-w` : S36
+- `PGX.pw/ph` : S36
+- `pgxAddEnd()` : S36
+- `pgxAddPageAt` : S28, S36
+- `pgxAddPageAt(index)` : S36
+- `pgxAskDelete()` : S36
+- `pgxConfirmDelete(yes)` : S36
+- `pgxDeletePagesExec` : S28, S36
+- `pgxDeletePagesExec(pageEls)` : S36
+- `pgxDuplicatePages` : S31
+- `pgxDuplicatePages(pageEls)` : S36
+- `pgxDuplicateSelected` : S31
+- `pgxDuplicateSelected()` : S36
+- `#pgxGoto` : S36
+- `pgxGoto()` : S36
+- `#pgxGrid` : S36
+- `pgxMovePage` : S28, S31, S36
+- `pgxMovePage(from, to)` : S36
+- `#pgxMvL` : S36
+- `#pgxMvR` : S36
+- `pgxSelectAll()` : S36
+- `pgxStep(dir)` : S36
+- `pgxToggleSelect()` : S36
+- `#pgxTotal` : S36
+- `.ph` : S41
+- `ph:1122.5` : S36
+- `phosphor-icons/core` : S12
+- `PHOTO_ED_SVG` : S41
+- `photo_editor` : S41
+- `photon.komoot.io` : S48
+- `pi-drag` : S49
+- `pick()` : S39
+- `pickColor()` : S2
+- `.picker-dialog` : S41
+- `.picker-dialog-bg` : S41
+- `pickField(field)` : S3
+- `pickIcon(cb)` : S38
+- `pickImg` : S48
+- `pickImg(img)` : S6
+- `picture_as_pdf` : S34
+- `pinAt` : S48
+- `pinH()` : S48
+- `pinnedOrigin` : S34
+- `pins:[]` : S48
+- `pinURL(prov, lat, lon, label)` : S48
+- `pl-cols` : S8
+- `pl-on` : S8
+- `place()` : S40
+- `place(b)` : S42
+- `place(id, list, dir)` : S2
+- `place_tools()` : S2
+- `placeCaret` : S40
+- `placeCaret(range)` : S46
+- `placeCaretEnd` : S5
+- `placePop(el, pop)` : S38
+- `play_arrow` : S22
+- `.playing` : S21
+- `playlist_remove` : S39
+- `playTimer` : S21
+- `pn-*` : S40
+- `#pnColor` : S7
+- `pnColor` : S12, S27
+- `pnEnabled` : S12
+- `pnFormats` : S12
+- `png()` : S2
+- `#pnHighlight` : S7
+- `pnHighlight` : S12, S27
+- `#pnPages` : S7
+- `pnPages` : S12, S27
+- `pnPosition` : S12
+- `#pnSize` : S7
+- `pnSize` : S12, S27
+- `#pnStart` : S7
+- `pnStart` : S12, S27
+- `pointer-events:none` : S29, S39, S40, S43, S44, S45
+- `pointerType` : S49
+- `.pop` : S42
+- `popChat` : S29
+- `popChat()` : S29
+- `.popup-collapse-btn` : S2
+- `POPUP_COLLAPSE_KEYS` : S2
+- `positionPopup(pop, x, y)` : S4
+- `positionPopup(pop,x,y)` : S40
+- `post_add` : S49
+- `postMessage` : S2, S33
+- `pPr(cs, o)` : S11
+- `predTimer` : S1
+- `PREF_KEY` : S35
+- `preferSel` : S52
+- `prepFieldsForAcroFormCapture(root, allowedTypes)` : S8
+- `presentMock()` : S21
+- `prev/old` : S49
+- `preventDefault` : S13, S23, S35, S36, S38, S43
+- `preventScroll` : S45, S52
+- `preview()` : S40
+- `preview(el)` : S44
+- `previewCustomSvg()` : S12
+- `previewHrNavigate(hr,num)` : S4
+- `previewImg(input)` : S6
+- `previewImgNavigate(img,num)` : S4
+- `previewLinkNavigate(a, num)` : S5
+- `previewTableNavigate(tbl, num)` : S5
+- `previousSibling` : S32
+- `.pri` : S30, S41
+- `.primary` : S32
+- `printDoc` : S30, S37
+- `printDoc()` : S11
+- `process()` : S46
+- `processNode` : S9
+- `processTextNode` : S8
+- `\Program...` : S20
+- `progressRaf` : S21
+- `progressStart` : S21
+- `proj(lat, lon, z)` : S48
+- `prompt()` : S17
+- `proseWords` : S20
+- `provFail(p)` : S48
+- `provOk` : S48
+- `psApply()` : S51
+- `psCur` : S51
+- `psMode(m)` : S51
+- `#psStatus` : S51
+- `pt(e)` : S40
+- `pt-BR` : S45
+- `{pts:[{x` : S46
+- `_pumping` : S9
+- `pushDomToYjs(el, yFrag, nodeMap)` : S26
+- `pushGlobalStyleIfChanged()` : S27
+- `pushLocalCustomFonts()` : S27
+- `pushPageNumberingState()` : S27
+- `pushState` : S30, S31
+- `pushState(id)` : S30
+- `pw:793.8` : S36
+- `_pwCat` : S8
+- `_pwMD5` : S8
+- `pwOn` : S28
+- `_pwRC4` : S8
+- `pwVal` : S28
+- `px/nx/py/ny` : S2
+- `px2tw(v)` : S10
+- `_pxToPt` : S3
+
+## Q
+
+- `q/100` : S50
+- `_qi` : S9
+- `QO()` : S2
+- `QR.ms` : S20
+- `#qrBlock` : S20
+- `qrcode()` : S2, S3
+- `#qrHint.err` : S2
+- `qrMdl` : S41
+- `#qrOw` : S2
+- `qrReportMdl` : S20
+- `qrSettingsMdl` : S20
+- `qrText()` : S2
+- `quality: (EXP.docxQuality || 100)/100})` : S11
+- `queryCommandState` : S37, S47
+- `querySelector` : S31
+- `queue(setDirty)` : S38
+- `queue(true)` : S38
+- `quick(q)` : S30
+
+## R
+
+- `"r_c"` : S10
+- `radioPrev` : S49
+- `radix-icons` : S12
+- `radix-ui/icons` : S12
+- `range.surroundContents(<span style="font-size:Npt">)` : S14
+- `rangeAt(x, y)` : S46
+- `rasterEl` : S11
+- `rasterEl(B, el, w, h)` : S10
+- `_rasterizeToken` : S8
+- `ratio()` : S2
+- `raw.githubusercontent.com/<user>/<repo>/<path>` : S19
+- `rawUrl(name)` : S12
+- `rd(label, pts, minSentences, fn)` : S20
+- `_rdmsCopyDriveLink` : S18
+- `_rdmsCopyShareLink` : S18
+- `_rdmsDoCopyLink` : S18
+- `_rdmsGroup(...rows)` : S18
+- `Re-sign` : S3
+- `readBannerImage(file)` : S5
+- `_readCellStyleFromDOM` : S7
+- `_readCellStyleFromDOM(cell, refBorder)` : S6
+- `readFormat` : S47
+- `readImgFile(file)` : S6
+- `Reading N page(s)…` : S15
+- `readOnly` : S30, S31
+- `_readTableBorderModeFromDOM` : S7
+- `_readTableBorderModeFromDOM(table)` : S6
+- `_rebroadcast()` : S29
+- `.rec-grid-overlay-btn.del` : S42
+- `_recActiveTab` : S17
+- `#recBackBtn` : S1
+- `recBulkDeleteSelectAll()` : S1
+- `recBulkToggle` : S1
+- `recCardHTML(doc,isLive)` : S1
+- `recCloseOptions()` : S1
+- `recClosePicker()` : S1
+- `recConfirmDelete` : S18
+- `recConfirmDelete/CancelDelete/DoDelete(id)` : S1
+- `recCreateNew` : S28
+- `recCreateNew()` : S1
+- `recDoBulkDelete()` : S1
+- `recDoBulkExport(asZip)` : S1
+- `recDocMenuBack()` : S18
+- `recDocMenuClose()` : S18
+- `_recDocMenuPush(title, renderFn)` : S18
+- `_recDocMenuPushMain()` : S18
+- `_recDocMenuRender(title, renderFn, showBack)` : S18
+- `_recDocMenuRenderCopyLink` : S18
+- `_recDocMenuRenderDeleteFromDrive` : S18
+- `_recDocMenuRenderDetails` : S18
+- `_recDocMenuRenderDocId` : S18, S33
+- `_recDocMenuRenderDownload` : S18
+- `_recDocMenuRenderMain` : S18
+- `_recDocMenuRenderMoveToDevice` : S18
+- `_recDocMenuRenderRename` : S18
+- `_recDocMenuRenderShare` : S18
+- `_recDownloadDocAs(id, isLive, fmt)` : S18
+- `recDropAction(action)` : S18
+- `_recDuplicateDoc(id)` : S18
+- `receivedInitialSync` : S26, S28
+- `#recents` : S1
+- `#recentsd` : S1
+- `#recentsdg` : S1
+- `#recentsdl` : S1
+- `recentsGated` : S28
+- `#recentsl` : S1
+- `#recentslg` : S1
+- `#recentsll` : S1
+- `#recentsScreen` : S1, S32
+- `_recGenerateTempLink` : S18
+- `recGridCardHTML` : S1
+- `recGridHoldStart/HoldEnd/ShowOverlay/HideOverlay/CardClick` : S1
+- `_recGridHoldTimers` : S1
+- `recogNative` : S46
+- `recognize(list)` : S46
+- `recogWeb` : S46
+- `recolorSvgContent(svgStr, color)` : S10
+- `reconcileDomFromY(domParent, yParent, nodeMap)` : S26
+- `recOpenBulkDelete()` : S1
+- `recOpenBulkExport()` : S1
+- `recOpenCombinedPicker` : S18
+- `recOpenDoc(id)` : S1, S18, S33
+- `recOpenLiveDoc(driveFileId)` : S18
+- `recOpenLiveDoc(fileId)` : S17
+- `recOpenOptions()` : S1
+- `recOpenPicker()` : S1
+- `recOpenPinManager()` : S1, S18
+- `recOpenRecycleBin()` : S1
+- `#recOptionsOverlay` : S1
+- `#recPickerOverlay` : S1, S18
+- `_recPinned` : S1, S33
+- `recRender()` : S1, S18
+- `recSavePins()` : S1, S33
+- `_recShareAsSCD` : S18
+- `_recSort` : S1, S18
+- `recStartRename` : S18
+- `recStartRename/FinishRename/RenameKey(id)` : S1
+- `recSwitchTab('live')` : S19
+- `recSwitchTab(tab)` : S17
+- `#recSyncBar` : S17
+- `rect-r` : S23
+- `rect.left` : S29
+- `rect.right` : S29
+- `recTogglePin` : S18
+- `recTogglePin(id,title)` : S1
+- `#recUserBtn` : S16
+- `_recView` : S1
+- `recycleBin` : S1
+- `red.html#to=<encodeURIComponent(dest)>` : S23
+- `REDIR.enabled` : S23
+- `REDIR_BASE` : S23
+- `redirPreview` : S12
+- `redo()` : S30, S49
+- `redo[]` : S49
+- `redoStacks` : S21
+- `redraw()` : S46
+- `reduced()` : S35, S36
+- `referrerPolicy='strict-origin-when-cross-origin'` : S48
+- `referrerpolicy=no-referrer` : S29
+- `refFor` : S49
+- `refresh()` : S38, S41
+- `refreshAccessToken()` : S16, S17
+- `refreshChatWidgetState()` : S26, S29
+- `_refreshPageState()` : S7, S27, S36, S49
+- `refreshPresence` : S29
+- `refreshSpecialBtns()` : S8, S12
+- `register(sec, late)` : S44
+- `rel(e)` : S2
+- `_relay(id, msg)` : S29
+- `releaseKids` : S38
+- `releaseKids(collage)` : S38
+- `reloadIconLibrary` : S12
+- `_rels/.rels` : S11
+- `rem[]` : S49
+- `remove(id, silent, keepKids)` : S38
+- `(Remove)` : S13
+- `remove_circle` : S39
+- `remove_circle_outline` : S39
+- `removeBlockStyle()` : S3
+- `removeCmarg(idx)` : S10
+- `removeDocLive(fileId)` : S17
+- `removeExtraPagesFromDoc` : S28
+- `removeExtraPagesFromDoc()` : S27
+- `removeFormat` : S3, S30
+- `removeOverlay()` : S31
+- `removeSnippetItem(idx)` : S4
+- `render()` : S39
+- `render(c,w,h,o,exporting)` : S2
+- `render(keepScroll)` : S36
+- `renderBody()` : S39
+- `renderBtnPresets(filter)` : S7
+- `_renderChat()` : S29, S31
+- `renderChatLog()` : S26, S29
+- `renderCmargActiveList()` : S10, S27
+- `renderCmargLibrary(items)` : S10
+- `renderCollab` : S39
+- `renderCollabLandingIdentity()` : S2
+- `renderConfigApprovals` : S29
+- `renderConfigApprovals()` : S28
+- `renderConfigParticipants` : S28
+- `renderConfigParticipants()` : S26, S29
+- `renderConfigSecurity` : S29
+- `renderCtabLibrary(items)` : S10
+- `renderDropdown` : S28
+- `renderDropdown()` : S26, S28, S29
+- `renderDtList(query)` : S12
+- `renderedCanvases` : S22
+- `renderedCanvases[]` : S21
+- `renderFcFancyFonts()` : S4
+- `renderFcOnlineFonts()` : S4
+- `renderFcStyles()` : S3
+- `renderFn}` : S18
+- `renderIconSearchGrid` : S12
+- `renderLatexPreview()` : S13
+- `_renderLatexSyms` : S13
+- `renderLibraryGrid` : S12
+- `renderOffset` : S12
+- `_renderOPList(pages)` : S2
+- `renderPageManagerList()` : S10, S49
+- `renderPageNumbers()` : S7, S27
+- `_renderPageNumbersCore()` : S7
+- `renderPageRulers()` : S10
+- `renderPane` : S31
+- `renderPane()` : S30
+- `renderPlaceholderList()` : S14
+- `renderRemoteCursors()` : S29
+- `_renderShapeCells(list)` : S23
+- `renderSnippetPanel()` : S4
+- `renderSpecialBtnDesigns()` : S7
+- `renderTabs()` : S30
+- `renderTblPreview()` : S6
+- `renumber()` : S36, S52
+- `repeat(auto-fill` : S42
+- `repeating-conic-gradient` : S41
+- `Replaced N occurrence(s).` : S8, S51
+- `_replyHost(msg)` : S29
+- `requestAnimationFrame` : S16, S22, S32, S48
+- `requestAnimationFrame(_itTick)` : S22
+- `requestIdleCallback` : S9, S20
+- `requestMic` : S45
+- `requestMic()` : S45
+- `require()` : S39
+- `requireApproval` : S28, S29
+- `reset()` : S2, S39
+- `resetAll` : S31
+- `resetAll()` : S30
+- `resetConfigParticipantShell()` : S28, S29
+- `resetIconMdl()` : S38
+- `resetImgCrop()` : S6
+- `resetImgOnClickFields()` : S6
+- `resetPages` : S49
+- `resetPages()` : S1, S12, S24, S28
+- `resetTranslateCancelBtn` : S16
+- `resetZoom` : S30, S37
+- `resetZoom()` : S8
+- `resize-handle` : S11
+- `ResizeObserver` : S38, S50
+- `_resolveTargetPage()` : S7
+- `restore()` : S38, S43
+- `restore(it, pc, x, y)` : S43
+- `restore(j)` : S2
+- `restoreCaretRel` : S26
+- `restoreCursorPosition(container, saved)` : S1
+- `restoreFieldsAfterAcroFormCapture(list)` : S8
+- `restoreRange` : S12
+- `restoreRange()` : S7
+- `restoreRulersAfterExport` : S22
+- `restoreRulersAfterExport()` : S10
+- `resultBlobs` : S24
+- `resultIsZip` : S24
+- `resume()` : S45
+- `resumeFromPeek()` : S4
+- `resyncLockedImgsFromDom` : S28
+- `resyncLockedImgsFromDom()` : S27
+- `rFonts` : S11
+- `rgb()` : S44
+- `rgb()/rgba()` : S20
+- `rgb(r,g,b)` : S22
+- `rgba()` : S40
+- `rgba(128,128,128,.18)` : S44
+- `rgba(211,47,47,.25)` : S42
+- `rgba(249,115,22,.55)` : S51
+- `rgba(250,204,21,.35)` : S51
+- `rgba(255,150,30)` : S50
+- `rgba(255,50,200)` : S50
+- `rgba(40,140,255)` : S50
+- `rgba(50,220,90)` : S50
+- `rgba(h,a)` : S2
+- `rgbOf` : S20
+- `rgbToHex` : S44
+- `rgbToHex(rgb)` : S4, S6
+- `#rhy-avg` : S51
+- `#rhy-bars` : S51
+- `#rhy-long` : S51
+- `#rhy-max` : S51
+- `rhy-pick` : S51
+- `rId100+` : S11
+- `.right` : S41
+- `right:10px` : S44
+- `rng(id,min,max)` : S40
+- `roles[myDeviceId]` : S27
+- `rolesOf(entry)` : S39
+- `roomCode` : S26, S28
+- `rosterSnapshot()` : S28
+- `rotate()` : S40
+- `rotate(1.5deg)` : S31
+- `rotate(180deg)` : S31
+- `rotOf(b)` : S40
+- `round(min(w,h)/12))` : S48
+- `round(v/255*3)/3*255` : S50
+- `round(words / 200))` : S37
+- `round(words/200))` : S7
+- `row(k, v)` : S9
+- `row(label, inner)` : S40
+- `row-reverse` : S44
+- `#rrggbb` : S44, S47
+- `ru-RU` : S45
+- `.ruler-corner` : S42, S49
+- `rulerIO` : S9
+- `rulerSize` : S9, S10
+- `run(entry, dir)` : S49
+- `run(manual)` : S20
+- `runAutoCorrectAll()` : S1
+- `runCmd(c, p)` : S31
+- `runGrammarCheck()` : S13
+- `runGrammarFixAll()` : S13
+- `runIconSearch` : S12
+- `runJs` : S31
+- `runJs(show)` : S30
+- `runOffensiveCheck()` : S15
+- `runPr(cs, el, extra)` : S11
+- `runSpellCheck()` : S1
+
+## S
+
+- `(^|[\s(])@(\w+)` : S29
+- `S(key,label,options,default)` : S30
+- `S.ctxCell` : S5, S51
+- `S.ctxTable` : S5, S41, S51
+- `S.currentContextPage` : S5, S13, S23, S36, S49
+- `S.exportPageFilter` : S9, S24
+- `S.exportSilent` : S9, S24
+- `S.font` : S12
+- `S.fonts` : S11, S12, S14, S17, S27
+- `S.hasContent` : S2
+- `S.imgData` : S6, S41, S50
+- `S.isDragging` : S6
+- `S.isResizing` : S6
+- `S.lastImgExport` : S24
+- `S.lastRange` : S5, S7, S16
+- `S.lockedFields` : S3, S41
+- `S.lockedImgs` : S4, S11, S27, S41, S43
+- `S.pageCount` : S36, S49
+- `S.pageCount++` : S7, S36
+- `S.pageNumbering.enabled` : S20
+- `S.pdfBlob` : S24
+- `S.savedPasteRange` : S5, S13
+- `S.selField` : S3
+- `S.selImg` : S6
+- `S.zoom` : S37
+- `S0.onLoadJs` : S31
+- `s: get(id)}` : S30
+- `safeFile(n)` : S12
+- `safeFile(title).docx` : S11
+- `safeStr(s)` : S9
+- `SameSite=Lax` : S2, S12, S16
+- `sanitizeSharedStyle(v)` : S27
+- `sans-serif` : S3
+- `saturate(1+sat/100)` : S50
+- `save()` : S17, S38, S43, S44
+- `saveBlocks` : S31
+- `saveBlocks()` : S30
+- `saveCaretRel` : S26
+- `saveCeOptions()` : S14
+- `saveCursorPosition` : S13
+- `saveCursorPosition(container)` : S1
+- `savedEd` : S45
+- `savedRange` : S45, S46
+- `saveDrive(jsonOverride)` : S17
+- `saveFsRange` : S37
+- `saveFsRange()` : S5
+- `saveLiveIndex(obj)` : S17
+- `saveLocal(jsonOverride)` : S17
+- `saveOnLoad` : S31
+- `saveOnLoad()` : S30
+- `saveRange` : S12
+- `saveRange()` : S6, S7
+- `saveRecentIcon(entry)` : S12
+- `_saveTimer` : S17
+- `sb-cbtn-top` : S44
+- `.sb-drop` : S44
+- `.sb-eb-h` : S44
+- `.sb-eb-n` : S44
+- `.sb-eb-u` : S44
+- `.sb-eb-v` : S44
+- `.sb-edit-bar` : S44
+- `.sb-fw` : S44
+- `.sb-hidden` : S44
+- `sb-holding` : S44
+- `.sb-holding::after` : S44
+- `.sb-lift` : S44
+- `.sb-ph` : S44
+- `sb-right` : S44
+- `.sb-section` : S7, S31, S44
+- `.sb-section.sb-up` : S44
+- `.sb-section[data-scctl-pglock]` : S31
+- `.sb-title` : S40, S44
+- `.sb-up` : S44
+- `#sbEditHint` : S44
+- `sbHold` : S44
+- `sc-<CODE>-host` : S28
+- `.sc-acx` : S39
+- `.sc-acx-h` : S39
+- `.sc-acx-name` : S39
+- `.sc-acx-row` : S39
+- `.sc-admin-badge` : S39
+- `.sc-admin-box` : S39
+- `.sc-admin-pick` : S39
+- `.sc-avatar` : S29
+- `.sc-banner` : S3, S5, S20, S41, S42, S43, S44
+- `.sc-banner-desc` : S44
+- `--sc-banner-h` : S28
+- `.sc-banner-shield` : S42, S43
+- `.sc-banner-title` : S43, S44
+- `.sc-banner.selected` : S40
+- `.sc-bl` : S40
+- `sc-bl` : S39
+- `.sc-btn.sc-leave` : S40
+- `.sc-cancel` : S41
+- `.sc-cfg-editperm` : S30
+- `.sc-chart` : S3
+- `sc-chat` : S29
+- `sc-chat-float` : S29
+- `.sc-chip` : S42
+- `.sc-chip-x` : S42
+- `.sc-clr-content` : S42, S43
+- `.sc-clr-fill` : S42, S43
+- `sc-collab-banner-on` : S28
+- `sc-collab-view-locked` : S26, S27
+- `.sc-del` : S40, S41
+- `sc-dictate-style` : S45
+- `sc-ext-analysis` : S51
+- `sc-ftr` : S41
+- `--sc-h` : S30, S39
+- `--sc-h:210` : S40
+- `sc-hdr` : S41
+- `.sc-hit-bad` : S42
+- `sc-hit-bad` : S43, S49
+- `sc-hit-script` : S42
+- `sc-hit-style` : S42
+- `--sc-hk` : S39, S40
+- `--sc-l` : S30, S39
+- `--sc-l:0%` : S40
+- `.sc-lock` : S41
+- `sc-magic-style` : S45
+- `--sc-on-a` : S39, S40
+- `--sc-on-a:#fff` : S40
+- `.sc-ov` : S41
+- `.sc-ov-def` : S42
+- `.sc-ov-row` : S42
+- `.sc-ov-sw` : S42
+- `.sc-ov-t` : S42
+- `sc-page-restricted` : S27
+- `.sc-page-restricted-overlay` : S27
+- `sc-page-restricted-overlay` : S11
+- `sc-painter-style` : S47
+- `--sc-pn` : S40
+- `sc-primary` : S41
+- `.sc-rad-it` : S42
+- `.sc-rad-lbl` : S42
+- `.sc-rad-x` : S42, S43
+- `--sc-rb` : S39, S40
+- `--sc-rb:0` : S40
+- `.sc-remote-caret` : S28, S29
+- `sc-remote-caret` : S11
+- `--sc-rl` : S39, S40
+- `--sc-rs` : S39, S40
+- `--sc-s` : S30, S39
+- `--sc-s:1` : S40
+- `.sc-shape` : S42
+- `sc-sheets-top` : S35
+- `--sc-snippet-h` : S45, S46, S52
+- `.sc-st-badge` : S42, S43
+- `.sc-st-clr` : S42, S43
+- `.sc-st-col` : S42, S43
+- `.sc-st-drop` : S42, S43
+- `.sc-st-exp` : S42
+- `.sc-st-items` : S42, S43
+- `.sc-st-n` : S42, S43
+- `.sc-st-title` : S42, S43
+- `.sc-stash` : S42
+- `sc-stash-style` : S42
+- `.sc-tb-hide` : S43
+- `--sc-th` : S30, S39
+- `--sc-th/--sc-ts/--sc-tld/--sc-tll` : S40
+- `--sc-th/ts/tld/tll` : S39
+- `sc-theme-prefs` : S39
+- `sc-theme-verified` : S39
+- `.sc-tt` : S41
+- `.sc-um` : S41
+- `sc-um` : S41
+- `sc-um-script` : S41
+- `sc-um-style` : S41
+- `.sc-um>.sc-body` : S41
+- `.sc-um>.sc-ftr` : S41
+- `.sc-um>.sc-hdr` : S41
+- `sc-v101-style` : S39
+- `sc-v105-style` : S39
+- `sc-view-only` : S27, S28
+- `.sc-wcm-n` : S43
+- `sc_auth_change` : S17
+- `_SC_CLEAR_FMT_INLINE_TAGS` : S3
+- `_SC_CLEAR_FMT_PROTECTED` : S3, S47
+- `sc_custom_fancy_fonts` : S4
+- `sc_default_save` : S1
+- `sc_dictation_hist` : S45
+- `sc_dictation_v1` : S45
+- `sc_dont_save_empty` : S1
+- `SC_EDITOR_VERSION` : S1
+- `sc_editor_widgets_v1` : S37
+- `sc_ew_goal` : S37
+- `sc_ew_menu_size` : S37, S38
+- `sc_ew_note` : S37
+- `sc_icon_cache` : S12
+- `sc_live_index` : S17
+- `sc_loaded_online_fonts` : S4
+- `sc_magic_v1` : S46
+- `sc_map_last` : S48
+- `sc_page_layout` : S8
+- `sc_pageind_pos` : S7
+- `sc_pinned` : S1
+- `sc_pinned_fonts` : S4
+- `sc_promo_terms` : S19
+- `sc_qr_auto` : S20
+- `sc_sb_layout_v1` : S44
+- `sc_signed_in=1` : S16
+- `sc_user` : S16, S17
+- `.sca` : S28
+- `_scActiveSnippetWrapper()` : S4
+- `SCAdmin.checkEmail(msg.email)` : S28
+- `SCAdmin.render()` : S29
+- `SCAdmin.renderCollab()` : S28
+- `SCAdmin.require()` : S30, S51
+- `scAdminBadge` : S39
+- `#scAdminBox` : S39
+- `#scAdminChooser` : S39
+- `#scAdminColDropdown` : S39
+- `scale(.95)` : S40
+- `scale(1.14)` : S40
+- `.scale-chip` : S42
+- `scaleInterval` : S12
+- `scaleOf(b)` : S40
+- `#scaleOptions` : S9
+- `scaleRulerSize` : S12
+- `scaleUnit` : S12
+- `scaleX(-1)` : S31, S44
+- `scalingEnabled` : S12
+- `scan(node)` : S34
+- `scanColorInputs(root)` : S2
+- `scanExistingPages` : S28
+- `scanExistingPages()` : S27
+- `_scAutoLoadFont(name)` : S4
+- `__scAutoOpened` : S29
+- `scBackfillDocIds()` : S33
+- `_scClearFormatStrip(node)` : S3
+- `SCCollab._peerList()` : S39
+- `SCCollab._relay` : S30
+- `SCCollab._replyHost` : S31
+- `SCCollab._sendTo` : S30
+- `SCCollab.leaveSession` : S31
+- `SCCollab.leaveSession()` : S27
+- `SCCollab.popChat()` : S27
+- `SCCollab.refreshPresence()` : S39
+- `SCCollab.startSession()` : S2
+- `_scCollectDocumentFontNames()` : S4
+- `scCompanionNotify(ok, title)` : S33
+- `scCopy(text)` : S33
+- `scCopyDocIdBtn` : S33
+- `.scctl-area` : S30
+- `.scctl-banner` : S30
+- `.scctl-btn` : S30
+- `.scctl-dialog` : S30
+- `.scctl-grid` : S30
+- `.scctl-overlay` : S30
+- `.scctl-row` : S30
+- `.scctl-search-empty` : S30
+- `.scctl-search-result` : S30
+- `.scctl-sec` : S30
+- `.scctl-tab(.on)` : S30
+- `SCCtl.chatExtra()` : S29
+- `SCCtl.chatNotifBlocked()` : S29
+- `SCCtl.chatOut(text)` : S28
+- `SCCtl.chatReadBlocked()` : S29
+- `SCCtl.hiddenFromOthers(id)` : S28
+- `SCCtl.hideCursor()` : S28, S29
+- `SCCtl.ident(r)` : S26
+- `SCCtl.idLocked('color')` : S26
+- `SCCtl.idLocked('name')` : S26
+- `SCCtl.joinSilenced(name)` : S28
+- `SCCtl.onMessage(msg)` : S28
+- `SCCtl.onReply(from, msg)` : S28
+- `SCCtl.open(id)` : S39
+- `SCCtl.pushState(newDevice)` : S28
+- `#scCtlBody` : S30
+- `#scCtlBox` : S30
+- `#scCtlHead` : S30
+- `#scctlInp` : S31
+- `#scCtlLog` : S30
+- `#scCtlModal` : S30
+- `#scctlOverlay` : S31
+- `#scCtlPane` : S30
+- `#scCtlSearch` : S30
+- `#scCtlTabs` : S30
+- `.scd` : S1, S2, S4, S9, S11, S12, S17, S19, S21, S24, S33, S51
+- `#scd2jpgl/d` : S1
+- `#scd2pdfl/d` : S1
+- `#scd2translatel/d` : S1, S25
+- `scdData` : S24
+- `scDeviceId` : S26
+- `#scdGlobalFonts` : S9
+- `SCDictate.toggle()` : S37
+- `#scDictBar` : S45, S46, S52
+- `scDictBar` : S52
+- `#scDictBar.snippet-toolbar` : S45
+- `#scDictPanel.snippet-panel` : S45
+- `#scdLockImages` : S9
+- `_scDocking` : S35
+- `scDrop` : S40
+- `SCEditorDB` : S1
+- `scEnlargePrep()` : S6
+- `scEnsureDocId(id)` : S18
+- `scEnsureDocId(internalId)` : S33
+- `scf-*` : S41
+- `--scf-a` : S41, S42
+- `--scf-a-line` : S41
+- `--scf-a-soft` : S41
+- `.scf-back` : S41
+- `scf-banner-flow-style` : S41
+- `scf-banner-style` : S41
+- `.scf-box` : S41
+- `.scf-btn` : S41
+- `.scf-card` : S41
+- `.scf-cards` : S41
+- `.scf-drop` : S41
+- `.scf-ed` : S41
+- `.scf-ed-bar` : S41
+- `.scf-ed-frame` : S41
+- `.scf-ed-frame.fp` : S42
+- `.scf-ed-frame.ic` : S41
+- `.scf-ed-frame.lnk` : S41
+- `.scf-ed-frame.tbl` : S41
+- `.scf-ed-label` : S41
+- `.scf-ed-panel` : S41
+- `.scf-ed-view` : S41
+- `.scf-ed-view.collapsed` : S41
+- `scf-field-style` : S42
+- `.scf-grid` : S41
+- `.scf-hero` : S41
+- `.scf-icon-btn` : S41
+- `scf-iconshape-style` : S41
+- `.scf-input` : S41
+- `scf-latex-style` : S41
+- `.scf-link` : S41
+- `scf-link-style` : S41
+- `.scf-note` : S41
+- `.scf-pane.on` : S41
+- `.scf-picked.show` : S41
+- `.scf-row` : S41
+- `.scf-sec` : S41
+- `.scf-sec-h` : S41
+- `.scf-seg` : S41
+- `.scf-seg-btn` : S41
+- `.scf-side` : S41
+- `.scf-side-opts` : S41
+- `.scf-stage` : S41
+- `.scf-status` : S41
+- `scf-style` : S41
+- `scf-table-style` : S41
+- `.scf-thumb` : S41
+- `.scf-thumb-del` : S41
+- `scFade` : S40
+- `scfIn` : S41
+- `scFindDoc(ref)` : S33
+- `_scFlashSnippet(wrapper)` : S4
+- `SCFlow.togglePreview` : S48
+- `SCFlow.togglePreview('shapeMdl', false)` : S23
+- `SCFormatPainter` : S47
+- `_scGate` : S11
+- `_scGate('addNewPage')` : S7
+- `_scGate('addPageBefore')` : S49
+- `_scGate('exportSCDWithOpts')` : S9
+- `_scGate('pgxAddPageAt')` : S36
+- `_scGate('recCreateNew')` : S1
+- `_scGate('saveLocal')` : S17
+- `_scGate(name)` : S1
+- `scGuestColor` : S26
+- `scGuestName` : S26
+- `sched()` : S2, S48
+- `schedule()` : S17
+- `schedule(ms)` : S20
+- `scheduleAutoSave` : S2
+- `scheduleAutoSave()` : S3, S4, S15, S16, S17, S27, S32, S44, S46, S47, S48
+- `scheduleDriveTitleRename()` : S1
+- `SCHit.collides(t)` : S41
+- `SCHit.defaultAllow` : S40, S41
+- `SCHit.markNext(pend)` : S41
+- `SCHit.place(b)` : S40
+- `SCHit.place(posEl)` : S43
+- `SCHooks.gate('fnName')` : S28
+- `SCHooks.gate(name)` : S28
+- `SCHooks.onFontLoaded` : S2, S27
+- `SCHooks.onPageNumbers` : S7, S27
+- `scJoinLeaveNotifs` : S28
+- `__scKeyAt` : S42
+- `_scKnownFontNames()` : S4
+- `#scMagicBar` : S45, S46
+- `#scMagicCanvas` : S45, S46
+- `#scMagicPanel` : S46
+- `#scMagicPanel.snippet-panel` : S46
+- `scMakeDocId()` : S33
+- `scmap-js` : S48
+- `scMapEditing()` : S41
+- `scMentionNotifs` : S28
+- `SCModal.normalize` : S41
+- `scMotion` : S40
+- `#scOfflineMsg` : S19
+- `scOvMq` : S42
+- `scPageContentAt(x, y)` : S8
+- `scPageContentAt(x,y)` : S40
+- `#scPageSrcBtn` : S39
+- `scPopIn` : S40
+- `_scPrimaryFontName(fontFamilyValue)` : S4
+- `#_scPrintFrame` : S11
+- `SCQuality.total` : S20
+- `#scRad` : S42
+- `scratch()` : S45
+- `screenshotInfo` : S31
+- `_scRefresh()` : S40
+- `script/iframe/video/audio` : S36
+- `SCRIPT/STYLE/NOSCRIPT` : S25
+- `scrollBottom` : S31
+- `scrollHide` : S31
+- `scrollIntoView` : S36
+- `scrollPages(top)` : S37
+- `scrollTop` : S31
+- `__scShell` : S29
+- `scShowMarkers` : S28
+- `scSlideIn` : S40
+- `_scSnippetWrapperOf(node)` : S4
+- `SCStash.begin` : S43
+- `SCStash.begin(b, e)` : S40
+- `SCStash.openRadial` : S43
+- `#scStashGhost` : S42, S43
+- `_scStoreGetAll(db, name)` : S33
+- `__scSwipeWired` : S28
+- `_scSyncToOtherSnippets(sourceWrapper, applyFn)` : S4
+- `SCTextBox.edit()` : S44
+- `SCTextBox.insert` : S42
+- `SCTextBox.select(el)` : S44
+- `SCTheme.open()` : S12
+- `SCTheme.verified()` : S12
+- `#scThemeCss` : S39
+- `#scThemePanel` : S40
+- `#scTransBar` : S52
+- `scTransBar` : S52
+- `SCTranscribe.toggle(true)` : S52
+- `#scTransPanel.snippet-panel` : S52
+- `scUndockIn` : S35
+- `_scUnwrapSnippet(wrapper)` : S4
+- `#scViewLockRow` : S26, S27
+- `#sdCap` : S45
+- `#sdChip` : S45
+- `#sdCmd` : S45
+- `#sdCmdRow` : S45
+- `#sdHistList` : S45
+- `#sdKeep` : S45
+- `#sdLangSel` : S45
+- `#sdMicSub` : S45
+- `.sdp-locked` : S47
+- `.sdp-locked::after` : S47
+- `.sdp-unsupported` : S45
+- `#sdRow` : S45
+- `#sdStartBtn` : S19, S45
+- `#sdStartLbl` : S45
+- `#sdTb` : S45
+- `search(q)` : S30
+- `searchQuery` : S30
+- `sec(title, inner)` : S40
+- `sec=-1` : S43
+- `sectPr` : S11
+- `seedFragmentFromDom(el, yFrag, nodeMap)` : S26
+- `segTotal` : S15
+- `sel:-1` : S48
+- `{sel:Set(cards)` : S36
+- `selA` : S49
+- `selA}` : S49
+- `selB` : S49
+- `selCells:Set` : S6
+- `select(b)` : S40
+- `selectAll` : S4, S5, S30, S31
+- `selectBtnPreset(item)` : S7
+- `selectCmargItem(id)` : S10
+- `selectCtabItem(id)` : S10
+- `.selected` : S21, S24, S36, S41
+- `_selectedMock` : S21
+- `selectedPages` : S24
+- `selectFont(name)` : S2
+- `_selectionIsSingleWord` : S7
+- `selectLibraryIcon(prefix, name, el)` : S12
+- `selectNodes` : S47
+- `selectPageManagerPage(n)` : S10
+- `selectSearchResult` : S12
+- `selectViewMock(id)` : S21
+- `selField` : S1
+- `selImg` : S1
+- `selMode` : S36
+- `selText` : S37
+- `send(kind, sub)` : S30
+- `_sendChatClicked` : S29
+- `_sendChatClicked()` : S29
+- `sendChatMessage` : S28
+- `sendChatMessage(text)` : S28
+- `_sendTo(id, msg)` : S29
+- `sentworker.js` : S14
+- `sepia()` : S50
+- `_serialize()` : S17
+- `serialize(o, blobs)` : S9
+- `service-not-allowed` : S45
+- `session-ended` : S28
+- `sessionStorage` : S26, S43, S45
+- `sessionStorage['sc_token_cache']` : S16
+- `set(id, k, v)` : S30
+- `set(id,val)` : S12
+- `set(v)` : S42
+- `set...` : S28
+- `_setAllowAddons` : S29
+- `setAuthenticatingUI(on)` : S16
+- `setAuto` : S20
+- `setAuto(on)` : S20
+- `setBadge(v)` : S39
+- `setBannerLocked` : S41
+- `setBannerLocked(b, locked)` : S6
+- `setCanAdd` : S29
+- `setCanDelete` : S29
+- `setChatDisabled` : S29
+- `setCookie(name, value)` : S2
+- `_setCooldownSeconds` : S29
+- `setCtrl` : S49
+- `setDownloadAllowed` : S29
+- `setEditorMode` : S27, S30
+- `setEditorMode('viewing')` : S12, S27
+- `setEditorMode(mode)` : S8
+- `setEnabled` : S45, S52
+- `setEnabled(false)` : S45
+- `setExpOpt(key, val, btn)` : S8
+- `setFcScope(scope)` : S2
+- `setGuestColor(hex)` : S26
+- `setGuestName(name)` : S26
+- `setHrColorType` : S44
+- `setHrColorType(type, silent)` : S4
+- `setHrLineStyle` : S44
+- `setHrLineStyle(style)` : S4
+- `setIconColorMode(mode, silent)` : S12
+- `setIconSearchSource` : S12
+- `setInterval` : S2, S30, S31
+- `setInterval(..., 5000)` : S13
+- `setJoinLeaveNotifsEnabled` : S29
+- `setLatexColor(color, customInputVal)` : S13
+- `setLatexMode(mode)` : S13
+- `setMarkersEnabled` : S28, S29
+- `setMentionNotifsEnabled` : S29
+- `setMuted` : S29
+- `setPageAccessMode` : S29
+- `setPageLayout(n, silent)` : S8
+- `setPagePerm` : S29
+- `setPagePerm(id, perm)` : S27
+- `setPageSize(key, orient, cw, ch)` : S9
+- `_setPasswordEnabled` : S29
+- `_setPasswordEnabled(v)` : S29
+- `_setPasswordValue` : S29
+- `setPnPos(btn)` : S7
+- `setPref(top)` : S35
+- `_setRequireApproval` : S29
+- `setRole(id, 'edit'/'view')` : S29
+- `setRot` : S40
+- `setScaleInterval(btn)` : S10
+- `setScaleUnit(btn)` : S10
+- `setSize` : S48
+- `setSize(w,h)` : S48
+- `setStatus(t)` : S46
+- `setTimeout(0)` : S43
+- `setTimeout(process, settings.delay)` : S46
+- `settings.margin*` : S12
+- `settings.xml` : S11
+- `setTransform(dpr...)` : S46
+- `setupBannerDZ()` : S5
+- `setupDZ(zoneId, inputId, onFile)` : S8
+- `setupImgDZ()` : S6
+- `.sh` : S41
+- `.sh-row` : S41
+- `shakeNow` : S31
+- `.shape-body` : S41
+- `.shape-cat-tab` : S23, S41
+- `.shape-cat-tabs` : S41
+- `.shape-cell` : S41
+- `.shape-color-row` : S41
+- `.shape-empty` : S41
+- `.shape-grid` : S41
+- `.shape-none-btn` : S41
+- `.shape-size-inp` : S41
+- `.shape-size-row` : S41
+- `SHAPE_DATA` : S23
+- `#shapeFillInp` : S23
+- `_shapeFillNone` : S23
+- `_shapeId` : S23
+- `shapeMdl` : S23, S41
+- `_shapeSavedRange` : S23
+- `shapeSearch(q)` : S23
+- `shapeSizeSync(v, fromRange)` : S23
+- `#shapeStrokeInp` : S23
+- `_shapeStrokeNone` : S23
+- `_shapeStyleNow()` : S23
+- `_shapeTargetPage` : S23
+- `_shapeToDataUrl(...)` : S23
+- `_shapeToSvgString(sh, stroke, fill, sw)` : S23
+- `shareTemplate` : S30
+- `shareTemplate(mode)` : S12
+- `.sheet-ghost` : S35
+- `sheet-moved` : S35
+- `.sheet-top` : S42
+- `sheet-top` : S35
+- `sheet-top-host` : S35
+- `--sheet-top-offset` : S35
+- `sheetKind(el)` : S35
+- `[short*10` : S9
+- `.show` : S37, S42
+- `showBannerPopup(banner, x, y)` : S5
+- `showBannerPopup(banner,x,y)` : S5
+- `showBorder` : S32
+- `showBorder:false` : S32
+- `showFieldPopup(field,x,y)` : S3
+- `showGrammarSuggestions(spanEl, x, y)` : S13
+- `showGrid` : S30, S31
+- `_showHrInsertSheet()` : S5
+- `showHrPopup` : S44
+- `showHrPopup(hr, x, y)` : S4
+- `showIconLibError` : S12
+- `showImgPopup(img, x, y)` : S4
+- `showImportChoice` : S11
+- `_showLatexPalCat(cat)` : S13
+- `showLibraryGrid` : S12
+- `showMark(slot)` : S38
+- `showMobileSheetBackdrop()` : S4
+- `_showOneTapOnModalOpen` : S17
+- `showOneTapRelogin()` : S17
+- `showOrig` : S50
+- `showOverlay(text, persist)` : S31
+- `showPen` : S22
+- `showPop` : S40
+- `showResizeH(img)` : S6
+- `showSpellSuggestions(spanEl, word, x, y)` : S1
+- `showSubmenu(id, parentItem)` : S5
+- `showTextPopup(x, y)` : S4
+- `showToast` : S30, S31, S37
+- `showToast(msg, type='info', ms)` : S12
+- `showTranslateBgNotice` : S16
+- `showWinMenu(x,y)` : S5
+- `showWordPredBox(words, x, y)` : S1
+- `shp(c,x,y,sz,t,inner)` : S2
+- `_si` : S30, S31
+- `side()` : S31
+- `#sidebar` : S7, S44
+- `.sidebar` : S29, S30, S49
+- `.sidebar.sb-drop` : S44
+- `.sidebar.sb-fw` : S44
+- `.signed` : S42
+- `signOutGoogle()` : S17
+- `SINGLE_USE_TYPES` : S3
+- `singleUse` : S3
+- `size()` : S2
+- `sizeBytes` : S33
+- `sizePx` : S47
+- `sk-` : S20
+- `SKIP_CLS` : S20
+- `SKIP_TAGS` : S11
+- `skipEl` : S20
+- `sld-chip` : S40
+- `SLD.pages` : S21
+- `SLD.play.active` : S21
+- `_sldBuildOpts(tool)` : S21
+- `_sldCanvasPos` : S21
+- `_sldChipSel` : S21
+- `_sldDown` : S21
+- `_sldDrawLine(x1,y1,x2,y2)` : S21
+- `_sldErase(x, y)` : S21
+- `_sldLaserMoveDot(e)` : S21
+- `_sldLaserTick` : S21
+- `_sldLeave` : S21
+- `_sldMove` : S21
+- `_sldPlayExtra` : S21
+- `_sldPreviewUpdate()` : S21
+- `#sldsPlayBtn` : S21
+- `_sldSwatches(colors, current, onChange)` : S21
+- `_sldUp` : S21
+- `slidesBuildThumbs()` : S21
+- `slidesCancelPlay()` : S21
+- `slidesClearCanvas()` : S21
+- `slidesClose()` : S21
+- `#slidesDrawCanvas` : S21
+- `#slidesFab` : S21
+- `#slidesFabPanel` : S21
+- `slidesFabZoom(level, btn)` : S21
+- `_slidesInitCanvas()` : S21
+- `#slidesLaserDot` : S21
+- `slidesLaunch()` : S21
+- `slidesNav(1)` : S21
+- `slidesNav(dir)` : S21
+- `#slidesOverlay` : S21
+- `#slidesPageCanvas` : S21
+- `#slidesPageInfo` : S21
+- `slidesPlayMenu` : S21
+- `slidesPlayMenu()` : S21
+- `#slidesProgressFill` : S21
+- `_slidesProgressReset/Run` : S21
+- `slidesRedo()` : S21
+- `_slidesResizeCanvases()` : S21
+- `_slidesRestoreCanvas(idx)` : S21
+- `_slidesSaveSnapshot()` : S21
+- `slidesSetTool(tool)` : S21
+- `slidesShowPage(idx)` : S21
+- `slidesStartPlay()` : S21
+- `#slidesThumbs` : S21
+- `slidesToggleFabPanel()` : S21
+- `slidesToggleThumbs()` : S21
+- `slidesUndo()` : S21
+- `slotAt(px, py)` : S36
+- `slowAnim` : S30, S31
+- `slowMs` : S30, S31
+- `slowType` : S30, S31
+- `.sm` : S42, S43
+- `.sm-btn-row` : S41
+- `.sm-chip` : S2, S6, S40, S41
+- `.sm-color` : S40
+- `.sm-label` : S40
+- `.sm-number` : S40, S41
+- `.sm-section` : S40
+- `.sm-slider` : S41
+- `.sm-upload-btn` : S40
+- `.sm-val` : S40, S41
+- `smartFix` : S46
+- `snap()` : S2
+- `snapshot(el)` : S43
+- `snip(t, n)` : S44
+- `.snippet-chip-num` : S42
+- `.snippet-panel-*` : S42
+- `snippet-panel-btn` : S40
+- `.snippet-panel-close` : S40
+- `.snippet-row-x` : S42
+- `#snippetPanel` : S4, S45
+- `snippetPanelCopyAll()` : S4
+- `#snippetPanelCount` : S4
+- `snippetPanelDone()` : S4
+- `#snippetPanelHint` : S4
+- `#snippetPanelList` : S4
+- `#snippetToolbar` : S4, S35, S45, S46, S52
+- `snippetToolbar` : S52
+- `#snippetToolbarChips` : S4
+- `sortAsc` : S51
+- `sortDesc` : S51
+- `source-atop` : S50
+- `{source:"oryn-companion"` : S34
+- `{source:"sugarcane-editor"` : S34
+- `{source:'sugarcane-editor'` : S33
+- `SP_AI` : S6, S14
+- `SP_AI_FILES` : S14
+- `spAccept()` : S14
+- `span().start` : S13
+- `span.apb-content` : S49
+- `span.cust-bullet` : S5
+- `span.cust-counter` : S5
+- `span.dataset.suggestions` : S13
+- `span.latex-inline` : S13
+- `span.sc-snippet-mark` : S4
+- `span.spell-corrected` : S1
+- `span.spell-error` : S1
+- `spApplyModelCtl()` : S7, S14
+- `spAsk(regen)` : S14
+- `spBuild()` : S14
+- `spCacheRuntime(onStep)` : S14
+- `spCaret()` : S14
+- `spDownload()` : S14
+- `SPECIAL_BTN_DESIGNS` : S7
+- `_specialBtnDesignId` : S7
+- `_specialBtnPending` : S7
+- `speech-d` : S23
+- `speech-r` : S23
+- `speechSynthesis` : S52
+- `speechSynthesis.speaking/pending` : S52
+- `SpeechSynthesisUtterance` : S52
+- `spell-corrected` : S49
+- `.spell-error` : S1, S11
+- `spell-error` : S49
+- `.spell-error,.grammar-error` : S20
+- `spellCheck` : S1
+- `spellCheckNode` : S1
+- `spellCheckNode(container)` : S1
+- `#spellSugBox` : S1
+- `spellTimer` : S1
+- `spGatingOk()` : S14
+- `spHide()` : S14
+- `spIc(name, size)` : S14
+- `spIdle(msg)` : S14
+- `.spinner` : S42
+- `.spinning` : S41
+- `split(/[.!?]+/)` : S7
+- `split(/\s+/)` : S7
+- `.split-modal-body` : S8, S41
+- `.split-modal-footer` : S41
+- `.split-modal-header` : S41
+- `.split-right` : S40
+- `.split-tab[data-tab]` : S8
+- `splitSent` : S20
+- `splitTab('tbxMdl','edit'|'preview')` : S40
+- `splitTab(mdlId, tab)` : S8
+- `spLoadHelper()` : S14
+- `spOnResult(m)` : S14
+- `spPanelsClose()` : S14
+- `spPromptFor(c)` : S14
+- `spRecheckGate()` : S14
+- `spRefreshUI(msg)` : S14
+- `spRegenerate()` : S14
+- `spRemove()` : S14
+- `spRender()` : S14
+- `spRestore()` : S14
+- `spRestoreCaret()` : S14
+- `spSame(a)` : S14
+- `spSchedule()` : S14
+- `spStartWorker()` : S14
+- `spStatus(t)` : S14
+- `spStop()` : S14
+- `spSyncLayout()` : S14
+- `spterm.txt` : S19
+- `spUi(text, canAct, busy)` : S14
+- `spVerifyThree()` : S14
+- `Squeezing...` : S9
+- `src/24/outline/` : S12
+- `#SRC=<url>` : S12
+- `#SRC=drive:<id>` : S16
+- `ss.cancel()` : S52
+- `ss.pause()` : S52
+- `ss.resume()` : S52
+- `ST.ct` : S2
+- `.stack` : S42
+- `star4` : S23
+- `star5` : S23
+- `star6` : S23
+- `star8` : S23
+- `start()` : S34, S35, S45, S46, S52
+- `_startClicked` : S29
+- `startContainer` : S29
+- `startDrag` : S40
+- `startDrag()` : S36
+- `startFieldDrag(e, field)` : S3
+- `startImgDrag(e, img)` : S6
+- `startLink()` : S2
+- `startOverflowCheck()` : S2
+- `startPress` : S10
+- `startRainbow()` : S39
+- `startResize` : S40
+- `startResize(e, img, dir)` : S6
+- `startRotate` : S40
+- `startSession` : S29
+- `startSession(opts)` : S28
+- `startTick()` : S17
+- `stats(c)` : S20
+- `step(card, dir)` : S36
+- `stepFont(d)` : S5
+- `_stepParticipant` : S29
+- `_stepParticipant(dir)` : S29
+- `stop()` : S46
+- `stop(isError)` : S45
+- `stop(quiet)` : S52
+- `stop_circle` : S52
+- `stopImmediatePropagation` : S2, S19, S42
+- `stopLink()` : S2
+- `(Stopped)` : S15
+- `Stopped.` : S15
+- `stopPropagation` : S23, S35
+- `stopPropagation()` : S13
+- `stopTick()` : S17
+- `Storage.setItem` : S31
+- `store[id]` : S30
+- `store[id].idNoPresence` : S31
+- `.stp-pal` : S40
+- `.stp-tog` : S40
+- `streamBytes(bytes, Ctor, fmt)` : S9
+- `strikeThrough` : S30, S47
+- `struct-d` : S49
+- `#stStartBtn` : S52
+- `#stStartLbl` : S52
+- `[style*="font-size"]` : S3
+- `style.cssText` : S42
+- `style.fontSize` : S20
+- `style.opacity` : S4
+- `style.transform: rotate()` : S40
+- `style/z/x/y` : S48
+- `styles.xml` : S11
+- `su.json` : S39
+- `sub2` : S11
+- `subEl` : S25
+- `["SUCCESS"` : S46
+- `sum_enabled` : S15
+- `_sumAbort` : S15
+- `sumBlockOf(node)` : S15
+- `sumBuildNode(text)` : S15
+- `sumBuildPageChips` : S15
+- `_sumBusy` : S15
+- `sumCheckTextPopup` : S4
+- `sumCheckTextPopup()` : S15
+- `sumClose()` : S15
+- `sumCopy()` : S15
+- `sumDocText` : S15
+- `sumEnabled()` : S15
+- `sumEsc(s)` : S15
+- `sumGatingOk()` : S15
+- `sumInsert()` : S15
+- `_sumInstalled` : S15
+- `sumLoadHelper()` : S15
+- `summarize(res)` : S20
+- `sumMdl` : S15
+- `_sumMode` : S15
+- `summonCursor` : S5
+- `summonCursor(page)` : S5
+- `#sumOut` : S15
+- `sumPageEls()` : S15
+- `_sumPages` : S15
+- `_sumRange` : S15
+- `sumRefreshInstalled()` : S15
+- `sumReplace()` : S15
+- `sumRun()` : S15
+- `#sumScope` : S15
+- `sumScopeChanged` : S15
+- `sumScopeText()` : S15
+- `sumSelectAllPages(all)` : S15
+- `sumStop()` : S15
+- `#sumStyle` : S15
+- `sumSyncButtons()` : S15
+- `sumSyncSidebar()` : S15
+- `_sumTargetEl` : S15
+- `_sumText` : S15
+- `sumTogglePage(n)` : S15
+- `sumUpdateSource()` : S15
+- `sumWords(t)` : S15
+- `svg(k)` : S34
+- `svg.sc-shape` : S42
+- `svg[data-shape-type]` : S4, S5
+- `svgUrl(raw)` : S37
+- `sw(id,title)` : S40
+- `sw.js` : S14, S47
+- `swapSize(id, size)` : S38
+- `switchExpOptTab(fmt, btn)` : S8
+- `switchFcTab(tab)` : S3
+- `switchIconTab(tab)` : S12
+- `switchLinkDestType` : S7
+- `switchLinkType` : S7
+- `syl(w)` : S20
+- `symbols/web` : S12
+- `sync()` : S42, S52
+- `syncAttributes(domEl, yEl)` : S26
+- `_syncCollapseIcon(pop)` : S2
+- `syncDock()` : S38
+- `syncFontSz` : S2
+- `syncFontSz()` : S5
+- `syncLayout` : S45
+- `syncLayout()` : S45, S46
+- `syncMenu()` : S38
+- `syncPageSrcBtn` : S39
+- `syncPen()` : S46
+- `syncResizeHandle` : S2
+- `syncResizeHandle()` : S6
+- `syncSnippetButtonState` : S4
+- `syncSnippetButtonState()` : S4
+- `syncSnippetClearFormat(sourceWrapper)` : S4
+- `syncSnippetStyle` : S5, S47
+- `syncSnippetStyle(range, cssProp, cssVal)` : S4
+- `syncStart()` : S45
+- `syncTitleToRecents()` : S1, S27
+- `syncUI()` : S47
+- `syncUi()` : S45
+
+## T
+
+- `{t:'ctl-cmd'` : S30
+- `{t:'ctl-state'` : S30
+- `tab(t)` : S30
+- `tab-edit` : S8
+- `tab-preview` : S8
+- `tab-size:2` : S41
+- `tabIndex` : S3
+- `table-cell` : S11
+- `table-layout:fixed` : S32
+- `table-row` : S11
+- `tableAction` : S51
+- `tableAction('deleteTable')` : S41
+- `tableAction(action)` : S7
+- `#tableCtxMenu` : S5, S7, S35, S40
+- `tableCtxMenu` : S2
+- `#tableCtxMenu.bottom-sheet` : S35
+- `tableMdl` : S41
+- `#tableNavMenu` : S35
+- `tabler/tabler-icons` : S12
+- `tableXml` : S11
+- `tableXml(part, tbl, ctx)` : S11
+- `tailwindlabs/heroicons` : S12
+- `target()` : S45
+- `taskStack` : S21, S22
+- `tbArrows` : S38
+- `tbArrows()` : S38
+- `tbAuto(dir)` : S38
+- `tbBannerBtn` : S44
+- `#tbDictateBtn` : S19
+- `tbDictateBtn` : S45
+- `#tbDictateBtn.sdp-unsupported` : S45
+- `tbFormsBtn` : S44
+- `#tbHrBtn` : S4
+- `.tbl-preview-wrap` : S41
+- `.tbl-spin-btn` : S41, S42
+- `.tbl-spin-val` : S42
+- `TBL.cellStyles` : S6
+- `tbLatexBtn` : S44
+- `#tblBorderMode` : S6
+- `tblCellClick(e, r, c)` : S6
+- `tblChipSel(btn, groupId)` : S6
+- `tblChipSelById(groupId, val)` : S6
+- `tblCollapsed` : S2
+- `tblHeader` : S11
+- `_tblParsePx(v)` : S6
+- `tblSpin(dim, delta)` : S6
+- `#tbMagicBtn` : S19
+- `tbMagicBtn` : S46
+- `#tbMagicBtn.sdp-unsupported` : S45
+- `#tbPainterBtn` : S47
+- `tbPainterBtn` : S47
+- `tbTextBoxBtn` : S44
+- `.tbtn.sc-st-exp` : S43
+- `.tbtn:not(.active) .material-symbols-outlined` : S40
+- `#tbTranscribeBtn` : S52
+- `#tbTranscribeBtn.active` : S51
+- `.tbx` : S40, S42
+- `.tbx:empty::before` : S40
+- `.tbx[data-locked="1"]` : S40
+- `tbxCss` : S40
+- `#tbxDelBtn` : S40
+- `#tbxEditBtn` : S40
+- `tbxJs` : S40
+- `#tbxLockBtn` : S40
+- `#tbxMdl` : S40
+- `tbxMdlCss` : S40
+- `#tbxOv` : S40, S42
+- `#tbxPanel` : S40
+- `#tbxPopup` : S40
+- `teardownConnection()` : S28
+- `tel://` : S7, S23
+- `term1,term2:chance:message1|message2` : S19
+- `test11062026` : S7
+- `test24092026` : S7
+- `test25082026` : S7
+- `\TeX` : S13
+- `text-align` : S11
+- `text-indent` : S11
+- `text-transform` : S11
+- `text/markdown;charset=utf-8` : S9
+- `text/plain;charset=utf-8` : S11
+- `[text]` : S31
+- `text_fields` : S43
+- `textarea.scf-input` : S42
+- `textBase` : S49
+- `textBefore()` : S45
+- `textColor` : S3
+- `textColor:null}` : S37
+- `textContent` : S8
+- `textIndent` : S3
+- `#textNavMenu` : S44
+- `#textPopup` : S4, S40
+- `textPopup` : S2
+- `textPopupAction(action)` : S4
+- `textPopupApplySize(size)` : S4
+- `textPopupFormat(cmd)` : S4
+- `textPopupStepSize(d)` : S4
+- `THEME_FNS` : S30
+- `#themeBtn` : S31, S37
+- `throwOnError:false` : S13
+- `thumbsCollapsed` : S21
+- `thumbsInitDone` : S21
+- `_tick()` : S17
+- `tick()` : S36
+- `_tickBusy` : S17
+- `_tickTimer` : S17
+- `.tip-bar` : S42
+- `.tip-next` : S42
+- `#tipBox` : S32
+- `title(s)` : S37
+- `tmFmt()` : S37
+- `tmMs()` : S37
+- `#TMP=` : S12, S33
+- `#TMP=<b64>` : S12
+- `.toast` : S40
+- `toast(m,t)` : S30
+- `#toastStack` : S32
+- `toDataURL()` : S21
+- `toggle()` : S45, S46
+- `toggle(sel)` : S52
+- `.toggle-slider` : S40
+- `.toggle-switch` : S29
+- `toggleAssistiveWriting` : S46, S52
+- `toggleAssistiveWriting()` : S1
+- `toggleAutoAssist(on)` : S14
+- `toggleBannerLock()` : S6
+- `toggleBgExpand` : S31
+- `toggleBgExpand()` : S7
+- `toggleChat` : S31
+- `toggleConfigDropdown` : S29
+- `toggleConfigDropdown()` : S29
+- `toggleContextExpansion(on)` : S14
+- `toggleCtabSetDefault(checked)` : S10
+- `toggleCustomMargins(enabled)` : S10
+- `toggleCustomTableDesign(enabled)` : S10
+- `toggleDock` : S35
+- `toggleDock(el, kind)` : S35
+- `toggleDropdown` : S29
+- `toggleDropdown()` : S29
+- `toggleFieldLock()` : S3
+- `toggleFormatBlockDropdown()` : S3
+- `toggleGradientUI(t)` : S7
+- `toggleGrammarCheck(on)` : S13
+- `toggleGrammarCheck(true)` : S14
+- `toggleIconSearchProvider` : S12
+- `toggleImgLock()` : S4
+- `toggleInkTracePanel()` : S22
+- `toggleInsertDropdown()` : S3
+- `toggleLazyPages(on, manual, auto)` : S10
+- `toggleLineSpacingExpand()` : S7
+- `toggleLink(to)` : S2
+- `toggleLock` : S40
+- `toggleMarginsExpand` : S31
+- `toggleMarginsExpand()` : S7
+- `toggleOffensiveCheck(on)` : S15
+- `toggleOnlineFontPin(url, idx)` : S4
+- `toggleOverlappingPages()` : S2
+- `togglePageAccessPage(id, uid, checked)` : S29
+- `togglePageManagerMultiSelect(n)` : S10
+- `togglePageNumbering(enabled)` : S7
+- `togglePageNumberingExpand` : S31
+- `togglePageNumberingExpand()` : S7
+- `togglePageScaling(enabled)` : S9
+- `togglePageSizeExpand()` : S9
+- `togglePause()` : S52
+- `togglePlaceholderBlocks(on)` : S14
+- `togglePnFmt(btn)` : S7
+- `togglePopupCollapse(popupId, cookieKey)` : S2
+- `toggleSentencePrediction(on)` : S14
+- `toggleShapeFillNone()` : S23
+- `toggleShapeStrokeNone()` : S23
+- `toggleSidebar` : S30, S37
+- `toggleSidebar()` : S7
+- `toggleSpellCheck(on)` : S1
+- `toggleSpellCheck(true)` : S14
+- `toggleSummarize(on)` : S15
+- `toggleTemplateExpand()` : S7
+- `toggleViewingDropdown()` : S8
+- `toggleViewingPanel()` : S8
+- `toggleWatermarkExpand()` : S7
+- `toggleWordCountExpand` : S51
+- `toggleWordCountExpand()` : S7
+- `toggleWordPrediction(on)` : S1
+- `toggleWordPrediction(true)` : S14
+- `toHex` : S47
+- `toISOString` : S12
+- `tokenCacheRead/Write/Clear` : S16
+- `tokenExpiry}` : S17
+- `_tokenNeedsRaster` : S8
+- `_tokenRefreshPromise` : S16
+- `tool.color` : S21
+- `tool.size` : S21
+- `.toolbar` : S35, S38, S43, S45, S46
+- `.toolbar.ew-dock-hot` : S38, S40
+- `.toolbar.sc-tb-hide` : S42
+- `toolsuite_theme` : S2, S12, S33, S39
+- `.top` : S41
+- `top-center` : S1, S12, S27
+- `top:-18px` : S29
+- `top:-40px` : S40
+- `top:38px` : S42
+- `topAt` : S9
+- `totalBlack` : S21, S22
+- `totalBytes` : S9
+- `totalNodes` : S25
+- `touch-action:none` : S40, S41, S44, S45
+- `touch-action:pan-x` : S40, S42, S43
+- `touch-action:pan-y` : S42
+- `touchTimer` : S47
+- `toX/toY/fromX/fromY` : S2
+- `tp_*` : S40
+- `tp_<name>` : S40
+- `tpCollapsed` : S2
+- `#tpReadBtn` : S52
+- `#tpSizeInp` : S4
+- `#tpSnippetBtn` : S4
+- `tr-TR` : S45
+- `TR.pairs[idx]` : S25
+- `TR.skipLangs` : S25
+- `TR_ISO3_TO_DISPLAY` : S25
+- `TR_LANG_MAP` : S25
+- `TR_LANGUAGES` : S25
+- `transform-origin:center` : S40
+- `transform: scale(zoom/100)` : S8
+- `transformers.min.js` : S14
+- `translate3d ... rotate(2deg) scale(1.05)` : S36
+- `_translateActive` : S15
+- `_translateCancelled` : S15, S16
+- `translateLong` : S16
+- `translateLong(text)` : S16
+- `#translatePages` : S15
+- `translateX(255px)` : S44
+- `translateX(2px)` : S40
+- `translateX(dx)` : S28
+- `translateY(+-44px)` : S35
+- `translateY(-100%)` : S35
+- `translateY(-1px)` : S40
+- `translateY(100%)` : S40
+- `translateY(70%)` : S35
+- `_trCollectNodes` : S16
+- `_trCollectNodes(pageEl)` : S15
+- `_trCountCharsForPages` : S16
+- `_trCountCharsForPages(pageIdxs)` : S15
+- `TreeWalker` : S42
+- `tri-dn` : S23
+- `tri-up` : S23
+- `triangle-in` : S3
+- `triangle-out` : S3
+- `triggerGoogleLogin()` : S17
+- `triggerGoogleOneTap()` : S17
+- `trInitPanel()` : S24, S25
+- `trLoadFranc()` : S25
+- `trMMTranslate(text, langPair)` : S25
+- `_trPanelInited` : S25
+- `trRenderPairs()` : S25
+- `trRenderSkipChips()` : S25
+- `_trResolvePageIdxs()` : S15
+- `trScanLanguages` : S25
+- `trScanLanguages()` : S25
+- `_trToday()` : S15
+- `trTranslateLong` : S25
+- `trTranslateLong(text, langPair)` : S25
+- `tryPaintSelection` : S47
+- `ts]...]` : S46
+- `tv_<id>` : S40
+- `twbs/icons` : S12
+- `.txt` : S1
+- `txt(text, title, run, active)` : S37
+- `txtFmt` : S8
+- `{type:'cmd'/'set'/'state'}` : S30
+- `TYPO_SET` : S20
+
+## U
+
+- `U+0000-0008` : S20
+- `U+E000` : S9
+- `u32` : S9
+- `u8ToB64` : S26
+- `#u=<encoded http(s) url>` : S6
+- `--ui-accent` : S31, S40, S42
+- `--ui-accent-shadow` : S40
+- `--ui-card` : S40
+- `--ui-card-g` : S40
+- `--ui-divider` : S40
+- `--ui-edge-hover` : S40
+- `--ui-line` : S40
+- `--ui-link` : S40
+- `--ui-muted` : S40, S44
+- `--ui-shadow-lg` : S40, S44
+- `--ui-shell` : S37
+- `--ui-shell-2` : S37, S40, S41
+- `--ui-text` : S40, S44
+- `ui_*` : S31
+- `ui_<key>` : S30
+- `[{uid` : S29
+- `_uid` : S36
+- `uidFromOuter(outer)` : S27
+- `Uint8Array` : S22
+- `ul/ol` : S20
+- `ulChipSel(chip)` : S5
+- `_ulCustomBullet` : S5
+- `_ulCustomColor` : S5
+- `ulPickerNext()` : S5
+- `unbindEditable(el)` : S26
+- `unbindPageOuter(outer)` : S27
+- `.underline` : S42
+- `undo()` : S49
+- `undo[]` : S49
+- `undock(o)` : S38
+- `undoStacks` : S21
+- `undoStroke` : S46
+- `unescape(encodeURIComponent())` : S23
+- `unicode-bidi:plaintext` : S45
+- `unifyCss` : S40
+- `unit(p)` : S36
+- `unproj(x, y, z)` : S48
+- `Unsqueezing...` : S9
+- `.up` : S37
+- `up:[keys]` : S44
+- `upClean` : S16
+- `update()` : S2, S38
+- `updateActionButtonStates()` : S26, S27, S28
+- `updateActions()` : S36
+- `updateAwIndicators()` : S14
+- `updateBackground()` : S7
+- `updateCellPreview()` : S6
+- `updateCellSelInfo()` : S6
+- `updateCollabBanner()` : S28, S29
+- `updateConfigSectionVisibility()` : S28, S29
+- `updateExportBtnOffensive(false)` : S15
+- `updateExportBtnOffensive(hasOffensive)` : S15
+- `updateFolderTabsVisibility()` : S17
+- `updateIconStylePreview()` : S12
+- `updateIndividualMargins()` : S7
+- `_updateIndividualMarginsCore()` : S7
+- `updateJpgBtnLabel()` : S8
+- `updateLineSpacing(v)` : S7
+- `updateLinkDestVisibility()` : S7
+- `updateLinkPreview()` : S7
+- `updateMargins(v)` : S7
+- `_updateMarginsCore(v)` : S7
+- `updateMetadata:false` : S8
+- `updateOffset()` : S35
+- `updateOlPreview()` : S5
+- `updatePageIndicator` : S2
+- `updatePageIndicator()` : S2, S7
+- `updatePageManagerMultiCount()` : S10
+- `updateQualityDisplay(fmt, val)` : S8
+- `updateShapePreview()` : S23
+- `updateTranslateBgNoticeText` : S16
+- `updateTranslateUsageBar()` : S16
+- `updateTxtBtnLabel()` : S8
+- `updateUlPreview()` : S5
+- `updateUserBtnUI` : S16
+- `updateUserBtnUI()` : S17
+- `updateWatermark()` : S7
+- `updateWordCount` : S2
+- `updateWordCount()` : S2, S7, S49
+- `updateWordCountDetailed()` : S7
+- `updateWordSpacing(v)` : S7
+- `upImg` : S16
+- `%UPPER_CASE%` : S20
+- `ur-PK` : S45
+- `{url (PNG)` : S16
+- `.uscd` : S9, S11, S19, S51
+- `USCD.decode` : S51
+- `USCD.encode(data)` : S51
+- `USCD.unpack` : S51
+- `#uscdExpLbl` : S9
+- `_uscdProgUI(label, pct)` : S9
+- `#uscdStatus` : S42
+- `useCORS` : S22, S24
+- `usedManageMode` : S33
+- `useObjectStreams:false` : S8
+- `user-select:none` : S31
+- `/Users/name/` : S20
+
+## V
+
+- `vals()` : S40
+- `var(--ui-link)` : S44
+- `vb (SVG viewBox)` : S23
+- `vendor/ai/` : S6, S14
+- `./vendor/harper.js` : S13
+- `vendor/peerjs.min.js` : S26
+- `vendor/qrcode.js` : S2
+- `verified()` : S39
+- `verify(false)` : S39
+- `verify(force)` : S39
+- `verifyAndAutoLoadDocumentFonts()` : S4
+- `Verifying...` : S39
+- `vert-horiz` : S7
+- `vertical-align:middle` : S23
+- `vertical_align_bottom` : S44
+- `vertical_align_top` : S44
+- `vhFixSelectStyle` : S39
+- `#VIEW=` : S12, S33
+- `#VIEW=<payload>` : S12
+- `view_carousel` : S41, S43
+- `viewBox` : S10, S11
+- `viewing-mode` : S6
+- `#viewingFab` : S36, S37, S39
+- `#viewingPanel` : S27, S36, S37, S39
+- `#viewingTitleBar` : S8
+- `viewIO` : S9
+- `viewOnly()` : S45, S47
+- `viewPage()` : S43
+- `visibility_off` : S44
+- `.visible` : S1, S32
+- `vMerge` : S11
+- `volume_up` : S52
+- `vp-btn` : S40
+- `.vp-btn.sc-leave` : S40
+- `.vp-mode-row` : S27
+- `vpMockCard<Id>` : S21
+- `#vpZoomDisplay` : S8
+- `vw-mock-card` : S40
+- `vw-mode-btn` : S40
+- `.vw-sub-title` : S40
+- `VW.__scForced` : S27, S28
+- `VW.mode` : S12
+- `#vwChevron` : S8
+- `#vwDropdown` : S8
+- `#vwDropdown.open` : S40
+
+## W
+
+- `waitForSugarcaneAddons()` : S2
+- `walk(node)` : S9
+- `walkTree` : S8
+- `.warn` : S41
+- `#warpPageInput` : S8
+- `#warpTitleList` : S8
+- `warpToLastEdit()` : S52
+- `warpToPageManagerPage()` : S10
+- `wasAdmin` : S39
+- `WATCH_SEL` : S35
+- `watchCustomFonts` : S28
+- `watchCustomFonts()` : S27
+- `watchCustomMargins` : S28
+- `watchDocTitle` : S28
+- `watchDocTitle()` : S27
+- `watchGlobalStyle` : S28
+- `watchGlobalStyle()` : S27
+- `watchPageLifecycle` : S28
+- `watchPageLifecycle()` : S27
+- `watchPageNumbering` : S28
+- `.watermark` : S7, S27, S49
+- `.watermark#watermarkN` : S7
+- `watermarkStyle` : S27
+- `watermarkText` : S30, S31
+- `watermarkText}` : S27
+- `#wcDropdown` : S51
+- `#wcExtended` : S51
+- `#wcExtToggle` : S51
+- `.wcm-item` : S13, S43
+- `.wcm-sub-item` : S13
+- `wcmAction(action)` : S5
+- `#wcmPaste` : S43
+- `#wcmStorage` : S43
+- `#wcs-*` : S7
+- `WeakMap` : S45
+- `-webkit-user-drag:none` : S31
+- `WebSocket` : S31
+- `:where()` : S40
+- `.wide` : S41
+- `[widgets]` : S37
+- `width:fit-content` : S52
+- `WIFI:T:<WPA|WEP|nopass>;S:..;P:..;H:true;;` : S2
+- `#winCtxMenu` : S5
+- `window.<path>` : S31
+- `window.__scKeyAt` : S42
+- `window.__scPgx` : S36
+- `window.__scSheetDock` : S35
+- `window.__scSheetDockTop` : S35
+- `window._bannerPopupTarget` : S6
+- `window._collabLandingOnConnected({isHost:true, roomCode})` : S28
+- `window._collabLandingOnIdentityChange()` : S26
+- `window._pdfFormFieldQueue` : S8
+- `window._pdfPwd` : S8
+- `window._scAcc()` : S39
+- `window._scThemeIcon()` : S12
+- `window.AIImage` : S6
+- `window.AISum` : S15
+- `window.close()` : S33
+- `window.EditorWidgets` : S38
+- `window.franc` : S25
+- `window.HarperEngine` : S13
+- `window.insertSelectedIcon` : S38
+- `window.jspdf.jsPDF` : S8
+- `window.katex` : S13
+- `window.mgAfterMargins()` : S32
+- `window.open` : S31
+- `window.open(..., '_blank', 'noopener,noreferrer')` : S48
+- `window.open(actionValue, '_blank', 'noopener')` : S3
+- `window.opener` : S33, S34
+- `window.openIconModal` : S38
+- `window.openImportModal` : S19
+- `window.parent` : S33, S34
+- `window.print()` : S3, S11, S18, S33
+- `window.SC_API_RESULT` : S33
+- `window.SCCollab` : S26, S29, S30
+- `window.SCCtl` : S30
+- `window.SCHooks.gate(name)` : S1
+- `window.scMapEditing()` : S48
+- `window.scMapExportAnchors(img)` : S48
+- `window.scMapImgClick(img, e)` : S48
+- `window.SCQuality` : S20
+- `window.scUndockIn(modal)` : S35
+- `window.showWinMenu` : S43
+- `window.startImgDrag` : S43
+- `window.SugarcaneAddons` : S28
+- `window.tipNav(dir)` : S12
+- `window.toggleAssistiveWriting` : S45
+- `window[callbackFnName](index, hex)` : S2
+- `window[name]` : S37
+- `wireBanner` : S43
+- `wireBanner(banner)` : S6
+- `_wireBannerPart(el)` : S5
+- `wireBannerSwipe()` : S28
+- `wireChatFloatDrag()` : S29
+- `wireChatFloatResize()` : S29
+- `wireFormField` : S2
+- `wireFormField(field)` : S3
+- `wireHr` : S2, S46
+- `wireHr(hr)` : S4
+- `wireImg` : S2, S43
+- `wireImg(img)` : S6, S16
+- `wmBold` : S12
+- `#wmColor` : S7
+- `wmColor` : S12
+- `wmEnsureFontOption(name)` : S7
+- `wmFont` : S12
+- `#wmFontSize` : S7
+- `wmFontSize` : S12
+- `wmPopulateFonts()` : S7
+- `#wmPosition` : S7
+- `wmPosition` : S12
+- `[Word...]` : S20
+- `word.word` : S46
+- `word/media/imageN.ext` : S11
+- `WORD_RE` : S20
+- `#wordCount` : S42
+- `wordPred` : S1
+- `#wordPredBox` : S1
+- `words/40` : S51
+- `#wordSpacing` : S20
+- `wordSpacing` : S12
+- `WorkerLinter` : S13
+- `wrap(t)` : S2
+- `wrapFn(path)` : S31
+- `wrapImgsForExport` : S11
+- `wrapImgsForExport(clone)` : S6
+- `wrapProxy` : S11
+
+## X
+
+- `X(s)` : S10
+- `x0,y0,x1,y1,w,h,cx,cy,len` : S46
+- `xform(f)` : S37
+- `XmlFragment` : S27
+- `XMLHttpRequest.open` : S31
+- `xoxa-/xoxb-/xoxp-` : S20
+
+## Y
+
+- `Y.applyUpdate(doc, bytes, 'remote')` : S28
+- `Y.Array` : S28
+- `Y.createRelativePositionFromTypeIndex(yText, startOffset)` : S29
+- `Y.encodeRelativePosition` : S29
+- `Y.encodeStateAsUpdate(doc)` : S28
+- `Y.XmlElement(tagName lowercase)` : S26
+- `Y.XmlFragment` : S26
+- `Y.XmlText` : S26
+- `yChat` : S28, S29
+- `yChat.length` : S29
+- `yChatDisabled` : S28
+- `yChatDisabled[myDeviceId]` : S28
+- `yChatSettings` : S28, S29
+- `yChatSettings.cooldownMs` : S28
+- `yCmarg` : S26, S28
+- `yDownloadPerms` : S28
+- `yesLabel` : S44
+- `yFonts` : S26, S28
+- `{yFrag` : S26
+- `yFrag.observeDeep` : S26
+- `yGlobal` : S26, S28
+- `yMeta` : S26, S28
+- `yMuted` : S28
+- `yMuted[myDeviceId]` : S28
+- `yOrder` : S26, S28
+- `(you)` : S29
+- `yPageNum` : S26, S28
+- `yPagePerms` : S28
+- `yPages` : S26, S28
+- `yPages[uid]` : S27
+- `yRoles` : S28, S29
+- `yRoles[id]` : S28
+- `yTypeToDomNode(yType, nodeMap)` : S26
+- `yUpdate` : S28
+- `YYYY-MM-DD` : S15
+- `yyyy-mm-dd` : S20
+
+## Z
+
+- `z-index:20500` : S32
+- `z-index:20600` : S33
+- `z-index:2147479000` : S31
+- `z-index:2147483000` : S30
+- `z-index:3` : S42
+- `z-index:9050` : S36, S37, S38
+- `z-index:9050!important` : S37
+- `z-index:9060` : S37
+- `z-index:9300` : S37, S39
+- `z-index:9400` : S38
+- `z-index:9999` : S29
+- `zh-CN` : S25, S45
+- `zh-TW` : S25
+- `zip()` : S11
+- `zip(files)` : S10
+- `ZOOM_FNS` : S30
+- `zoomAt(mx,my,f)` : S2
+- `zoomAt(px, py, z)` : S48
+- `zoomC(f)` : S2
+- `#zoomDisplay` : S8, S31
+- `zoomNow()` : S37
+- `zoomPct` : S30, S31

@@ -9,6 +9,8 @@ Client-side online document editor.
 [[Home]]
 
 * ⤷ [[Sugarcane Editor|Sugarcane-Editor]]
+  * **[[Source Map|Sugarcane-Editor-Source-Map]]** (start here to navigate)
+  * [[Symbol Index|Sugarcane-Editor-Source-Map-Symbol-Index]]
   * [[Toolbar and Insert Menu|Sugarcane-Editor-Toolbar-and-Insert-Menu]]
   * [[Sidebar Page and Layout Tools|Sugarcane-Editor-Sidebar-Page-and-Layout-Tools]]
   * [[Writing and AI Tools|Sugarcane-Editor-Writing-and-AI-Tools]]

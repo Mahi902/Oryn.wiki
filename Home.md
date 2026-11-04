@@ -10,6 +10,8 @@ Start at **[[Sugarcane Editor|Sugarcane-Editor]]**.
 
 | Page | Covers |
 | --- | --- |
+| [[Source Map|Sugarcane-Editor-Source-Map]] | **Navigation file**: line number -> source page, summaries, keywords, every code snippet per source |
+| [[Symbol Index|Sugarcane-Editor-Source-Map-Symbol-Index]] | Alphabetical function/id/class/key -> source numbers |
 | [[Toolbar and Insert Menu|Sugarcane-Editor-Toolbar-and-Insert-Menu]] | Header, formatting toolbar, Insert items |
 | [[Sidebar Page and Layout Tools|Sugarcane-Editor-Sidebar-Page-and-Layout-Tools]] | View, pages, watermark, spacing, background, size, margins, numbering |
 | [[Writing and AI Tools|Sugarcane-Editor-Writing-and-AI-Tools]] | Word count, spell/grammar, dictation, Magic Typing, summarize, ask, translate, quality report |

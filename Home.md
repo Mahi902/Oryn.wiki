@@ -22,6 +22,7 @@ Start at **[[Sugarcane Editor|Sugarcane-Editor]]**.
 | [[Storage and Internals|Sugarcane-Editor-Storage-and-Internals]] | File map, storage keys, formats, add-ons, libraries |
 | [[Add-ons (.sca)|Sugarcane-Editor-Add-ons]] | `.sca` format, installing, bundled add-ons |
 | [[Advanced Behaviors|Sugarcane-Editor-Advanced-Behaviors]] | Universal history, overlap, storage tray, modular sidebar, widgets, page source, companion API |
+| [[Text Box, Photo Editor, Forms, Painter and Snippets|Sugarcane-Editor-Text-Box-Photo-Editor-and-Forms]] | Text box styling, photo editor tabs, form field types, format painter, snippets |
 
 ## Quick facts
 

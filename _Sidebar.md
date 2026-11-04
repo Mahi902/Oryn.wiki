@@ -21,6 +21,7 @@ Client-side online document editor.
   * [[Document Model and Saving|Sugarcane-Editor-Document-Model-and-Saving]]
   * [[Add-ons (.sca)|Sugarcane-Editor-Add-ons]]
   * [[Advanced Behaviors|Sugarcane-Editor-Advanced-Behaviors]]
+  * [[Text Box, Photo Editor, Forms, Painter and Snippets|Sugarcane-Editor-Text-Box-Photo-Editor-and-Forms]]
 
 ***
 

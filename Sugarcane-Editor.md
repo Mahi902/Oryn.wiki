@@ -42,6 +42,7 @@ Function-level definitions of `sceditor.html`, in file order.
 | [[Source 13: Context Paste, Grammar Check, LaTeX, Harper|Sugarcane-Editor-Source-13-Paste-Grammar-LaTeX-Harper]] | 26280-27100 |
 | [[Source 14: Header/Footer Formatting, Sentence Prediction, Auto Assist, AED, Context Expansion|Sugarcane-Editor-Source-14-Header-Footer-Format-Sentence-Prediction-Assist-AED]] | 27076-28200 |
 | [[Source 15: Summarize, Ask Document, Offensive Check, Translate Usage|Sugarcane-Editor-Source-15-Summarize-Ask-Offensive-Translate-Usage]] | 28200-29030 |
+| [[Source 16: Translation, E-Sign, Google Auth, Drive API|Sugarcane-Editor-Source-16-Translate-ESign-Google-Auth-Drive-API]] | 29030-29860 |
 
 ## Layout
 

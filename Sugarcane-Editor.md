@@ -69,6 +69,7 @@ Function-level definitions of `sceditor.html`, in file order.
 | [[Source 38: Editor Widgets: Instances, Collages, Dock, Drag, Menu|Sugarcane-Editor-Source-38-Editor-Widgets-Instances-Collage-Dock-Drag-Menu]] | 39757-40307 |
 | [[Source 39: SCAdmin Gate, SCTheme Accents and Rainbow|Sugarcane-Editor-Source-39-SCAdmin-SCTheme-Accent-Rainbow]] | 40308-40725 |
 | [[Source 40: scMotion, unifyCss, Text Box Runtime|Sugarcane-Editor-Source-40-Motion-Unified-CSS-TextBox-Runtime]] | 40726-41264 |
+| [[Source 41: Unified Modal Shell (sc-um), SCF Skeleton CSS, SCModal|Sugarcane-Editor-Source-41-Unified-Modal-Shell-SCF-Skeleton-SCModal]] | 41266-41776 |
 
 ## Layout
 

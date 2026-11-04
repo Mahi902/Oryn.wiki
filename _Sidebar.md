@@ -69,6 +69,7 @@ Client-side online document editor.
     * [[Source 43: Storage Tray Script, Radial Menu|Sugarcane-Editor-Source-43-Storage-Tray-Script-Radial-Menu]]
     * [[Source 44: Modular Sidebar, HR Helpers, Hold-Navigators|Sugarcane-Editor-Source-44-Modular-Sidebar-HR-Helpers-Hold-Nav-Extra]]
     * [[Source 45: Voice Dictation Engine, Magic Typing CSS|Sugarcane-Editor-Source-45-Voice-Dictation-Engine]]
+    * [[Source 46: Magic Typing Engine|Sugarcane-Editor-Source-46-Magic-Typing-Engine]]
 
 ***
 

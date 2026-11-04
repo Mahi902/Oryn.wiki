@@ -22,6 +22,7 @@ Client-side online document editor.
   * [[Add-ons (.sca)|Sugarcane-Editor-Add-ons]]
   * [[Advanced Behaviors|Sugarcane-Editor-Advanced-Behaviors]]
   * [[Text Box, Photo Editor, Forms, Painter and Snippets|Sugarcane-Editor-Text-Box-Photo-Editor-and-Forms]]
+  * [[AI Engines, Exporters, Banner and Network Calls|Sugarcane-Editor-Engines-Exporters-and-Network]]
 
 ***
 

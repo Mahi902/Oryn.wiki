@@ -62,6 +62,7 @@ Client-side online document editor.
     * [[Source 36: Page Navigator (v93)|Sugarcane-Editor-Source-36-Page-Navigator-v93]]
     * [[Source 37: Editor Widgets: Styles, Helpers, 40-Widget Catalogue|Sugarcane-Editor-Source-37-Editor-Widgets-Styles-Helpers-Catalogue]]
     * [[Source 38: Editor Widgets: Instances, Collages, Dock, Drag, Menu|Sugarcane-Editor-Source-38-Editor-Widgets-Instances-Collage-Dock-Drag-Menu]]
+    * [[Source 39: SCAdmin Gate, SCTheme Accents and Rainbow|Sugarcane-Editor-Source-39-SCAdmin-SCTheme-Accent-Rainbow]]
 
 ***
 

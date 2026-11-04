@@ -1,5 +1,7 @@
 # Sugarcane Editor
 
+> **Source version:** everything under this page was written from **Sugarcane Editor v226** (`SC_EDITOR_VERSION = 226`), `sceditor.html` as of commit [`28687cd`](https://github.com/Mahi902/Oryn/commit/28687cdc2a7e7147116111911228a75a39f30e26) (full hash `28687cdc2a7e7147116111911228a75a39f30e26`), committed 2026-11-04 14:07:54 +06:00 (08:07:54 UTC). Line numbers in the Source pages refer to that file. Saved-file format build (`APP_BUILD`) at that commit: 71.
+
 Reference for `sceditor.html` (the Oryn document editor, Sugarcane Editor). Single HTML file, client-side, no backend.
 
 ## Pages

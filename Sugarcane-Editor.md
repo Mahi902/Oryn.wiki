@@ -34,6 +34,7 @@ Function-level definitions of `sceditor.html`, in file order.
 | [[Source 05: Navigators, List Styles, Context Menu, Font Size, HR Insert, Banner|Sugarcane-Editor-Source-05-Navigators-Lists-Context-Menu-Font-Size-HR-Banner]] | 15000-16500 |
 | [[Source 06: Banner Runtime, Image System, Resize and Drag|Sugarcane-Editor-Source-06-Banner-Runtime-Image-System-Resize-Drag]] | 16500-17740 |
 | [[Source 07: Tables, Links, Sidebar, Watermark, Page Numbers, Page Certificates|Sugarcane-Editor-Source-07-Tables-Links-Sidebar-Pages-Certificates]] | 17740-19500 |
+| [[Source 08: Find, Warp, Zoom, View Modes, Modal System, PDF Export|Sugarcane-Editor-Source-08-Find-Zoom-Modes-Modals-PDF-Export]] | 19500-21000 |
 
 ## Layout
 

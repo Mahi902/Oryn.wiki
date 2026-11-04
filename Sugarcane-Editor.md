@@ -65,6 +65,7 @@ Function-level definitions of `sceditor.html`, in file order.
 | [[Source 34: Companion Message API, Format Icons|Sugarcane-Editor-Source-34-Companion-API-Format-Icons]] | 38502-38675 |
 | [[Source 35: Small-Screen Sheet Docking (v90)|Sugarcane-Editor-Source-35-Sheet-Dock-Top-Bottom-Handles]] | 38676-38896 |
 | [[Source 36: Page Navigator (v93)|Sugarcane-Editor-Source-36-Page-Navigator-v93]] | 38897-39391 |
+| [[Source 37: Editor Widgets: Styles, Helpers, 40-Widget Catalogue|Sugarcane-Editor-Source-37-Editor-Widgets-Styles-Helpers-Catalogue]] | 39392-39756 |
 
 ## Layout
 

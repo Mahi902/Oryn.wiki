@@ -60,6 +60,7 @@ Client-side online document editor.
     * [[Source 34: Companion Message API, Format Icons|Sugarcane-Editor-Source-34-Companion-API-Format-Icons]]
     * [[Source 35: Small-Screen Sheet Docking (v90)|Sugarcane-Editor-Source-35-Sheet-Dock-Top-Bottom-Handles]]
     * [[Source 36: Page Navigator (v93)|Sugarcane-Editor-Source-36-Page-Navigator-v93]]
+    * [[Source 37: Editor Widgets: Styles, Helpers, 40-Widget Catalogue|Sugarcane-Editor-Source-37-Editor-Widgets-Styles-Helpers-Catalogue]]
 
 ***
 

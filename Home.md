@@ -20,6 +20,8 @@ Start at **[[Sugarcane Editor|Sugarcane-Editor]]**.
 | [[Collaboration and Presentation|Sugarcane-Editor-Collaboration-and-Presentation]] | Live rooms, slides mode, context menus |
 | [[Document Model and Saving|Sugarcane-Editor-Document-Model-and-Saving]] | Autosave, Drive sync, saved fields |
 | [[Storage and Internals|Sugarcane-Editor-Storage-and-Internals]] | File map, storage keys, formats, add-ons, libraries |
+| [[Add-ons (.sca)|Sugarcane-Editor-Add-ons]] | `.sca` format, installing, bundled add-ons |
+| [[Advanced Behaviors|Sugarcane-Editor-Advanced-Behaviors]] | Universal history, overlap, storage tray, modular sidebar, widgets, page source, companion API |
 
 ## Quick facts
 

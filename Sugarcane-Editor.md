@@ -16,6 +16,8 @@ Reference for `sceditor.html` (the Oryn document editor, Sugarcane Editor). Sing
 | [[Math, Shapes, Signature, Find and Page Navigation|Sugarcane-Editor-Navigation-and-Find-Tools]] | LaTeX, shape, e-sign, find/replace, warp, page navigator, certificate, fonts |
 | [[Recents, Accounts and Embedded Tools|Sugarcane-Editor-Recents-Accounts-and-Embedded-Tools]] | Recents, recycle bin, Drive backup, ColorLabs iframes, converter |
 | [[Document Model and Saving|Sugarcane-Editor-Document-Model-and-Saving]] | Autosave, Drive sync, saved fields, collab per-user controls |
+| [[Add-ons (.sca)|Sugarcane-Editor-Add-ons]] | `.sca` format, installing, bundled add-ons |
+| [[Advanced Behaviors|Sugarcane-Editor-Advanced-Behaviors]] | Universal history, overlap, storage tray, modular sidebar, widgets, page source, companion API |
 
 ## Layout
 

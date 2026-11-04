@@ -19,6 +19,8 @@ Client-side online document editor.
   * [[Math, Shapes, Signature, Find and Page Navigation|Sugarcane-Editor-Navigation-and-Find-Tools]]
   * [[Recents, Accounts and Embedded Tools|Sugarcane-Editor-Recents-Accounts-and-Embedded-Tools]]
   * [[Document Model and Saving|Sugarcane-Editor-Document-Model-and-Saving]]
+  * [[Add-ons (.sca)|Sugarcane-Editor-Add-ons]]
+  * [[Advanced Behaviors|Sugarcane-Editor-Advanced-Behaviors]]
 
 ***
 

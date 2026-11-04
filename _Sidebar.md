@@ -31,6 +31,10 @@ Client-side online document editor.
     * [[Source 05: Navigators, List Styles, Context Menu, Font Size, HR Insert, Banner|Sugarcane-Editor-Source-05-Navigators-Lists-Context-Menu-Font-Size-HR-Banner]]
     * [[Source 06: Banner Runtime, Image System, Resize and Drag|Sugarcane-Editor-Source-06-Banner-Runtime-Image-System-Resize-Drag]]
     * [[Source 07: Tables, Links, Sidebar, Watermark, Page Numbers, Page Certificates|Sugarcane-Editor-Source-07-Tables-Links-Sidebar-Pages-Certificates]]
+    * [[Source 08: Find, Warp, Zoom, View Modes, Modal System, PDF Export|Sugarcane-Editor-Source-08-Find-Zoom-Modes-Modals-PDF-Export]]
+    * [[Source 09: .scd and .uscd Formats, TXT/Image Export, Page Sizes, Lazy Pages|Sugarcane-Editor-Source-09-SCD-USCD-Formats-Page-Sizes-Lazy-Pages]]
+    * [[Source 10: Lazy Build, Page Manager, Rulers, Margin and Table Designs|Sugarcane-Editor-Source-10-Lazy-Build-Page-Manager-Rulers-Designs-DOCX-Start]]
+    * [[Source 11: DOCX Walker, TXT/JPG/Print Export, Import Flow|Sugarcane-Editor-Source-11-DOCX-Walker-Print-Import]]
 
 ***
 

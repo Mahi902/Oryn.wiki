@@ -65,6 +65,7 @@ Client-side online document editor.
     * [[Source 39: SCAdmin Gate, SCTheme Accents and Rainbow|Sugarcane-Editor-Source-39-SCAdmin-SCTheme-Accent-Rainbow]]
     * [[Source 40: Motion/Unified CSS, Text Box Runtime|Sugarcane-Editor-Source-40-Motion-Unified-CSS-TextBox-Runtime]]
     * [[Source 41: Unified Modal Shell, SCF Skeleton, SCModal|Sugarcane-Editor-Source-41-Unified-Modal-Shell-SCF-Skeleton-SCModal]]
+    * [[Source 42: Field Skin, SCHit Overlap Engine, Tray CSS|Sugarcane-Editor-Source-42-Field-Skin-SCHit-Overlap-Engine-Stash-CSS]]
 
 ***
 

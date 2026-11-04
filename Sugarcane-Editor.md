@@ -48,6 +48,7 @@ Function-level definitions of `sceditor.html`, in file order.
 | [[Source 19: Import Sources, Promo Toasts, Offline Mode|Sugarcane-Editor-Source-19-Import-Sources-Promo-Toasts-Offline-Mode]] | 31737-31959 |
 | [[Source 20: Quality Report Engine|Sugarcane-Editor-Source-20-Quality-Report-Engine]] | 31960-32763 |
 | [[Source 21: View Mocks and Slides Mode|Sugarcane-Editor-Source-21-View-Mocks-Slides-Mode]] | 32768-33377 |
+| [[Quality Check Catalog (all 150 checks)|Sugarcane-Editor-Quality-Check-Catalog]] | 31960-32763 (reference for Source 20) |
 
 ## Layout
 

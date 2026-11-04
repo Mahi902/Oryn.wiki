@@ -53,6 +53,8 @@
 
 Public API: `SCQuality.total`, `run`, `setAuto`, `last()`, `openReport()` (needs a result; resets filter to `all`), `openSettings()` (`qrSettingsMdl`), `filter(f)`, `fold(node, name)`.
 
+Every individual check (trigger, points, na rule): [[Quality Check Catalog|Sugarcane-Editor-Quality-Check-Catalog]].
+
 Continues at line 32763.
 
 Back: [[Sugarcane Editor|Sugarcane-Editor]]

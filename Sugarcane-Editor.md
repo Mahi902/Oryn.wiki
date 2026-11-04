@@ -43,6 +43,7 @@ Function-level definitions of `sceditor.html`, in file order.
 | [[Source 14: Header/Footer Formatting, Sentence Prediction, Auto Assist, AED, Context Expansion|Sugarcane-Editor-Source-14-Header-Footer-Format-Sentence-Prediction-Assist-AED]] | 27076-28200 |
 | [[Source 15: Summarize, Ask Document, Offensive Check, Translate Usage|Sugarcane-Editor-Source-15-Summarize-Ask-Offensive-Translate-Usage]] | 28200-29030 |
 | [[Source 16: Translation, E-Sign, Google Auth, Drive API|Sugarcane-Editor-Source-16-Translate-ESign-Google-Auth-Drive-API]] | 29030-29860 |
+| [[Source 17: Auth Flow, DOC Save Engine, Drive Live Docs|Sugarcane-Editor-Source-17-Auth-Flow-DOC-Save-Engine-Drive-Live-Docs]] | 29860-30530 |
 
 ## Layout
 

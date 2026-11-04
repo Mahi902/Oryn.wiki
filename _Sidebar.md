@@ -40,6 +40,7 @@ Client-side online document editor.
     * [[Source 14: Header/Footer Formatting, Sentence Prediction, Auto Assist, AED, Context Expansion|Sugarcane-Editor-Source-14-Header-Footer-Format-Sentence-Prediction-Assist-AED]]
     * [[Source 15: Summarize, Ask Document, Offensive Check, Translate Usage|Sugarcane-Editor-Source-15-Summarize-Ask-Offensive-Translate-Usage]]
     * [[Source 16: Translation, E-Sign, Google Auth, Drive API|Sugarcane-Editor-Source-16-Translate-ESign-Google-Auth-Drive-API]]
+    * [[Source 17: Auth Flow, DOC Save Engine, Drive Live Docs|Sugarcane-Editor-Source-17-Auth-Flow-DOC-Save-Engine-Drive-Live-Docs]]
 
 ***
 

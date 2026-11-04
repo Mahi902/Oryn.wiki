@@ -119,13 +119,13 @@ QR content types (`ST.ct`, built by `qrText()`): `text`, `wifi` (`WIFI:T:<WPA|WE
 
 | Function | Does |
 | --- | --- |
-| `checkContent()` | Updates `S.hasContent` |
-| `bindPages()` | Attaches input/paste/key handlers to each page |
+| `checkContent()` | Sets `S.hasContent` (any page with text or media). When true, `#importBtn` is disabled with title `Importing is disabled while you have content.`; otherwise title `Import .scd file` |
+| `bindPages()` | Once per `.page-content` (`_bound` flag): `input` runs `updateWordCount`, `checkContent`, `wireHr` on every `<hr>`, `onPageInputAW` (if spell/predict on), `scheduleAutoSave`, `_pgmgrRefreshStats`; `paste` -> `onPaste`; `keyup`/`mouseup` -> `syncFontSz`; wires existing `<img>` (`wireImg`) and `.fw-field` (`wireFormField`). Header/footer areas get `contentEditable='false'` (editable only via modal). Ends with `initHoldDetection()` |
 | `startOverflowCheck()` | `setInterval` 900 ms: any `.page-content` (lazy-loaded only, `_lazyCheck`) with `scrollHeight > clientHeight + 6` shows `#overflowAlert`; also runs `checkOverlappingPages()` and `_pgmgrRefreshStats()` |
 | `OP = { _panelOpen }` | Overlap panel state |
 | `checkOverlappingPages()` | Updates badge count, re-renders list if panel open |
 | `toggleOverlappingPages()` | Shows `#opPanel`, rotates `#opChevron` |
-| `_renderOPList(pages)` | Lists overflowing pages with jump |
+| `_renderOPList(pages)` | Lists overflowing pages as red rows (`Page N`, overflow px = `scrollHeight - clientHeight`); click jumps to page. Empty state: `No overlapping pages` text |
 
 ## Font chooser (`FC`)
 

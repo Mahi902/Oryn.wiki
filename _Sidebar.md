@@ -9,6 +9,13 @@ DocuWrite Pro is a completely client side based online document editor. No need 
 
 
 * ⤷ [[Editor|[Tool] Editor]]
+* ⤷ [[Sugarcane Editor|Sugarcane-Editor]]
+  * [[Toolbar and Insert Menu|Sugarcane-Editor-Toolbar-and-Insert-Menu]]
+  * [[Sidebar Page and Layout Tools|Sugarcane-Editor-Sidebar-Page-and-Layout-Tools]]
+  * [[Writing and AI Tools|Sugarcane-Editor-Writing-and-AI-Tools]]
+  * [[Collaboration and Presentation|Sugarcane-Editor-Collaboration-and-Presentation]]
+  * [[Import, Export and Dialogs|Sugarcane-Editor-Import-Export-and-Dialogs]]
+  * [[Storage and Internals|Sugarcane-Editor-Storage-and-Internals]]
 
 
 

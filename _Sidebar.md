@@ -74,6 +74,7 @@ Client-side online document editor.
     * [[Source 48: Map Engine (SCMap)|Sugarcane-Editor-Source-48-Map-Engine-SCMap]]
     * [[Source 49: Add Page Hold Menu, Universal History|Sugarcane-Editor-Source-49-Add-Page-Hold-Menu-Universal-History]]
     * [[Source 50: Photo Editor Engine|Sugarcane-Editor-Source-50-Photo-Editor-Engine]]
+    * [[Source 51: Page Source, Echo/Rhythm, Find-Replace, Sort, Shift+F3|Sugarcane-Editor-Source-51-Page-Source-Echo-Rhythm-FindReplace-Sort-Case]]
 
 ***
 

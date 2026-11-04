@@ -79,6 +79,7 @@ Function-level definitions of `sceditor.html`, in file order.
 | [[Source 48: Map Engine (tiles, pins, search, insert)|Sugarcane-Editor-Source-48-Map-Engine-SCMap]] | 44086-44397 |
 | [[Source 49: Map Dblclick, Add Page Hold Menu, Universal History (SCHistory)|Sugarcane-Editor-Source-49-Add-Page-Hold-Menu-Universal-History]] | 44399-44782 |
 | [[Source 50: Photo Editor Engine (ped-js)|Sugarcane-Editor-Source-50-Photo-Editor-Engine]] | 44783-45208 |
+| [[Source 51: Page Source, Echo and Rhythm, Find and Replace, Table Sort, Shift+F3|Sugarcane-Editor-Source-51-Page-Source-Echo-Rhythm-FindReplace-Sort-Case]] | 45209-45535 |
 
 ## Layout
 

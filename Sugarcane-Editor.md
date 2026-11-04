@@ -39,6 +39,7 @@ Function-level definitions of `sceditor.html`, in file order.
 | [[Source 10: Lazy Build, Page Manager, Rulers, Margin and Table Designs|Sugarcane-Editor-Source-10-Lazy-Build-Page-Manager-Rulers-Designs-DOCX-Start]] | 22500-24000 |
 | [[Source 11: DOCX Walker, TXT/JPG/Print Export, Import Flow|Sugarcane-Editor-Source-11-DOCX-Walker-Print-Import]] | 24000-24800 |
 | [[Source 12: Save Data, Load, Templates, Theme, Tips, Date/Time, Icons|Sugarcane-Editor-Source-12-Save-Data-Templates-Theme-Tips-DateTime-Icons]] | 24800-26300 |
+| [[Source 13: Context Paste, Grammar Check, LaTeX, Harper|Sugarcane-Editor-Source-13-Paste-Grammar-LaTeX-Harper]] | 26280-27100 |
 
 ## Layout
 

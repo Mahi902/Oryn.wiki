@@ -1,6 +1,6 @@
 # Sugarcane Editor
 
-Reference for `sceditor.html` (the Sugarcane Editor / DocuWrite Pro editor). Single HTML file, client-side, no backend.
+Reference for `sceditor.html` (the Oryn document editor, Sugarcane Editor). Single HTML file, client-side, no backend.
 
 ## Pages
 

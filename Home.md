@@ -1,6 +1,6 @@
-# DocuWrite Pro Wiki
+# Oryn Wiki
 
-DocuWrite Pro is a client-side, browser-based document editor. The editor (Sugarcane Editor, `sceditor.html`) is a single HTML file with no backend. Documents are saved in the browser (IndexedDB) and optionally backed up to Google Drive.
+Oryn is a client-side, browser-based document editor. The editor (Sugarcane Editor, `sceditor.html`) is a single HTML file with no backend. Documents are saved in the browser (IndexedDB) and optionally backed up to Google Drive.
 
 Repo: https://github.com/Mahi902/Oryn
 

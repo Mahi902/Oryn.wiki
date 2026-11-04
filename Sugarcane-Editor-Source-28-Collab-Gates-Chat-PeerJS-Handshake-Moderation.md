@@ -169,6 +169,6 @@ All **local** `localStorage` preferences, default on (stored `'0'` = off):
 
 `wireBannerSwipe()` (once, `__scSwipeWired`): pointer-based swipe to dismiss. Ignores presses on `#collabBannerClose`. Direction is decided after **6 px** movement (horizontal only). While dragging: `translateX(dx)` with opacity `max(0.15, 1 - |dx|/240)`. Release past **70 px** slides it off-screen (210 ms) then sets `bannerDismissed = true`; otherwise snaps back with an `.18s` transition set *before* resetting the transform (else it jumps).
 
-Continues with @mentions and chat notifications in the next source page.
+Continues with @mentions, cursors, the Collaborate dropdown and the host config panel in [[Source 29|Sugarcane-Editor-Source-29-Collab-Cursors-Dropdown-Chat-UI-Config-Panel-API]].
 
 Back: [[Sugarcane Editor|Sugarcane-Editor]]

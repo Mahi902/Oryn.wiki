@@ -41,6 +41,7 @@ Client-side online document editor.
     * [[Source 15: Summarize, Ask Document, Offensive Check, Translate Usage|Sugarcane-Editor-Source-15-Summarize-Ask-Offensive-Translate-Usage]]
     * [[Source 16: Translation, E-Sign, Google Auth, Drive API|Sugarcane-Editor-Source-16-Translate-ESign-Google-Auth-Drive-API]]
     * [[Source 17: Auth Flow, DOC Save Engine, Drive Live Docs|Sugarcane-Editor-Source-17-Auth-Flow-DOC-Save-Engine-Drive-Live-Docs]]
+    * [[Source 18: Open Drive Doc, Backup Sheet, Recents Picker, Document Menu|Sugarcane-Editor-Source-18-Open-Live-Backup-Sheet-Recents-Doc-Menu]]
 
 ***
 

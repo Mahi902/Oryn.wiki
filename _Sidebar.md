@@ -44,6 +44,7 @@ Client-side online document editor.
     * [[Source 18: Open Drive Doc, Backup Sheet, Recents Picker, Document Menu|Sugarcane-Editor-Source-18-Open-Live-Backup-Sheet-Recents-Doc-Menu]]
     * [[Source 19: Import Sources, Promo Toasts, Offline Mode|Sugarcane-Editor-Source-19-Import-Sources-Promo-Toasts-Offline-Mode]]
     * [[Source 20: Quality Report Engine|Sugarcane-Editor-Source-20-Quality-Report-Engine]]
+    * [[Source 21: View Mocks and Slides Mode|Sugarcane-Editor-Source-21-View-Mocks-Slides-Mode]]
 
 ***
 

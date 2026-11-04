@@ -76,6 +76,7 @@ Function-level definitions of `sceditor.html`, in file order.
 | [[Source 45: Voice Dictation Engine (SCDictate), Magic Typing CSS|Sugarcane-Editor-Source-45-Voice-Dictation-Engine]] | 42764-43245 |
 | [[Source 46: Magic Typing Engine (SCMagic)|Sugarcane-Editor-Source-46-Magic-Typing-Engine]] | 43247-43842 |
 | [[Source 47: Format Painter (SCFormatPainter), SW Registration|Sugarcane-Editor-Source-47-Format-Painter]] | 43844-44085 |
+| [[Source 48: Map Engine (tiles, pins, search, insert)|Sugarcane-Editor-Source-48-Map-Engine-SCMap]] | 44086-44397 |
 
 ## Layout
 

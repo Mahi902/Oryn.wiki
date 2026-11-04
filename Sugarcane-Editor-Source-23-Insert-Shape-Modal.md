@@ -38,6 +38,67 @@ Star parameters (outer radius is `44 - sw/2`, center 48,48):
 | `_shapeToSvgString(sh, stroke, fill, sw)` | Full `<svg xmlns viewBox>` string |
 | `_shapeToDataUrl(...)` | `data:image/svg+xml;base64,` of that string (UTF-8 safe via `unescape(encodeURIComponent())`) |
 
-Next section continues below.
+## Modal state
+
+`_shapeId` (selected id), `_shapeStrokeNone`, `_shapeFillNone`, `_shapeSavedRange` (caret), `_shapeTargetPage` (`.page-content` to insert into).
+
+## `openShapeModal()`
+
+1. Target page = `S.currentContextPage`'s `.page-content`, else `.page-content:focus`, else first `#editorArea .page-content`.
+2. Saves the caret range **only if it lies inside the target page**.
+3. Resets: no shape picked, stroke/fill "none" off, both swatches opacity 1, preview placeholder `Select a shape`, label `No shape selected`, search empty, **Insert button disabled**.
+4. Builds category tabs (once) and shows the **first category (Basic)**. `SCFlow.togglePreview('shapeMdl', false)` if present. `openMdl('shapeMdl')`. `closeShapeModal()` = `closeMdl`.
+
+## Selection, search, preview
+
+| Function | Does |
+| --- | --- |
+| `_buildShapeCatTabs()` | One `.shape-cat-tab` button per category; skipped if tabs already exist. Clicking clears the search box and shows that category |
+| `_buildShapeGrid(cat)` | Marks the active tab, renders the category |
+| `_renderShapeCells(list)` | Grid of buttons (SVG thumbnail + label, `title` = label). Empty list shows `No matching shapes`. Click selects, enables Insert, refreshes preview |
+| `shapeSearch(q)` | Case-insensitive substring over **label and id across all categories**; deactivates all tabs. Empty query returns to the active (or first) category |
+| `_shapeStyleNow()` | `stroke` = `none` or `#shapeStrokeInp` (default `#1976d2`); `fill` = `none` or `#shapeFillInp` (default `#e3f2fd`); `sw` = 0 if stroke none else **2** |
+| `shapeSizeSync(v, fromRange)` | Keeps number box and range slider in sync; slider clamps to **16-600**, fallback 120 |
+| `updateShapePreview()` | Re-renders every grid thumbnail with the chosen colors, then the large preview `<img>` (width = `min(size, 230)` px) and label `<name> · <size> px` |
+| `toggleShapeStrokeNone()` / `toggleShapeFillNone()` | Toggle the "none" state: button `.active`, label shown, swatch opacity 0.3, preview refreshed |
+
+Stroke width is fixed at 2; there is no width control in this modal.
+
+## `insertShape()`
+
+Does nothing if no shape is selected. Size clamps to 16-600 (default 120). Shapes are inserted as **square images** (width = height = size).
+
+1. Closes the modal.
+2. Builds the SVG data URL, loads it into an `Image`.
+3. **Rasterizes to PNG at 3x** (`size * 3`) on a transparent canvas. Reason (from code comment): html2canvas skips SVG data-URL images, plain PNG data URLs export fine.
+4. `makeImg(png)` then: `alt` = shape label, `data-shape-id` = id, `width/height = size px`, `max-width:none`, `cursor:move`, `display:inline-block`, `vertical-align:middle`.
+5. Next animation frame: if a caret was saved, restores it, deletes the selection, inserts the image and places the caret after it; otherwise appends to the target page. Toast `Shape inserted`.
+6. **Fallback** if rasterizing fails: inserts the SVG data-URL image directly (same size/style, no `data-shape-id`, always appended, no toast).
+
+Because `data-shape-id` is on the image, shapes are excluded from the image navigator and get their own popups (see [[Source 04|Sugarcane-Editor-Source-04-Fancy-Fonts-Snippets-Popups-Hold-Navigators]] and [[Source 05|Sugarcane-Editor-Source-05-Navigators-Lists-Context-Menu-Font-Size-HR-Banner]]).
+
+## Redirection preview interceptor
+
+Global capture-phase `click` listener (runs before other handlers).
+
+| Constant | Value |
+| --- | --- |
+| `REDIR.enabled` | `true` (default) |
+| `REDIR_BASE` | `https://mahi902.github.io/Oryn/red.html` |
+
+Rules, in order:
+
+1. Ignores clicks that are not on an `a[href]`.
+2. Ignores empty hrefs, `javascript...`, `#`, or any href starting with `#` (in-page anchors).
+3. Ignores links **outside** `.page-content`, `.page-header-area`, `.page-footer-area`.
+4. Otherwise `preventDefault` + `stopPropagation`, `dest = _normalizeUrl(href)`:
+   - `data-no-redir="true"` on the link -> opens `dest` directly in a new tab.
+   - `REDIR.enabled` -> opens `red.html#to=<encodeURIComponent(dest)>`.
+   - else opens `dest` directly.
+5. All opens use `_blank` with `noopener,noreferrer`.
+
+`_normalizeUrl(u)` (line 18297): empty stays empty; keeps URLs starting `http://`, `https://`, `ftp://`, `mailto://`, `tel://` (case-insensitive, **requires `://`**); `//host` becomes `https://host`; anything else gets `https://` prepended. So a plain `mailto:name@x.com` href is treated as a web address and becomes `https://mailto:name@x.com`.
+
+Next in the file: the converter tool script (line 34112), continuing in the next source page.
 
 Back: [[Sugarcane Editor|Sugarcane-Editor]]

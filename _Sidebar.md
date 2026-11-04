@@ -45,6 +45,8 @@ Client-side online document editor.
     * [[Source 19: Import Sources, Promo Toasts, Offline Mode|Sugarcane-Editor-Source-19-Import-Sources-Promo-Toasts-Offline-Mode]]
     * [[Source 20: Quality Report Engine|Sugarcane-Editor-Source-20-Quality-Report-Engine]]
     * [[Source 21: View Mocks and Slides Mode|Sugarcane-Editor-Source-21-View-Mocks-Slides-Mode]]
+    * [[Source 22: inkTrace Engine|Sugarcane-Editor-Source-22-inkTrace-Engine]]
+    * [[Source 23: Insert Shape Modal, Link Redirect Interceptor|Sugarcane-Editor-Source-23-Insert-Shape-Modal]]
     * [[Quality Check Catalog (all 150 checks)|Sugarcane-Editor-Quality-Check-Catalog]]
 
 ***

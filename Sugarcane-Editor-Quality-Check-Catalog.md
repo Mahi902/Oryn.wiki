@@ -78,4 +78,55 @@ A watermark is optional in the real world but scored: documents without one lose
 
 Note: `blob:` sources pass the format check but fail the local-files check.
 
+## 4. Structure (18 checks / 23 pts)
+
+`longDoc(c)` = `nW >= 120`. Checks marked *long* return `na` (`Short document`) below that.
+
+| Check | Pts | Passes when | na when |
+| --- | --- | --- | --- |
+| Has at least one heading | 3 | `heads.length > 0` | not long |
+| Has a main heading | 2 | any `h === 1`, or the first block is a heading (`h > 0`) | not long |
+| Heading levels never skip a step | 1 | among real `H1-H6` tags, no jump of more than +1 (H1 -> H3 fails; going back up is fine) | fewer than 2 tagged headings |
+| Only one top-level heading | 1 | exactly one `h === 1` | none |
+| Headings are concise (100 characters max) | 1 | no heading over 100 chars | no headings |
+| Headings do not end with a full stop | 1 | no heading text ending `.` | no headings |
+| Every heading has content beneath it | 1 | next block exists and is not a heading of same or higher rank | fewer than 2 headings |
+| Long documents have enough headings | 2 | `heads >= ceil(nPages / 2)` | fewer than 3 pages |
+| Headings are unique | 1 | no repeated heading (case-insensitive) | fewer than 2 headings |
+| Opens with a heading or title line | 1 | first block is a heading, or <= 12 words not ending `. ! ?` | no content |
+| Uses a list where one helps | 1 | any `ul/ol`, or a block starting with `• ▪ ◦ ‣ - * –` plus space | under 200 words |
+| Lists have at least two items | 1 | no list with a single direct `li` | no lists |
+| Lists are not nested deeper than 3 levels | 1 | no list with 3+ list ancestors | no lists |
+| Table of contents for longer documents | 1 | text matches `table of contents` or a line `contents`, or any element with `toc` in class/id | fewer than 5 pages |
+| Average paragraph is 150 words or fewer | 2 | `proseWords / prose.length <= 150` | fewer than 3 paragraphs |
+| No paragraph is over 300 words | 1 | no prose block over 300 words | fewer than 3 paragraphs |
+| Sections are balanced | 1 | largest heading-to-heading section <= 60% of all words | under 3 headings or under 300 words |
+| Mixes content types in longer documents | 1 | at least one of table, list, image, heading exists | under 400 words |
+
+## 5. Typography (17 checks / 21 pts)
+
+Inline-style based (`inlineStats`): it reads `style` attributes, `<font face>`, `<b>/<strong>`, `<i>/<em>`, `<u>`, `<mark>`. Headings/`th` text is excluded from bold counting; underlined text inside `<a>` is excluded from underline counting. Percentages are of total text length.
+
+| Check | Pts | Passes when | na when |
+| --- | --- | --- | --- |
+| Uses three or fewer font families | 2 | <= 3 distinct first families (from `font-family` or `face`) | never |
+| Uses six or fewer font sizes | 1 | <= 6 distinct inline `font-size` strings | never |
+| Body text size is readable (9-16 pt) | 1 | first connected prose block computed size (px x 0.75) in 9-16 | no visible paragraph or size not measurable |
+| Line spacing is between 1.0 and 2.0 | 1 | `#lineSpacing` 1-2 | not set |
+| Line spacing is at least 1.15 | 1 | `#lineSpacing >= 1.15` | not set |
+| Page margins are 1-4 cm | 1 | `#pageMargin` 1-4 | not set |
+| Word spacing is not extreme | 1 | `#wordSpacing` -1 to 3 | not set |
+| Uses six or fewer text colours | 1 | <= 6 distinct inline colors | never |
+| Text contrast meets 4.5 : 1 | 3 | worst WCAG ratio >= 4.5 (see below) | no page visible / no text |
+| No tiny text (under 9 pt) | 2 | no inline run (3+ chars) below 9 pt; detail names smallest | never |
+| Bold is not overused (25% max) | 1 | bold <= 25% of text | never |
+| Italics are not overused (20% max) | 1 | italic <= 20% | never |
+| Underline is kept for links (5% max) | 1 | non-link underline <= 5% | never |
+| ALL-CAPS words are rare (8% max) | 1 | words of 4+ letters, all A-Z, <= 8% of words | latin < 60% or under 50 words |
+| Text alignment is consistent | 1 | at most 2 alignments each covering > 5% of blocks | no text |
+| Highlighting is used sparingly (10% max) | 1 | `<mark>` or non-transparent background on inline elements (not TD/TH/TR/TABLE/DIV/P) <= 10% | never |
+| Uses emphasis (bold or italic) at least once | 1 | any emphasis, or the document has headings | under 300 words |
+
+**Contrast check:** background = first live page's computed background (forced to white if alpha < 0.9). Compares the page's default text color, plus every inline color covering 12+ characters, and reports the worst ratio and which color caused it. Thresholds use WCAG relative luminance.
+
 Back: [[Sugarcane Editor|Sugarcane-Editor]] | [[Source 20|Sugarcane-Editor-Source-20-Quality-Report-Engine]]

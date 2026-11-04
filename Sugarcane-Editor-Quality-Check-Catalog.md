@@ -166,4 +166,62 @@ Text category: the whole group is `na` for a thin document (< 20 words). Many ch
 
 teh, recieve, recieved, definately, seperate, occured, occurence, untill, wich, alot, thier, adress, accomodate, begining, beleive, calender, enviroment, goverment, independant, neccessary, necesary, occassion, publically, refered, succesful, sucessful, tommorow, truely, wierd, freind, foriegn, grammer, harrass, immediatly, knowlege, liason, millenium, noticable, persistant, posession, priviledge, reccomend, recomend, relevent, tendancy, tounge, vaccum, writting, existance, arguement, accross, agressive, apparant, basicly, collegue, comming, concious, dissapoint, embarass, excercise, familar, gaurd, happend, hieght, intresting, lenght, maintainance, mispell, neice, occuring, oppurtunity, paralel, peice, rythm, speach, strenght, suprise, usefull.
 
+## 7. Readability (23 checks / 25 pts)
+
+All 23 are written with the helper `rd(label, pts, minSentences, fn)`. Before each runs, `needEn(c, n)` returns `na` unless **`c.en`** (Latin letters >= 75% **and** 100+ prose words). Message: `Needs mostly Latin-script text` or `Needs 100+ words of prose`. If a minimum sentence count is set and not met: `Needs N+ sentences`. Computed once per run by `stats(c)`.
+
+### Formulas (`stats`)
+
+`W` = words in prose blocks, `S` = sentences, `syl(w)` = syllable estimate (0 for no letters, 1 for words <= 3 letters; strips trailing `es/ed/e`, leading `y`, counts vowel groups of 1-2). `complex` = words with 3+ syllables, `chars` = letters only.
+
+| Index | Formula |
+| --- | --- |
+| Flesch reading ease | `206.835 - 1.015(W/S) - 84.6(syl/W)` |
+| Flesch-Kincaid grade | `0.39(W/S) + 11.8(syl/W) - 15.59` |
+| Gunning Fog | `0.4((W/S) + 100(complex/W))` |
+| Coleman-Liau | `0.0588(chars/W x 100) - 0.296(S/W x 100) - 15.8` |
+| ARI | `4.71(chars/W) + 0.5(W/S) - 21.43` |
+
+### Word classes (case-insensitive)
+
+| Class | Matches |
+| --- | --- |
+| Filler | very really just quite basically actually literally simply totally definitely extremely honestly truly absolutely essentially |
+| Hedge | maybe perhaps might somewhat seems apparently probably possibly presumably arguably, plus phrases `sort of`, `kind of` |
+| Vague | stuff somehow whatever somewhat something anything thing(s), plus phrases `a lot`, `etc` |
+| Adverb | word of 5+ letters ending `-ly` |
+| Long word | more than 12 letters |
+| Transition (per sentence) | however therefore moreover furthermore additionally consequently meanwhile for example/instance in addition as a result in contrast similarly finally firstly secondly thus hence nevertheless otherwise likewise in conclusion on the other hand because although while |
+| Passive (per sentence) | `is/are/was/were/been/being/be/am` + optional `-ly` word + a `-ed` word or one of made done given shown taken known seen built written found held kept left paid sold told brought chosen driven spoken |
+| Jargon | synergy/synergies, paradigm, circle back, low-hanging fruit, think outside the box, move the needle, touch base, deep dive, game changer, win-win, bleeding edge, leverage(s/d), ideate, best of breed |
+| Wordy phrase | in order to, due to the fact that, at this point in time, each and every, for the purpose of, in the event that, with regard to, a large number of, it is important to note that, needless to say, in spite of the fact that |
+
+### Checks
+
+| Check | Pts | Min sentences | Passes when |
+| --- | --- | --- | --- |
+| Average sentence is 25 words or fewer | 2 | 3 | mean <= 25 |
+| Few very long sentences | 1 | 5 | sentences over 35 words are <= 10% |
+| Sentence length varies | 1 | 8 | standard deviation of sentence length >= 4 |
+| Flesch reading ease is 45 or higher | 2 | 3 | score >= 45 |
+| Flesch-Kincaid grade is 12 or lower | 1 | 3 | grade <= 12 |
+| Gunning Fog index is 14 or lower | 1 | 3 | index <= 14 |
+| Coleman-Liau index is 14 or lower | 1 | 3 | index <= 14 |
+| Automated Readability Index is 14 or lower | 1 | 3 | index <= 14 |
+| Vocabulary is varied | 1 | - | root type-token ratio (unique words / sqrt N, first 3,000 words) >= 6 |
+| Words are not overly long | 1 | - | average letters per word <= 6.2 |
+| Few very long words | 1 | - | words over 12 letters <= 4% |
+| Passive voice is limited | 1 | 5 | passive sentences <= 25% |
+| Adverbs are limited | 1 | - | `-ly` words <= 5% |
+| Filler words are limited | 1 | - | <= 2% |
+| Hedging words are limited | 1 | - | <= 2% |
+| Vague words are limited | 1 | - | <= 1.5% |
+| Business jargon is avoided | 1 | - | <= 1 buzzword |
+| Wordy phrases are avoided | 1 | - | <= 2 phrases |
+| Transition words connect the ideas | 1 | 10 | sentences with a transition >= 8% |
+| Sentences do not all start the same way | 1 | 8 | no run of 4 sentences with the same first word, and most common opener <= 30% |
+| Few sentences start with And / But / So | 1 | 8 | <= 10% |
+| Content words are not repeated within a few words | 1 | - | words of 5+ letters (not stop words) repeating within the next 6 words: <= 8 per 1,000 words |
+| No phrase is repeated over and over | 1 | - | no 3-word phrase (first 20,000 words, skipping all-stop-word trigrams) appears 5+ times |
+
 Back: [[Sugarcane Editor|Sugarcane-Editor]] | [[Source 20|Sugarcane-Editor-Source-20-Quality-Report-Engine]]

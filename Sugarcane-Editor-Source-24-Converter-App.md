@@ -1,0 +1,72 @@
+# Source 24: Converter App Runtime, Part 1 (lines 34112-34379)
+
+Script behind the standalone converter pages (`#converterApp`, markup 4417-4570, summary in [[Recents, Accounts and Embedded Tools|Sugarcane-Editor-Recents-Accounts-and-Embedded-Tools]]). Hash routing to modes is in [[Source 01|Sugarcane-Editor-Source-01-State-Spellcheck-and-Recents-DB]] (`checkConverterHash`). Previous: [[Source 23|Sugarcane-Editor-Source-23-Insert-Shape-Modal]]. Convert, done page and update engine: next source page.
+
+## State `CONV`
+
+| Field | Meaning |
+| --- | --- |
+| `mode` | `pdf`, `jpg`, `update`, `translate` |
+| `scdData` | Parsed `.scd` JSON |
+| `fileName` | Defaults `document`; set to `data.title` or the file name without `.scd` |
+| `selectedPages` | `Set` of **1-based** page numbers |
+| `pageCount` | Pages found after loading |
+| `resultBlobs`, `resultIsZip` | Output for the done page |
+
+## `initConverterUI(mode)`
+
+Resets `scdData`, `selectedPages`, `pageCount`; file input accepts only `.scd`. Upload card text per mode:
+
+| Mode | Title | Subtitle |
+| --- | --- | --- |
+| `pdf` | **SCD** to PDF | Upload your Sugarcane document to convert to PDF |
+| `jpg` | **SCD** to JPG | Upload your Sugarcane document to convert to images |
+| `update` | **Update** SCD | Upload an .scd file to update it to the latest version |
+| `translate` | **SCD** Translate | Upload your Sugarcane document to translate it |
+
+Shows the PDF settings panel only in `pdf` mode and the JPG panel only in `jpg` mode (the translate panel is controlled by `convOpenSettings`). Then `bindConverterEvents()` and `convShowPage('upload')`.
+
+## Events (`bindConverterEvents`, bound once via `_convEventsBound`)
+
+| Target | Behavior |
+| --- | --- |
+| Browse button | Opens the file picker (click does not bubble to the drop zone) |
+| Drop zone | Click opens picker. Drag over adds `drag-over`. Drop accepts **only the first file** and only if the name ends `.scd`, else toast `Please drop a .scd file` |
+| File input | First file goes to `convHandleFile` |
+| Settings FAB / overlay | FAB toggles the panel; clicking the overlay closes it |
+| Select all button | If every page is selected, clears all; else selects `1..pageCount`. Updates thumbs, Convert button enabled state, label |
+| Convert button | `convStartConvert` |
+| Done filename input | `input` -> `convResizeInput` (auto-width) |
+| Download button | `convDownloadResult` |
+| Done "home" button | `convReset` |
+
+## Pages and settings
+
+Four views toggled with `.active`: `upload`, `select`, `converting`, `done` (`convShowPage`). The settings FAB (`#conv-settings-fab`) is shown **only on the select page and only in pdf, jpg or translate mode**. Changing page always closes the settings panel.
+
+`convOpenSettings()` picks the panel by mode (`pdf` -> `-panel-pdf`, `translate` -> `-panel-translate`, else `-panel-jpg`) and opens it with the overlay. `convCloseSettings()` closes all three. `convToast(msg)` appends `.c-toast` to `#conv-toast-container` and removes it after **2700 ms**.
+
+## `convHandleFile(file)`
+
+1. Name must end `.scd` (case-insensitive) else toast `Only .scd files are supported`.
+2. `FileReader.readAsText`; `JSON.parse` must succeed **and `data.pages` must be an array**, else toast `Invalid .scd file: <message>` (`Not a valid SCD file` for the array check). Read errors: toast `Failed to read file`.
+3. Stores `scdData` and `fileName`.
+4. `update` mode -> `convRunUpdate(data)` (next page). `pdf`, `jpg`, `translate` -> `convLoadForSelection(data)` (translate uses the same page-select UI).
+
+## `convLoadForSelection(data)`
+
+- Sets the labels `#conv-doc-name-label` (`<name>.scd`) and `#conv-doc-meta-label` (`Loading…`), clears the grid, disables Convert.
+- **Relabels the Convert button**: translate mode gets a translate icon and calls `trInitPanel()`; other modes get a refresh/convert icon.
+- Shows the select page.
+- **Loads the document into the real (hidden) editor** with `loadData(data)` so the converter reuses the genuine export pipeline, waits `delay(400)`, counts `#editorArea .page`. Meta label becomes `N page(s)`. Select-all label reset to `Select all`.
+- `convRenderThumbnails(n)`.
+
+## Thumbnails and selection
+
+| Function | Does |
+| --- | --- |
+| `convRenderThumbnails(n)` | Builds `n` `.c-page-thumb` cards (loading shimmer, label `Page i`, check icon) immediately, then renders **sequentially** with `h2c` at `scale: 0.25` (white background, `useCORS`, `allowTaint`) and swaps the canvas in. A page that fails keeps its shimmer placeholder |
+| `convTogglePage(num, el)` | Toggle in `selectedPages` and the `.selected` class; Convert button disabled while nothing is selected |
+| `convUpdateSelectAllBtn()` | Label `Deselect all` when all selected, else `Select all` |
+
+Back: [[Sugarcane Editor|Sugarcane-Editor]]

@@ -47,6 +47,7 @@ Client-side online document editor.
     * [[Source 21: View Mocks and Slides Mode|Sugarcane-Editor-Source-21-View-Mocks-Slides-Mode]]
     * [[Source 22: inkTrace Engine|Sugarcane-Editor-Source-22-inkTrace-Engine]]
     * [[Source 23: Insert Shape Modal, Link Redirect Interceptor|Sugarcane-Editor-Source-23-Insert-Shape-Modal]]
+    * [[Source 24: Converter App Runtime|Sugarcane-Editor-Source-24-Converter-App]]
     * [[Quality Check Catalog (all 150 checks)|Sugarcane-Editor-Quality-Check-Catalog]]
 
 ***

@@ -72,6 +72,7 @@ Function-level definitions of `sceditor.html`, in file order.
 | [[Source 41: Unified Modal Shell (sc-um), SCF Skeleton CSS, SCModal|Sugarcane-Editor-Source-41-Unified-Modal-Shell-SCF-Skeleton-SCModal]] | 41266-41776 |
 | [[Source 42: Form-Field Skin, SCHit Overlap Engine, Stash CSS + Dark Patch|Sugarcane-Editor-Source-42-Field-Skin-SCHit-Overlap-Engine-Stash-CSS]] | 41777-42090 |
 | [[Source 43: Storage Tray (SCStash) Script, Radial Menu|Sugarcane-Editor-Source-43-Storage-Tray-Script-Radial-Menu]] | 42091-42417 |
+| [[Source 44: Modular Sidebar, HR Popup Helpers, Hold-Navigators (text/banner/form/formula)|Sugarcane-Editor-Source-44-Modular-Sidebar-HR-Helpers-Hold-Nav-Extra]] | 42418-42763 |
 
 ## Layout
 

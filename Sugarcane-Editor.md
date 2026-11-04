@@ -12,6 +12,10 @@ Reference for `sceditor.html` (the Sugarcane Editor / DocuWrite Pro editor). Sin
 | [[Collaboration and Presentation|Sugarcane-Editor-Collaboration-and-Presentation]] | Collab rooms, admin controls, slides mode, context menus |
 | [[Import, Export and Dialogs|Sugarcane-Editor-Import-Export-and-Dialogs]] | Export formats/options, import sources, modal index, header/footer |
 | [[Storage and Internals|Sugarcane-Editor-Storage-and-Internals]] | File map, IndexedDB/localStorage keys, formats, shortcuts, add-ons, libraries |
+| [[Insert Dialogs|Sugarcane-Editor-Insert-Dialogs]] | Image, table, map, link, time/date, form field properties, icon |
+| [[Math, Shapes, Signature, Find and Page Navigation|Sugarcane-Editor-Navigation-and-Find-Tools]] | LaTeX, shape, e-sign, find/replace, warp, page navigator, certificate, fonts |
+| [[Recents, Accounts and Embedded Tools|Sugarcane-Editor-Recents-Accounts-and-Embedded-Tools]] | Recents, recycle bin, Drive backup, ColorLabs iframes, converter |
+| [[Document Model and Saving|Sugarcane-Editor-Document-Model-and-Saving]] | Autosave, Drive sync, saved fields, collab per-user controls |
 
 ## Layout
 

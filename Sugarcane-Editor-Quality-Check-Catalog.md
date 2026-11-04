@@ -257,4 +257,75 @@ Depends on the Assistive Writing object `AW`; `awOn()` is `typeof AW !== 'undefi
 | No completely empty tables | 1 | every table has text or an image | no tables |
 | Tables have 10 columns or fewer | 1 | first row column span total <= 10 | no tables |
 
+## 11. Page Layout (9 checks / 11 pts)
+
+Layout checks only measure **live** pages (capped at 80). `hasLetters(s)` = at least 2 letters.
+
+| Check | Pts | Passes when | na when |
+| --- | --- | --- | --- |
+| Page numbers are switched on | 2 | `S.pageNumbering.enabled` | single page |
+| A header is present | 1 | at least one page header with letters | single page |
+| A footer is present | 1 | at least one page footer with letters | single page |
+| Header and footer text are brief (120 characters) | 1 | no header or footer text over 120 chars | no header/footer text |
+| Content stays inside the page | 2 | no live page with `scrollHeight > clientHeight + 4`; detail lists up to 5 page numbers | no visible pages |
+| No heading stranded at the bottom of a page | 1 | no page whose last block is a heading while a following page has content | single page |
+| Pages are reasonably filled (40% on average) | 1 | average of (lowest content bottom / page height, capped at 1) over live pages **except the last** >= 40% | fewer than 2 such pages (`Needs 3+ visible pages`) |
+| Words per page are between 100 and 900 | 1 | `nW / nPages` in 100-900 | single page, or images >= pages (image-led) |
+| Page background is print-friendly (light) | 1 | page background luminance >= 0.6; transparent or alpha < 0.9 always passes | no visible page |
+
+## 12. Accessibility (2 checks / 2 pts)
+
+| Check | Pts | Passes when | na when |
+| --- | --- | --- | --- |
+| Document language is declared | 1 | `<html lang>` non-empty (detail shows the code) | never |
+| Text is not almost entirely justified | 1 | justified blocks <= 80% of aligned blocks | under 5 text blocks |
+
+Contrast, alt text and heading order are scored under Typography, Images and Structure.
+
+## 13. Privacy & Safety (7 checks / 13 pts, all PEN)
+
+Every check here is a penalty: it never adds to the maximum, it only subtracts its full points on a hit. The report names the finding type but **never echoes the matched data** (`PRIV`). Text category: `na` on thin documents.
+
+| Check | Penalty | Fires when |
+| --- | --- | --- |
+| No payment-card numbers | 3 | a 13-19 digit run (spaces/dashes allowed) that is not all one repeated digit and passes the **Luhn** test (`luhn(d)`) |
+| No national-ID-style numbers | 2 | pattern `NNN-NN-NNNN` |
+| No API keys or secrets | 3 | `sk-` + 20+ alphanumerics, `AKIA` + 16 uppercase/digits, `ghp_` + 30+, `AIza` + 30+, `xoxa-/xoxb-/xoxp-` + 10+, or a `-----BEGIN ... PRIVATE KEY-----` header |
+| No visible passwords | 2 | `password`, `passwd`, `pwd` or `passcode` followed by `:` or `=` and a value |
+| No local file-system paths | 1 | `C:\Users`, `\Documents`, `\Windows`, `\Program...` or `/home/name/`, `/Users/name/` |
+| No insecure (http) image sources | 1 | any image source starting `http:` (na with no images) |
+| Email addresses are not over-exposed (5 max) | 1 | more than 5 e-mail addresses |
+
+## 14. Cleanliness (5 checks / 5 pts)
+
+| Check | Pts | Passes when |
+| --- | --- | --- |
+| No long runs of empty lines | 1 | no page has 4+ consecutive empty top-level elements (empty = no text and no img/table/hr/svg/canvas/iframe/form-field/banner; the watermark and header/footer areas are not counted) |
+| No indenting with spaces | 1 | at most 2 blocks starting with 4+ spaces/nbsp before text |
+| No lines drawn with characters | 1 | no block containing 6+ of `_ = ~ * -` in a row (markdown table separator lines like `\|---\|` excluded) |
+| No stray control or replacement characters | 1 | none of `U+FFFD` or control characters `U+0000-0008, 000B, 000C, 000E-001F` |
+| Emoji are used in moderation | 1 | `Extended_Pictographic` count <= `max(5, words / 50)` |
+
+## Totals check
+
+| Category | Checks | Pts (all) | Penalty-only pts |
+| --- | --- | --- | --- |
+| Document Basics | 10 | 17 | 0 |
+| Watermark | 3 | 4 | 0 |
+| Images | 14 | 22 | 4 |
+| Structure | 18 | 23 | 0 |
+| Typography | 17 | 21 | 0 |
+| Writing Quality | 26 | 32 | 0 |
+| Readability | 23 | 25 | 0 |
+| Proofing | 3 | 7 | 0 |
+| Links | 6 | 8 | 2 |
+| Tables | 7 | 9 | 0 |
+| Page Layout | 9 | 11 | 0 |
+| Accessibility | 2 | 2 | 0 |
+| Privacy & Safety | 7 | 13 | 13 |
+| Cleanliness | 5 | 5 | 0 |
+| **Total** | **150** | **199** | **19** |
+
+Maximum scorable points = 199 - 19 = **180** (before `na` removals).
+
 Back: [[Sugarcane Editor|Sugarcane-Editor]] | [[Source 20|Sugarcane-Editor-Source-20-Quality-Report-Engine]]

@@ -21,6 +21,20 @@ Reference for `sceditor.html` (the Oryn document editor, Sugarcane Editor). Sing
 | [[Text Box, Photo Editor, Forms, Painter and Snippets|Sugarcane-Editor-Text-Box-Photo-Editor-and-Forms]] | Text box styling, photo editor tabs, form field types, format painter, snippets |
 | [[AI Engines, Exporters, Banner and Network Calls|Sugarcane-Editor-Engines-Exporters-and-Network]] | Model IDs, worker protocols, services that leave the device, export internals, overflow check, banner |
 
+## Source reference (by code region)
+
+Function-level definitions of `sceditor.html`, in file order.
+
+| Page | Lines |
+| --- | --- |
+| [[Source 01: State, Spell Check, Recents DB|Sugarcane-Editor-Source-01-State-Spellcheck-and-Recents-DB]] | 9072-10500 |
+| [[Source 02: Collab Landing, initEditor, Insert Tools, Fonts|Sugarcane-Editor-Source-02-Collab-Landing-Init-Embedded-Tools-Fonts]] | 10500-12000 |
+| [[Source 03: Format Block, Insert Menu, Form Fields, Indent, Text Styles|Sugarcane-Editor-Source-03-Format-Block-Form-Fields-Indent-Styles]] | 12000-13500 |
+| [[Source 04: Fancy Fonts, Online Fonts, Snippets, Popups, Hold Navigators|Sugarcane-Editor-Source-04-Fancy-Fonts-Snippets-Popups-Hold-Navigators]] | 13500-15000 |
+| [[Source 05: Navigators, List Styles, Context Menu, Font Size, HR Insert, Banner|Sugarcane-Editor-Source-05-Navigators-Lists-Context-Menu-Font-Size-HR-Banner]] | 15000-16500 |
+| [[Source 06: Banner Runtime, Image System, Resize and Drag|Sugarcane-Editor-Source-06-Banner-Runtime-Image-System-Resize-Drag]] | 16500-17740 |
+| [[Source 07: Tables, Links, Sidebar, Watermark, Page Numbers, Page Certificates|Sugarcane-Editor-Source-07-Tables-Links-Sidebar-Pages-Certificates]] | 17740-19500 |
+
 ## Layout
 
 - Header: Recents, theme toggle (dark_mode), Import, Export.

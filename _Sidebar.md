@@ -23,6 +23,14 @@ Client-side online document editor.
   * [[Advanced Behaviors|Sugarcane-Editor-Advanced-Behaviors]]
   * [[Text Box, Photo Editor, Forms, Painter and Snippets|Sugarcane-Editor-Text-Box-Photo-Editor-and-Forms]]
   * [[AI Engines, Exporters, Banner and Network Calls|Sugarcane-Editor-Engines-Exporters-and-Network]]
+  * **Source reference (by code region)**
+    * [[Source 01: State, Spell Check, Recents DB|Sugarcane-Editor-Source-01-State-Spellcheck-and-Recents-DB]]
+    * [[Source 02: Collab Landing, initEditor, Insert Tools, Fonts|Sugarcane-Editor-Source-02-Collab-Landing-Init-Embedded-Tools-Fonts]]
+    * [[Source 03: Format Block, Insert Menu, Form Fields, Indent, Text Styles|Sugarcane-Editor-Source-03-Format-Block-Form-Fields-Indent-Styles]]
+    * [[Source 04: Fancy Fonts, Online Fonts, Snippets, Popups, Hold Navigators|Sugarcane-Editor-Source-04-Fancy-Fonts-Snippets-Popups-Hold-Navigators]]
+    * [[Source 05: Navigators, List Styles, Context Menu, Font Size, HR Insert, Banner|Sugarcane-Editor-Source-05-Navigators-Lists-Context-Menu-Font-Size-HR-Banner]]
+    * [[Source 06: Banner Runtime, Image System, Resize and Drag|Sugarcane-Editor-Source-06-Banner-Runtime-Image-System-Resize-Drag]]
+    * [[Source 07: Tables, Links, Sidebar, Watermark, Page Numbers, Page Certificates|Sugarcane-Editor-Source-07-Tables-Links-Sidebar-Pages-Certificates]]
 
 ***
 

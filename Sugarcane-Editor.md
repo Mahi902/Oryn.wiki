@@ -51,6 +51,7 @@ Function-level definitions of `sceditor.html`, in file order.
 | [[Source 22: inkTrace Engine|Sugarcane-Editor-Source-22-inkTrace-Engine]] | 33379-33777 |
 | [[Source 23: Insert Shape Modal, Link Redirect Interceptor|Sugarcane-Editor-Source-23-Insert-Shape-Modal]] | 33778-34111 |
 | [[Source 24: Converter App Runtime|Sugarcane-Editor-Source-24-Converter-App]] | 34112-34561 |
+| [[Source 25: SCD Translate Tool|Sugarcane-Editor-Source-25-SCD-Translate-Tool]] | 34562-34982 |
 
 ## Layout
 

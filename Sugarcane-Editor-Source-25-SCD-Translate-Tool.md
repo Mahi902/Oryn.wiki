@@ -43,6 +43,44 @@ Detection can never return Traditional Chinese (franc maps `zho` to Simplified),
 
 Scan covers **all pages**, not only selected ones.
 
-Continues below (MyMemory helpers and the runner).
+## MyMemory helpers
+
+| Function | Behavior |
+| --- | --- |
+| `trMMTranslate(text, langPair)` | Blank text returned unchanged. **Over 490 chars** (after trim) -> `trTranslateLong`. Else GET `https://api.mymemory.translated.net/get?q=<text>&langpair=<pair>`. Errors: `MyMemory HTTP <n>`; status 429 or details containing `LIMIT` -> `Rate limited — please wait a moment`; any other status except 200/0 -> `MyMemory <status>: <details>`; empty text -> details or `Empty MyMemory response`. **Leading and trailing whitespace of the original is preserved** around the result |
+| `trTranslateLong(text, langPair)` | Splits into pieces of at most 490 chars. Cut point: the last `. ` `! ` or `? ` before 490 if it is past position 200, else the last space past 200, else a hard cut at 490. Each piece is requested separately with **150 ms** between calls. A piece that errors, or whose result equals the original (case-insensitive), is kept in the source language. Pieces are joined with a space. This path has **no rate-limit or status checks**, so long text fails silently into untranslated pieces |
+
+`langPair` = `<from code>|<to code>`. For `Auto-detect` the from code is empty, giving `|xx`. Unknown names fall back to the first 2 letters, lowercased.
+
+## `trTranslatePage(pageEl, pair, fillEl, subEl, totalNodes, nodesDone)`
+
+Collects every non-blank text node of the page content (skipping SCRIPT/STYLE/NOSCRIPT), then for each node in order:
+
+1. **Skip list:** if `TR.skipLangs` is set and franc is loaded, detects the node's first **200 chars**; if the language is skipped the node is left alone (progress advances, 20 ms pause).
+2. Otherwise `node.nodeValue = await trMMTranslate(...)` in place, so inline formatting, links and structure are untouched; only text changes.
+3. Error: counted as failed, `subEl` shows `Warning: <message>`, waits **600 ms**, node stays original.
+4. Updates progress `nodesDone / totalNodes` and waits **150 ms** between requests.
+
+Returns `{translated, failed, nodesDone}`. One request per text node, so long documents take time (at least 150 ms per node).
+
+## `convRunTranslate()`
+
+Checks, in order:
+
+1. No pairs -> toast `Add at least one translation pair in settings`.
+2. Any pair where `from` equals `to` (and `from` is not Auto-detect) -> toast `"X" → "X" is the same language`.
+3. If skip languages are set, preloads franc (failure is ignored, skip detection just does not run).
+
+Then view `converting`, title `Translating document`, sub `Preparing…`. Selected page numbers (sorted) map to `#editorArea .page-content` elements of the **hidden editor**. `totalNodes` = text nodes in selected pages x number of pairs.
+
+Loop: **pairs outer, pages inner**. Sub text `Pair i/N: From → To · Page P`; label `k / (pairs x pages)`.
+
+**Pairs are applied cumulatively to the same DOM.** With pairs like `English -> French` then `French -> German`, the second pair sees the text already translated by the first. With `Auto-detect` pairs, every pair re-translates whatever is there. Order matters.
+
+Finish: progress 98%, sub `Saving…`, `collectData()`, title `<original title> (translated)`, output Blob `application/x-sugarcane-document`, file `<fileName>_translated.scd`. Done meta: `N page(s) · From → To, From → To`. Only the **selected pages** were translated; unselected pages are saved unchanged in the same file.
+
+Error: toast `Translation failed: <message>`, back to the select page. Note failed nodes are not an error; the totals `translated` and `failed` are counted but **never shown**.
+
+Ends the converter script at line 34982. Next in the file: the PeerJS-based collaboration script (line 35022).
 
 Back: [[Sugarcane Editor|Sugarcane-Editor]]

@@ -1,4 +1,4 @@
-# Source 22: inkTrace Engine (lines 33379-34110)
+# Source 22: inkTrace Engine (lines 33379-33777)
 
 inkTrace redraws each page as a pen animation: it rasterizes the page, finds the "ink" pixels, then walks them with a depth-first crawl and paints each step. Summary: [[Collaboration and Presentation|Sugarcane-Editor-Collaboration-and-Presentation]]. Mock selection and the `IT` reset values are in [[Source 21|Sugarcane-Editor-Source-21-View-Mocks-Slides-Mode]].
 
@@ -86,6 +86,30 @@ When the stack empties it looks for a new start (a new disconnected stroke). Whe
 - `_itShowGallery()`: `#inkTraceGallery`, subtitle `N page(s) traced`. Each page is a canvas thumbnail (max width `min(540, window - 48)`) labeled `Page N`. **Clicking a thumbnail opens the full native-resolution PNG blob in a new tab.** Toast `inkTrace complete ✓`.
 - `inkTraceGalleryClose()` removes the `open` class.
 
-Part 2 (FAB panel, pause/resume, close) is below.
+## Floating panel (`#inkTracePanel`, opened by `#inkTraceFab`)
+
+| Function | Does |
+| --- | --- |
+| `toggleInkTracePanel()` | Open: `display:flex`, then two nested `requestAnimationFrame`s add `.open` (so the CSS transition runs). Close: remove `.open`, set `display:none` after **280 ms** unless reopened |
+| `_itSyncPanel()` | Copies `IT.speed` / `IT.penSize` into sliders `#itPanelSpeed`, `#itPanelPen` and labels `#itPanelSpeedVal`, `#itPanelPenVal` (called on launch) |
+| `itPanelApply()` | Reads sliders live: `IT.speed = parseInt`, `IT.penSize = parseFloat`. Takes effect on the next frame mid-trace |
+| Outside click | Clicking outside `#inkTracePanel` and `#inkTraceFab` closes the panel (same 280 ms hide) |
+
+Threshold, dynamic color, dynamic size and show-pen have no panel control; they only change through `IT` (defaults reset at launch).
+
+## Pause / Resume
+
+`inkTracePauseResume()` on button `#itPauseBtn`:
+
+| State | Action |
+| --- | --- |
+| Pause | `paused = true`, `cancelAnimationFrame`, button becomes `Resume inkTrace` with `play_arrow` icon, class `itp-btn resume` |
+| Resume | `paused = false`, label back to `Pause inkTrace` with `pause` icon (`itp-btn pause`), `lastFrameTime = now`, restarts `_itTick` |
+
+## Close
+
+`inkTraceClose()`: `running = false`, `paused = false`, cancels the frame, removes `.open` from overlay and gallery, hides the FAB, closes and hides the panel, hides pen tip, toast `inkTrace closed`. Pages already traced are discarded (the gallery is closed too).
+
+Next: [[Source 23: Insert Shape Modal|Sugarcane-Editor-Source-23-Insert-Shape-Modal]] (line 33778).
 
 Back: [[Sugarcane Editor|Sugarcane-Editor]]

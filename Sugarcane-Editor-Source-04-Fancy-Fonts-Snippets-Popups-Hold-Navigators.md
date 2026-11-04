@@ -20,7 +20,7 @@
 | `_fcLoadPersistedCustomFonts()` / `_fcAddCustomFonts(newFonts, label)` | Read/merge/save `sc_custom_fancy_fonts` |
 | `loadFcFancyCustomUrl()` | Fetch JSON from a URL |
 | `handleFcFancyJsonUpload(input)` | Import JSON file |
-| `bindFcSwipeReveal(wrapId, frontId, revealSel, handleSel)` | Swipe-left row reveal (max reveal = `min(scrollWidth+14, 170)` px) for delete/pin actions. `_fcCloseSwipeReveal()` closes it |
+| `bindFcSwipeReveal(wrapId, frontId, revealSel, handleSel)` | Swipe-left row reveal of a hidden action area (max reveal = `min(scrollWidth+14, 170)` px). Retries binding every 300 ms until the elements exist. `_fcCloseSwipeReveal()` closes it |
 
 ## Online (Google) fonts
 
@@ -44,7 +44,7 @@ localStorage keys: `sc_pinned_fonts`, `sc_loaded_online_fonts`, `sc_custom_fancy
 
 | Function | Does |
 | --- | --- |
-| `showTextPopup(x, y)` | Core show plus `aedCheckTextPopup()`. Positions 10 px under the selection rect (fallback `y+18`), fills `#tpSizeInp` from computed size, then runs checks: `checkTextPopupForLink`, `checkTextPopupSingleWord`, `ceCheckTextPopup`, `sumCheckTextPopup`, `syncSnippetButtonState` (contextual buttons: link edit, define/translate for a single word, simplify/summarize for long text) |
+| `showTextPopup(x, y)` | Core show plus `aedCheckTextPopup()`. Positions 10 px under the selection rect (fallback `y+18`), fills `#tpSizeInp` from computed size, then runs context checks that show/hide extra buttons: `checkTextPopupForLink`, `checkTextPopupSingleWord`, `ceCheckTextPopup`, `sumCheckTextPopup`, `syncSnippetButtonState` (exact buttons are defined by those functions, see later source pages) |
 | `hideTextPopup()` | Removes `open`, `bottom-sheet`, `peek-mode` |
 | `continueSelectionMode()` | Mobile only (needs `bottom-sheet`): shrinks the sheet to a pull-tab (`peek-mode`), hides backdrop, so you can make a new selection underneath |
 | `resumeFromPeek()` | Tap tab: re-show for current selection, else restore backdrop |
@@ -88,7 +88,7 @@ Net effect: select up to 10 separate pieces of text, then bold, resize, change f
 | `hrPopupApplyColor()`, `hrPopupSetColor(color)`, `hrPopupApplyOpacity()` | Apply |
 | `setHrLineStyle(style)` | `solid`, `dotted`, `dashed` (buttons `hrStyleSolid/Dotted/Dashed`). Non-solid clears `border-image` and forces solid color type, since gradients cannot render on dotted/dashed borders |
 | `hrPopupAction(action)` | `delete`, `cursorAbove`, `cursorBelow`, `moveAbove`, `moveBelow` |
-| `wireHr(hr)` | Click/hold handlers; called on every input |
+| `wireHr(hr)` | Once per `<hr>` (`_hrBound`): pointer cursor, right-click opens popup, 500 ms touch hold opens popup. Called on every page input |
 
 ## Image popup (`#imgPopup`)
 
@@ -101,15 +101,15 @@ Net effect: select up to 10 separate pieces of text, then bold, resize, change f
 
 ## Touch hold detection and hold-navigators
 
-- `initHoldDetection()`: per page (`_holdBound`) touchstart sets `_tpHoldTimer`; holding on an `<hr>`, image, or text selection opens its popup (touch equivalent of right-click).
+- `initHoldDetection()` (once per page, `_holdBound`): touch-hold **500 ms** opens the matching popup: on `<hr>` the HR popup; on `<img>`, `<svg>` or `svg[data-shape-type]` the image popup; elsewhere the text popup if a selection exists (skipped in peek mode). `touchend`/`touchmove` cancel. On desktop, `mouseup` after 10 ms shows the text popup when a non-empty selection exists, otherwise hides it. Also wires all `<hr>`.
 - `bindInsertHoldNav(btnId, openFn)`: hold an Insert button: after `DELAY = 500` ms a `.hold-fill` bar animates over `FILL = 1500` ms; completing it calls `openFn` (the navigator). Releasing early cancels. Retries binding every 300 ms until the button exists. Tip text: "Hold Insert Table to browse existing tables".
-- `bindHrToolbarHold()` (inside `wireHr`): same for the HR toolbar button.
+- HR toolbar button `#tbHrBtn` has its own hold handler: mouse hold **600 ms** (or touch) opens the HR navigator; a hold suppresses the following click. State: `_hrNavHoldTimer`, `_hrNavSelectedHr`, `_hrNavFlashTimer`.
 
 | Navigator | Functions | Lists |
 | --- | --- | --- |
 | HR | `openHrNavigator()`, `previewHrNavigate(hr,num)`, `closeHrNavigator()`, `confirmHrSelect()`, `cancelHrConfirm()` | Every `hr` in pages, with its color swatch. Previewing scrolls to it and flashes; Confirm selects it and opens its popup |
 | Image | `openImgNavigator()`, `previewImgNavigate(img,num)` | Every `<img>` except shape images (`data-shape*`) |
 
-IDs: `#hrNavList`, `#hrNavConfirm`, `#imgNavList`, `#imgNavConfirm`. Later chunks add table/field navigators on the same pattern.
+IDs: `#hrNavList`, `#hrNavConfirm`, `#imgNavList`, `#imgNavConfirm`.
 
 Back: [[Sugarcane Editor|Sugarcane-Editor]]

@@ -35,6 +35,7 @@ Client-side online document editor.
     * [[Source 09: .scd and .uscd Formats, TXT/Image Export, Page Sizes, Lazy Pages|Sugarcane-Editor-Source-09-SCD-USCD-Formats-Page-Sizes-Lazy-Pages]]
     * [[Source 10: Lazy Build, Page Manager, Rulers, Margin and Table Designs|Sugarcane-Editor-Source-10-Lazy-Build-Page-Manager-Rulers-Designs-DOCX-Start]]
     * [[Source 11: DOCX Walker, TXT/JPG/Print Export, Import Flow|Sugarcane-Editor-Source-11-DOCX-Walker-Print-Import]]
+    * [[Source 12: Save Data, Load, Templates, Theme, Tips, Date/Time, Icons|Sugarcane-Editor-Source-12-Save-Data-Templates-Theme-Tips-DateTime-Icons]]
 
 ***
 

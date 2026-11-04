@@ -66,6 +66,7 @@ Client-side online document editor.
     * [[Source 40: Motion/Unified CSS, Text Box Runtime|Sugarcane-Editor-Source-40-Motion-Unified-CSS-TextBox-Runtime]]
     * [[Source 41: Unified Modal Shell, SCF Skeleton, SCModal|Sugarcane-Editor-Source-41-Unified-Modal-Shell-SCF-Skeleton-SCModal]]
     * [[Source 42: Field Skin, SCHit Overlap Engine, Tray CSS|Sugarcane-Editor-Source-42-Field-Skin-SCHit-Overlap-Engine-Stash-CSS]]
+    * [[Source 43: Storage Tray Script, Radial Menu|Sugarcane-Editor-Source-43-Storage-Tray-Script-Radial-Menu]]
 
 ***
 

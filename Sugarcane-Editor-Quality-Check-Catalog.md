@@ -224,4 +224,37 @@ All 23 are written with the helper `rd(label, pts, minSentences, fn)`. Before ea
 | Content words are not repeated within a few words | 1 | - | words of 5+ letters (not stop words) repeating within the next 6 words: <= 8 per 1,000 words |
 | No phrase is repeated over and over | 1 | - | no 3-word phrase (first 20,000 words, skipping all-stop-word trigrams) appears 5+ times |
 
+## 8. Proofing (3 checks / 7 pts)
+
+Depends on the Assistive Writing object `AW`; `awOn()` is `typeof AW !== 'undefined'`. Off settings make the check `na` (not a failure). Proofing is a text category (thin documents -> all `na`).
+
+| Check | Pts | Passes when | na when |
+| --- | --- | --- | --- |
+| Spelling matches the dictionary (2% unknown max) | 3 | of words matching `/^[a-z]{3,}$/` (lowercase 3+ letters only), unknown to `AW.dictionary` <= 2% | `AW` missing, dictionary not loaded (`Turn on Spell Check to load the dictionary`), or under 30 such words |
+| No offensive words flagged | 2 | zero `.offensive-word` elements in `#editorArea` | Avoid Offensive Content off (neither `AW.offensiveEnabled` nor `#awOffensive` checked) |
+| No spelling or grammar underlines pending | 2 | zero `.spell-error,.grammar-error` elements | neither `AW.spellCheck` nor `#awGrammarCheck` on |
+
+## 9. Links (6 checks / 8 pts)
+
+| Check | Pts | Passes when | na when |
+| --- | --- | --- | --- |
+| Links have valid targets | 2 | no `<a>` whose `href` is empty, `#` or `javascript:` | no links |
+| Links use HTTPS | 1 | no `http:` (non-secure) web link | no `http(s):` links |
+| Link text is descriptive | 1 | no link text under 3 chars, equal to `click here / here / link / this / read more / more / url`, or a raw URL over 70 chars | no links |
+| No bare web addresses in plain text | 1 | `https?://` occurrences in text <= links whose text is itself a URL | no URLs in text |
+| Email links are well formed | 1 | every `mailto:` matches `mailto:x@y.z` | no mailto links |
+| Link density (links per 100 words) | 2 PEN | penalty by links/100 words: **> 6 = -2, > 4 = -1** | under 100 words or no links |
+
+## 10. Tables (7 checks / 9 pts)
+
+| Check | Pts | Passes when | na when |
+| --- | --- | --- | --- |
+| Tables have header cells | 2 | each table has a `<th>`, or its first row is entirely bold | no tables (a table with no rows fails) |
+| Tables have few empty cells (25% max) | 1 | for tables with 4+ cells, empty cells (no text, no img) <= 25% | no tables |
+| Tables fit inside the page | 2 | live table width <= page content width + 2 px | no visible tables |
+| Table rows have consistent column counts | 1 | sum of `colSpan` is equal across all rows | no tables |
+| Table borders are visible | 1 | live: first cell computed `border-top-style` not `none` or `border` attribute > 0; unhydrated: inline `border`/`border-top` present or `border` attribute | no tables |
+| No completely empty tables | 1 | every table has text or an image | no tables |
+| Tables have 10 columns or fewer | 1 | first row column span total <= 10 | no tables |
+
 Back: [[Sugarcane Editor|Sugarcane-Editor]] | [[Source 20|Sugarcane-Editor-Source-20-Quality-Report-Engine]]
